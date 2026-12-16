@@ -1,0 +1,28 @@
+{
+  "config_version": "sentinelx-diagnostic-v1-experimental",
+  "disclaimer": "Experimental research thresholds for sequential diagnostic demonstration only. Not tuned on official FD001 test data or Isolation Forest reserved final-test engines. Not a certified safety or vehicle controller.",
+  "rul_watch_cycles": 75.0,
+  "rul_warning_cycles": 45.0,
+  "rul_critical_cycles": 20.0,
+  "rul_contradiction_high_cycles": 100.0,
+  "rul_low_anomaly_combo_cycles": 30.0,
+  "rul_hysteresis_margin": 5.0,
+  "watch_persistence": 2,
+  "warning_persistence": 2,
+  "anomaly_warning_persistence": 3,
+  "critical_persistence": 2,
+  "critical_combo_persistence": 3,
+  "range_watch_min_warnings": 1,
+  "range_warning_min_warnings": 2,
+  "range_severe_min_warnings": 5,
+  "recovery_hysteresis_cycles": 3,
+  "unknown_recovery_cycles": 2,
+  "require_all_models": true,
+  "buffer": {
+    "max_engines": 64,
+    "max_window_cycles": 30,
+    "max_staleness_sec": 30.0,
+    "max_future_skew_sec": 5.0,
+    "max_cycle_gap": 5
+  }
+}

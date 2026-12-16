@@ -1,0 +1,495 @@
+{
+  "methodology": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+    "threads": 4,
+    "independent_runs": 3,
+    "single_warmup": 100,
+    "single_reps": 1000,
+    "batch_reps": 200,
+    "hybrid_stream_128_reps": 10,
+    "memory_sampling_interval_ms": 2.0,
+    "note": "Hybrid diagnostic benchmark accounts for BOTH parent (.venv-v2) and persistent anomaly bridge child (.venv) RSS. Sub-2 ms peaks may be missed."
+  },
+  "summary": [
+    {
+      "pipeline": "stage2_onnx_fp32",
+      "runs": 3,
+      "init_ms_mean": 14.977566666666666,
+      "init_ms_std": 4.303445910352927,
+      "single_p50_ms_mean": 1.9391666666666667,
+      "single_p50_ms_std": 0.10027508829880603,
+      "single_p95_ms_mean": 3.5961866666666658,
+      "single_p95_ms_std": 0.17603937133020348,
+      "single_p99_ms_mean": 4.659021,
+      "single_p99_ms_std": 0.7244202921502133,
+      "single_throughput_sps_mean": 464.9062404470719,
+      "single_throughput_sps_std": 2.859006885691331,
+      "batch128_throughput_sps_mean": 91067.42132003704,
+      "batch128_throughput_sps_std": 6756.45287442116,
+      "baseline_parent_rss_mb_mean": 155.26302083333334,
+      "steady_parent_rss_mb_mean": 161.6640625,
+      "steady_parent_rss_mb_std": 0.04736076426946149,
+      "steady_child_rss_mb_mean": 0.0,
+      "steady_child_rss_mb_std": 0.0,
+      "steady_combined_rss_mb_mean": 161.6640625,
+      "steady_combined_rss_mb_std": 0.04736076426946149,
+      "sampled_peak_combined_rss_mb_mean": 161.6640625,
+      "sampled_peak_combined_rss_mb_std": 0.04736076426946149,
+      "model_bytes": 21203,
+      "preprocessing_bytes": 1992,
+      "auxiliary_bytes": 0,
+      "total_bundle_bytes": 23195
+    },
+    {
+      "pipeline": "stage3_edge_onnx_fp32",
+      "runs": 3,
+      "init_ms_mean": 24.601366666666667,
+      "init_ms_std": 4.6102347416735014,
+      "single_p50_ms_mean": 0.04526666666666667,
+      "single_p50_ms_std": 0.006717390366305456,
+      "single_p95_ms_mean": 0.09030333333333333,
+      "single_p95_ms_std": 0.012573464452303245,
+      "single_p99_ms_mean": 0.20550266666666658,
+      "single_p99_ms_std": 0.014538668588744023,
+      "single_throughput_sps_mean": 19096.18325869575,
+      "single_throughput_sps_std": 2436.379643153445,
+      "batch128_throughput_sps_mean": 143037.49568599768,
+      "batch128_throughput_sps_std": 34504.62445100767,
+      "baseline_parent_rss_mb_mean": 58.423177083333336,
+      "steady_parent_rss_mb_mean": 65.47135416666667,
+      "steady_parent_rss_mb_std": 0.0708888416084177,
+      "steady_child_rss_mb_mean": 0.0,
+      "steady_child_rss_mb_std": 0.0,
+      "steady_combined_rss_mb_mean": 65.47135416666667,
+      "steady_combined_rss_mb_std": 0.0708888416084177,
+      "sampled_peak_combined_rss_mb_mean": 65.47265625,
+      "sampled_peak_combined_rss_mb_std": 0.0723447624119224,
+      "model_bytes": 21203,
+      "preprocessing_bytes": 4396,
+      "auxiliary_bytes": 0,
+      "total_bundle_bytes": 25599
+    },
+    {
+      "pipeline": "stage3_hybrid_diagnostic",
+      "runs": 3,
+      "init_ms_mean": 6105.5732333333335,
+      "init_ms_std": 348.80788689268957,
+      "single_p50_ms_mean": 25.03063333333333,
+      "single_p50_ms_std": 0.3115791646328954,
+      "single_p95_ms_mean": 28.91588,
+      "single_p95_ms_std": 0.5538911793168412,
+      "single_p99_ms_mean": 34.81775566666666,
+      "single_p99_ms_std": 0.5304685335685214,
+      "single_throughput_sps_mean": 41.70514921579928,
+      "single_throughput_sps_std": 0.6450932453555854,
+      "batch128_throughput_sps_mean": 42.25956693909926,
+      "batch128_throughput_sps_std": 0.6148333062752961,
+      "baseline_parent_rss_mb_mean": 58.98046875,
+      "steady_parent_rss_mb_mean": 66.08072916666667,
+      "steady_parent_rss_mb_std": 0.033222267766075717,
+      "steady_child_rss_mb_mean": 166.296875,
+      "steady_child_rss_mb_std": 0.3566686479269835,
+      "steady_combined_rss_mb_mean": 232.37760416666666,
+      "steady_combined_rss_mb_std": 0.3401429477953289,
+      "sampled_peak_combined_rss_mb_mean": 232.49739583333334,
+      "sampled_peak_combined_rss_mb_std": 0.3418880086837952,
+      "model_bytes": 21203,
+      "preprocessing_bytes": 4396,
+      "auxiliary_bytes": 2297482,
+      "total_bundle_bytes": 2323081
+    }
+  ],
+  "raw_runs": [
+    {
+      "pipeline": "stage2_onnx_fp32",
+      "threads": 4,
+      "imports_verified": {
+        "pandas_imported": true,
+        "sklearn_imported": true,
+        "torch_imported": false,
+        "joblib_imported": true,
+        "onnxruntime_imported": true
+      },
+      "init_ms": 13.6037,
+      "single_latency_ms": {
+        "min_ms": 1.4025,
+        "p50_ms": 1.8249,
+        "p95_ms": 3.7512999999999987,
+        "p99_ms": 5.467936,
+        "mean_ms": 2.1566333999999996
+      },
+      "single_throughput_sps": 463.68566859810306,
+      "batch128_latency_ms": {
+        "min_ms": 1.1169,
+        "p50_ms": 1.4065500000000002,
+        "p95_ms": 2.487494999999999,
+        "p99_ms": 3.222005999999999,
+        "mean_ms": 1.536141
+      },
+      "batch128_throughput_sps": 83325.68429590773,
+      "memory_mb": {
+        "sampling_interval_ms": 2.0,
+        "baseline_parent_rss_mb": 155.2578125,
+        "post_init_parent_rss_mb": 160.66015625,
+        "post_init_child_rss_mb": 0.0,
+        "post_init_combined_rss_mb": 160.66015625,
+        "steady_parent_rss_mb": 161.69140625,
+        "steady_child_rss_mb": 0.0,
+        "steady_combined_rss_mb": 161.69140625,
+        "incremental_parent_rss_mb": 6.43359375,
+        "sampled_peak_parent_rss_mb": 161.69140625,
+        "sampled_peak_child_rss_mb": 0.0,
+        "sampled_peak_combined_rss_mb": 161.69140625
+      },
+      "run_index": 1
+    },
+    {
+      "pipeline": "stage2_onnx_fp32",
+      "threads": 4,
+      "imports_verified": {
+        "pandas_imported": true,
+        "sklearn_imported": true,
+        "torch_imported": false,
+        "joblib_imported": true,
+        "onnxruntime_imported": true
+      },
+      "init_ms": 11.5288,
+      "single_latency_ms": {
+        "min_ms": 1.3971,
+        "p50_ms": 2.0125,
+        "p95_ms": 3.6324049999999986,
+        "p99_ms": 4.439028,
+        "mean_ms": 2.16048
+      },
+      "single_throughput_sps": 462.86010516181585,
+      "batch128_latency_ms": {
+        "min_ms": 1.0929,
+        "p50_ms": 1.2936,
+        "p95_ms": 1.8699549999999998,
+        "p99_ms": 2.539934,
+        "mean_ms": 1.3602209999999997
+      },
+      "batch128_throughput_sps": 94102.3554260668,
+      "memory_mb": {
+        "sampling_interval_ms": 2.0,
+        "baseline_parent_rss_mb": 155.4375,
+        "post_init_parent_rss_mb": 160.54296875,
+        "post_init_child_rss_mb": 0.0,
+        "post_init_combined_rss_mb": 160.54296875,
+        "steady_parent_rss_mb": 161.609375,
+        "steady_child_rss_mb": 0.0,
+        "steady_combined_rss_mb": 161.609375,
+        "incremental_parent_rss_mb": 6.171875,
+        "sampled_peak_parent_rss_mb": 161.609375,
+        "sampled_peak_child_rss_mb": 0.0,
+        "sampled_peak_combined_rss_mb": 161.609375
+      },
+      "run_index": 2
+    },
+    {
+      "pipeline": "stage2_onnx_fp32",
+      "threads": 4,
+      "imports_verified": {
+        "pandas_imported": true,
+        "sklearn_imported": true,
+        "torch_imported": false,
+        "joblib_imported": true,
+        "onnxruntime_imported": true
+      },
+      "init_ms": 19.8002,
+      "single_latency_ms": {
+        "min_ms": 1.4038,
+        "p50_ms": 1.9801,
+        "p95_ms": 3.404854999999999,
+        "p99_ms": 4.070098999999999,
+        "mean_ms": 2.1359628
+      },
+      "single_throughput_sps": 468.1729475812968,
+      "batch128_latency_ms": {
+        "min_ms": 1.1026,
+        "p50_ms": 1.29,
+        "p95_ms": 1.807804999999999,
+        "p99_ms": 2.0904789999999998,
+        "mean_ms": 1.3364765
+      },
+      "batch128_throughput_sps": 95774.22423813662,
+      "memory_mb": {
+        "sampling_interval_ms": 2.0,
+        "baseline_parent_rss_mb": 155.09375,
+        "post_init_parent_rss_mb": 160.54296875,
+        "post_init_child_rss_mb": 0.0,
+        "post_init_combined_rss_mb": 160.54296875,
+        "steady_parent_rss_mb": 161.69140625,
+        "steady_child_rss_mb": 0.0,
+        "steady_combined_rss_mb": 161.69140625,
+        "incremental_parent_rss_mb": 6.59765625,
+        "sampled_peak_parent_rss_mb": 161.69140625,
+        "sampled_peak_child_rss_mb": 0.0,
+        "sampled_peak_combined_rss_mb": 161.69140625
+      },
+      "run_index": 3
+    },
+    {
+      "pipeline": "stage3_edge_onnx_fp32",
+      "threads": 4,
+      "imports_verified": {
+        "pandas_imported": false,
+        "sklearn_imported": false,
+        "torch_imported": false,
+        "joblib_imported": false,
+        "onnxruntime_imported": true
+      },
+      "init_ms": 24.1007,
+      "single_latency_ms": {
+        "min_ms": 0.0342,
+        "p50_ms": 0.0431,
+        "p95_ms": 0.0879,
+        "p99_ms": 0.19160999999999997,
+        "mean_ms": 0.050016599999999994
+      },
+      "single_throughput_sps": 19993.36220374836,
+      "batch128_latency_ms": {
+        "min_ms": 0.6327,
+        "p50_ms": 1.2251,
+        "p95_ms": 1.93494,
+        "p99_ms": 2.0876439999999996,
+        "mean_ms": 1.224368
+      },
+      "batch128_throughput_sps": 104543.73194987127,
+      "memory_mb": {
+        "sampling_interval_ms": 2.0,
+        "baseline_parent_rss_mb": 58.40234375,
+        "post_init_parent_rss_mb": 64.75,
+        "post_init_child_rss_mb": 0.0,
+        "post_init_combined_rss_mb": 64.75,
+        "steady_parent_rss_mb": 65.390625,
+        "steady_child_rss_mb": 0.0,
+        "steady_combined_rss_mb": 65.390625,
+        "incremental_parent_rss_mb": 6.98828125,
+        "sampled_peak_parent_rss_mb": 65.390625,
+        "sampled_peak_child_rss_mb": 0.0,
+        "sampled_peak_combined_rss_mb": 65.390625
+      },
+      "run_index": 1
+    },
+    {
+      "pipeline": "stage3_edge_onnx_fp32",
+      "threads": 4,
+      "imports_verified": {
+        "pandas_imported": false,
+        "sklearn_imported": false,
+        "torch_imported": false,
+        "joblib_imported": false,
+        "onnxruntime_imported": true
+      },
+      "init_ms": 20.2619,
+      "single_latency_ms": {
+        "min_ms": 0.0356,
+        "p50_ms": 0.0528,
+        "p95_ms": 0.103905,
+        "p99_ms": 0.2206109999999999,
+        "mean_ms": 0.0612054
+      },
+      "single_throughput_sps": 16338.427655076186,
+      "batch128_latency_ms": {
+        "min_ms": 0.641,
+        "p50_ms": 0.74455,
+        "p95_ms": 1.2951199999999996,
+        "p99_ms": 1.4894099999999997,
+        "mean_ms": 0.8345144999999999
+      },
+      "batch128_throughput_sps": 153382.59550912539,
+      "memory_mb": {
+        "sampling_interval_ms": 2.0,
+        "baseline_parent_rss_mb": 58.33984375,
+        "post_init_parent_rss_mb": 64.8984375,
+        "post_init_child_rss_mb": 0.0,
+        "post_init_combined_rss_mb": 64.8984375,
+        "steady_parent_rss_mb": 65.5,
+        "steady_child_rss_mb": 0.0,
+        "steady_combined_rss_mb": 65.5,
+        "incremental_parent_rss_mb": 7.16015625,
+        "sampled_peak_parent_rss_mb": 65.5,
+        "sampled_peak_child_rss_mb": 0.0,
+        "sampled_peak_combined_rss_mb": 65.5
+      },
+      "run_index": 2
+    },
+    {
+      "pipeline": "stage3_edge_onnx_fp32",
+      "threads": 4,
+      "imports_verified": {
+        "pandas_imported": false,
+        "sklearn_imported": false,
+        "torch_imported": false,
+        "joblib_imported": false,
+        "onnxruntime_imported": true
+      },
+      "init_ms": 29.4415,
+      "single_latency_ms": {
+        "min_ms": 0.0337,
+        "p50_ms": 0.0399,
+        "p95_ms": 0.079105,
+        "p99_ms": 0.2042869999999999,
+        "mean_ms": 0.0477173
+      },
+      "single_throughput_sps": 20956.759917262712,
+      "batch128_latency_ms": {
+        "min_ms": 0.624,
+        "p50_ms": 0.6694,
+        "p95_ms": 1.0241199999999995,
+        "p99_ms": 1.3514839999999997,
+        "mean_ms": 0.747724
+      },
+      "batch128_throughput_sps": 171186.1595989964,
+      "memory_mb": {
+        "sampling_interval_ms": 2.0,
+        "baseline_parent_rss_mb": 58.52734375,
+        "post_init_parent_rss_mb": 64.8984375,
+        "post_init_child_rss_mb": 0.0,
+        "post_init_combined_rss_mb": 64.8984375,
+        "steady_parent_rss_mb": 65.5234375,
+        "steady_child_rss_mb": 0.0,
+        "steady_combined_rss_mb": 65.5234375,
+        "incremental_parent_rss_mb": 6.99609375,
+        "sampled_peak_parent_rss_mb": 65.52734375,
+        "sampled_peak_child_rss_mb": 0.0,
+        "sampled_peak_combined_rss_mb": 65.52734375
+      },
+      "run_index": 3
+    },
+    {
+      "pipeline": "stage3_hybrid_diagnostic",
+      "threads": 4,
+      "imports_verified": {
+        "pandas_imported": false,
+        "sklearn_imported_in_parent": false,
+        "torch_imported": false,
+        "joblib_imported_in_parent": false,
+        "onnxruntime_imported": true,
+        "anomaly_child_pid": 29712
+      },
+      "init_ms": 6444.283,
+      "single_latency_ms": {
+        "min_ms": 14.9295,
+        "p50_ms": 25.0141,
+        "p95_ms": 29.364625,
+        "p99_ms": 35.372373,
+        "mean_ms": 24.0201515
+      },
+      "single_throughput_sps": 41.63171077418058,
+      "batch128_latency_ms": {
+        "min_ms": 2964.1748,
+        "p50_ms": 3096.37305,
+        "p95_ms": 3191.4173,
+        "p99_ms": 3194.45138,
+        "mean_ms": 3077.8098400000003
+      },
+      "batch128_throughput_sps": 41.58801441742092,
+      "memory_mb": {
+        "sampling_interval_ms": 2.0,
+        "baseline_parent_rss_mb": 58.91796875,
+        "post_init_parent_rss_mb": 65.60546875,
+        "post_init_child_rss_mb": 163.97265625,
+        "post_init_combined_rss_mb": 229.578125,
+        "steady_parent_rss_mb": 66.09375,
+        "steady_child_rss_mb": 165.89453125,
+        "steady_combined_rss_mb": 231.98828125,
+        "incremental_parent_rss_mb": 7.17578125,
+        "sampled_peak_parent_rss_mb": 66.1484375,
+        "sampled_peak_child_rss_mb": 165.95703125,
+        "sampled_peak_combined_rss_mb": 232.10546875
+      },
+      "run_index": 1
+    },
+    {
+      "pipeline": "stage3_hybrid_diagnostic",
+      "threads": 4,
+      "imports_verified": {
+        "pandas_imported": false,
+        "sklearn_imported_in_parent": false,
+        "torch_imported": false,
+        "joblib_imported_in_parent": false,
+        "onnxruntime_imported": true,
+        "anomaly_child_pid": 34796
+      },
+      "init_ms": 5747.4759,
+      "single_latency_ms": {
+        "min_ms": 15.164,
+        "p50_ms": 25.35015,
+        "p95_ms": 29.08618,
+        "p99_ms": 34.765606,
+        "mean_ms": 24.3309488
+      },
+      "single_throughput_sps": 41.099917977715684,
+      "batch128_latency_ms": {
+        "min_ms": 2771.244,
+        "p50_ms": 2969.5395,
+        "p95_ms": 3155.73162,
+        "p99_ms": 3185.640564,
+        "mean_ms": 2991.0176199999996
+      },
+      "batch128_throughput_sps": 42.79479971769609,
+      "memory_mb": {
+        "sampling_interval_ms": 2.0,
+        "baseline_parent_rss_mb": 58.98828125,
+        "post_init_parent_rss_mb": 65.64453125,
+        "post_init_child_rss_mb": 164.28515625,
+        "post_init_combined_rss_mb": 229.9296875,
+        "steady_parent_rss_mb": 66.10546875,
+        "steady_child_rss_mb": 166.421875,
+        "steady_combined_rss_mb": 232.52734375,
+        "incremental_parent_rss_mb": 7.1171875,
+        "sampled_peak_parent_rss_mb": 66.16796875,
+        "sampled_peak_child_rss_mb": 166.484375,
+        "sampled_peak_combined_rss_mb": 232.65234375
+      },
+      "run_index": 2
+    },
+    {
+      "pipeline": "stage3_hybrid_diagnostic",
+      "threads": 4,
+      "imports_verified": {
+        "pandas_imported": false,
+        "sklearn_imported_in_parent": false,
+        "torch_imported": false,
+        "joblib_imported_in_parent": false,
+        "onnxruntime_imported": true,
+        "anomaly_child_pid": 23960
+      },
+      "init_ms": 6124.9608,
+      "single_latency_ms": {
+        "min_ms": 14.7186,
+        "p50_ms": 24.72765,
+        "p95_ms": 28.296834999999998,
+        "p99_ms": 34.315287999999995,
+        "mean_ms": 23.593909800000002
+      },
+      "single_throughput_sps": 42.38381889550158,
+      "batch128_latency_ms": {
+        "min_ms": 2431.765,
+        "p50_ms": 3074.995,
+        "p95_ms": 3226.60252,
+        "p99_ms": 3244.1029839999997,
+        "mean_ms": 3019.16082
+      },
+      "batch128_throughput_sps": 42.39588668218077,
+      "memory_mb": {
+        "sampling_interval_ms": 2.0,
+        "baseline_parent_rss_mb": 59.03515625,
+        "post_init_parent_rss_mb": 65.6484375,
+        "post_init_child_rss_mb": 164.62109375,
+        "post_init_combined_rss_mb": 230.26953125,
+        "steady_parent_rss_mb": 66.04296875,
+        "steady_child_rss_mb": 166.57421875,
+        "steady_combined_rss_mb": 232.6171875,
+        "incremental_parent_rss_mb": 7.0078125,
+        "sampled_peak_parent_rss_mb": 66.10546875,
+        "sampled_peak_child_rss_mb": 166.62890625,
+        "sampled_peak_combined_rss_mb": 232.734375
+      },
+      "run_index": 3
+    }
+  ]
+}

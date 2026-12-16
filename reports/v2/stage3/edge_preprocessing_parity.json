@@ -1,0 +1,23 @@
+{
+  "edge_preprocessor_path": "models/v2/stage3/edge_preprocessor.json",
+  "edge_preprocessor_bytes": 4396,
+  "source_joblib_bytes": 1992,
+  "validation_rows_checked": 4070,
+  "preprocessing_parity": {
+    "atol": 1e-06,
+    "rtol": 1e-06,
+    "batch_max_abs_diff": 0.0,
+    "batch_mean_abs_diff": 0.0,
+    "single64_max_abs_diff": 0.0,
+    "passed": true
+  },
+  "onnx_prediction_parity": {
+    "atol": 0.0001,
+    "rtol": 1e-05,
+    "raw_max_abs_diff": 0.0,
+    "raw_mean_abs_diff": 0.0,
+    "clipped_max_abs_diff": 0.0,
+    "single64_max_abs_diff": 0.0,
+    "passed": true
+  }
+}
