@@ -1,0 +1,22 @@
+{
+  "schema_version": "sentinelx-stage4a-checksums-v1",
+  "note": "Independent SHA-256 checksums for frozen Stage 2 ONNX model, external tensor data, and Stage 3 edge preprocessor.",
+  "total_bundle_bytes": 25599,
+  "artifacts": {
+    "onnx_model": {
+      "path": "models/v2/stage2/mlp_fp32.onnx",
+      "size_bytes": 8147,
+      "sha256": "f1fb735c760611cde713b291e61d3fd09ad0045aab7a90cf0b55e2c8307546fb"
+    },
+    "onnx_external_data": {
+      "path": "models/v2/stage2/mlp_fp32.onnx.data",
+      "size_bytes": 13056,
+      "sha256": "c384b12ff7d62da50e6df3ef63c7cd9e01966a9ec0245fffeeba1ec151b2c3df"
+    },
+    "edge_preprocessor": {
+      "path": "models/v2/stage3/edge_preprocessor.json",
+      "size_bytes": 4396,
+      "sha256": "d48bdcbbc7eba961d67fcdf5c12f648c061bf9d38986d693ca392a99b493f33c"
+    }
+  }
+}

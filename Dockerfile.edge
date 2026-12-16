@@ -1,0 +1,38 @@
+FROM python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+
+WORKDIR /app
+
+ENV PYTHONDONTWRITEBYTECODE=1 \
+    PYTHONUNBUFFERED=1 \
+    OMP_NUM_THREADS=1 \
+    OPENBLAS_NUM_THREADS=1 \
+    MKL_NUM_THREADS=1 \
+    NUMEXPR_NUM_THREADS=1
+
+COPY requirements-v2-edge.txt ./
+RUN pip install --no-cache-dir --retries 10 --timeout 180 --no-deps numpy==2.5.5
+RUN pip install --no-cache-dir --retries 10 --timeout 180 --no-deps -r requirements-v2-edge.txt \
+    && pip check \
+    && addgroup --system edgegroup \
+    && adduser --system --ingroup edgegroup --no-create-home edgeuser
+
+COPY src/__init__.py ./src/__init__.py
+COPY src/v2/__init__.py ./src/v2/__init__.py
+COPY src/v2/config.py ./src/v2/config.py
+COPY src/v2/edge_preprocessing.py ./src/v2/edge_preprocessing.py
+COPY src/v2/edge_runtime.py ./src/v2/edge_runtime.py
+COPY src/v2/edge_cli.py ./src/v2/edge_cli.py
+COPY src/v2/container_bench_probe.py ./src/v2/container_bench_probe.py
+
+COPY models/v2/stage2/mlp_fp32.onnx ./models/v2/stage2/mlp_fp32.onnx
+COPY models/v2/stage2/mlp_fp32.onnx.data ./models/v2/stage2/mlp_fp32.onnx.data
+COPY models/v2/stage2/selection_manifest.json ./models/v2/stage2/selection_manifest.json
+COPY models/v2/stage3/edge_preprocessor.json ./models/v2/stage3/edge_preprocessor.json
+COPY models/v2/stage4a/expected_checksums.json ./models/v2/stage4a/expected_checksums.json
+
+RUN chown -R edgeuser:edgegroup /app
+
+USER edgeuser
+
+ENTRYPOINT ["python", "-m", "src.v2.edge_cli"]
+CMD ["verify"]

@@ -1,0 +1,87 @@
+{
+  "docker_daemon": {
+    "server_version": "29.8.2",
+    "os_type": "linux",
+    "architecture": "x86_64",
+    "ncpu": 12,
+    "mem_total_bytes": 8167563264,
+    "cgroup_driver": "cgroupfs",
+    "cgroup_version": "2"
+  },
+  "base_image": {
+    "tag": "python:3.12-slim",
+    "id": "sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016",
+    "repo_digests": [
+      "python@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016"
+    ]
+  },
+  "edge_image": {
+    "tag": "sentinelx-edge:stage4a",
+    "id": "sha256:7ee525f09d1abf4f8fbcbab7e12c7cad1751571b483d7ffee08b4e3e079e40ae",
+    "size_bytes": 383076693,
+    "size_mib": 365.33,
+    "size_mb_si": 383.08,
+    "os": "linux",
+    "architecture": "amd64",
+    "user": "edgeuser",
+    "env": [
+      "PATH=/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+      "LANG=C.UTF-8",
+      "GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305",
+      "PYTHON_VERSION=3.12.16",
+      "PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c",
+      "PYTHONDONTWRITEBYTECODE=1",
+      "PYTHONUNBUFFERED=1",
+      "OMP_NUM_THREADS=1",
+      "OPENBLAS_NUM_THREADS=1",
+      "MKL_NUM_THREADS=1",
+      "NUMEXPR_NUM_THREADS=1"
+    ],
+    "installed_packages": [
+      "flatbuffers==26.12.11",
+      "numpy==2.5.5",
+      "onnxruntime==1.32.0",
+      "packaging==26.4",
+      "protobuf==7.37.0"
+    ]
+  },
+  "in_container_verify": {
+    "status": "verified",
+    "platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.41",
+    "machine": "x86_64",
+    "python_version": "3.12.16",
+    "uid": 100,
+    "is_non_root": true,
+    "execution_provider": "CPUExecutionProvider",
+    "intra_op_num_threads": 1,
+    "inter_op_num_threads": 1,
+    "thread_env": {
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1"
+    },
+    "heavy_modules_loaded": [],
+    "checksums": {
+      "onnx_model": {
+        "path": "models/v2/stage2/mlp_fp32.onnx",
+        "size_bytes": 8147,
+        "sha256": "f1fb735c760611cde713b291e61d3fd09ad0045aab7a90cf0b55e2c8307546fb",
+        "verified": true
+      },
+      "onnx_external_data": {
+        "path": "models/v2/stage2/mlp_fp32.onnx.data",
+        "size_bytes": 13056,
+        "sha256": "c384b12ff7d62da50e6df3ef63c7cd9e01966a9ec0245fffeeba1ec151b2c3df",
+        "verified": true
+      },
+      "edge_preprocessor": {
+        "path": "models/v2/stage3/edge_preprocessor.json",
+        "size_bytes": 4396,
+        "sha256": "d48bdcbbc7eba961d67fcdf5c12f648c061bf9d38986d693ca392a99b493f33c",
+        "verified": true
+      }
+    },
+    "startup_verify_ms": 30.816111
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "fixture_path": "reports/v2/stage4a/dev_replay_fixture.json",
+  "windows_scaled_bytes_sha256": "5a4aa29d07957281ec01d4f5f7c4d4f47663bb2b35b4feddbc92844c1a0daeeb",
+  "tolerances": {
+    "preprocessing": {
+      "atol": 1e-06,
+      "rtol": 1e-06
+    },
+    "predictions": {
+      "atol": 0.0001,
+      "rtol": 1e-05
+    }
+  },
+  "checks": [
+    {
+      "config": "linux_unrestricted",
+      "checked": true,
+      "records_checked": 128,
+      "scaled_bytes_sha256_match": true,
+      "scaled_first5_max_abs_diff": 0.0,
+      "raw_pred_max_abs_diff": 0.0,
+      "raw_pred_mean_abs_diff": 0.0,
+      "clipped_pred_max_abs_diff": 0.0,
+      "passed": true
+    },
+    {
+      "config": "linux_1cpu_256m",
+      "checked": true,
+      "records_checked": 128,
+      "scaled_bytes_sha256_match": true,
+      "scaled_first5_max_abs_diff": 0.0,
+      "raw_pred_max_abs_diff": 0.0,
+      "raw_pred_mean_abs_diff": 0.0,
+      "clipped_pred_max_abs_diff": 0.0,
+      "passed": true
+    },
+    {
+      "config": "linux_0_5cpu_128m",
+      "checked": true,
+      "records_checked": 128,
+      "scaled_bytes_sha256_match": true,
+      "scaled_first5_max_abs_diff": 0.0,
+      "raw_pred_max_abs_diff": 0.0,
+      "raw_pred_mean_abs_diff": 0.0,
+      "clipped_pred_max_abs_diff": 0.0,
+      "passed": true
+    }
+  ]
+}
