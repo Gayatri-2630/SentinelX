@@ -1,0 +1,24 @@
+{
+  "split": {
+    "train": [
+      "CS2_35",
+      "CS2_36"
+    ],
+    "validation": [
+      "CS2_37"
+    ],
+    "test": [
+      "CS2_38"
+    ]
+  },
+  "selected_accuracy_model": "lightgbm",
+  "edge_model": "mlp",
+  "criterion": "minimum validation MAE (percentage points)",
+  "sha256": {
+    "cycle_linear.joblib": "69d029e9e21b446f3576e492c8d9168491228c2492d10ebb1f8bf892504774a4",
+    "lightgbm.joblib": "c7c7856de21587866760397af5262918167e061b5137608b15a1ab08d7e838e8",
+    "battery_mlp.pt": "42970ea2d101be228f7d80fd079a464c9f3be654a0d1f8774e0c939ca87883b9",
+    "battery_mlp_fp32.onnx": "6c1ad7eb99f6ba3a7249b8d4308b49761a991a5456c44dbf2544c098c6fbd40f",
+    "battery_preprocessor.json": "809a58c516ebabb18c34862e860773078ba0c76a5bdf0b8ea229c99990412d2c"
+  }
+}
