@@ -1,7 +1,8 @@
-﻿# Python
+# Python
 __pycache__/
 *.py[cod]
 .venv/
+.venv-v2/
 venv/
 .env
 .env.*

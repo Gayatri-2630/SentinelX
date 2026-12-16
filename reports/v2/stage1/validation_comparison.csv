@@ -1,0 +1,4 @@
+model,validation_rows,MAE_cycles,RMSE_cycles,training_duration_sec,trainable_parameters,model_artifact_bytes,preprocessing_artifact_bytes,total_bundle_bytes,notes
+LightGBM,4070,23.066,30.2975,0.2345,N/A (tree ensemble),721636,1992,723628,n_estimators=500
+PyTorch MLP,4070,21.8514,28.2145,6.5053,3329,16213,1992,18205,best_epoch=18/26
+PyTorch 1D-CNN,4070,24.2801,31.3442,8.9074,5409,25165,1992,27157,best_epoch=7/15

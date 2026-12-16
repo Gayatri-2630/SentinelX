@@ -1,0 +1,43 @@
+{
+  "model_type": "MLPRegressor",
+  "model_kwargs": {
+    "input_dim": 18,
+    "hidden_dims": [
+      64,
+      32
+    ],
+    "dropout": 0.1
+  },
+  "trainable_parameters": 3329,
+  "training_config": {
+    "dataset": "FD001",
+    "random_seed": 42,
+    "val_size": 0.2,
+    "std_threshold": 1e-09,
+    "window_size": 30,
+    "padding_strategy": "left_edge_replicate",
+    "clip_negative_rul": true,
+    "cpu_threads": 4,
+    "batch_size": 128,
+    "max_epochs": 60,
+    "early_stopping_patience": 8,
+    "min_delta": 0.0001,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "mlp_hidden_dims": [
+      64,
+      32
+    ],
+    "mlp_dropout": 0.1,
+    "cnn_channels": 32,
+    "cnn_kernel_size": 3,
+    "cnn_head_dim": 16,
+    "observation_fractions": [
+      0.25,
+      0.5,
+      0.75,
+      0.9,
+      1.0
+    ]
+  }
+}

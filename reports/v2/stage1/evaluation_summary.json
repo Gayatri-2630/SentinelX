@@ -1,0 +1,298 @@
+{
+  "dataset": "FD001",
+  "train_engines": 80,
+  "val_engines": 20,
+  "train_rows": 16561,
+  "val_rows": 4070,
+  "active_features": [
+    "setting_1",
+    "setting_2",
+    "sensor_2",
+    "sensor_3",
+    "sensor_4",
+    "sensor_6",
+    "sensor_7",
+    "sensor_8",
+    "sensor_9",
+    "sensor_11",
+    "sensor_12",
+    "sensor_13",
+    "sensor_14",
+    "sensor_15",
+    "sensor_17",
+    "sensor_20",
+    "sensor_21",
+    "cycle"
+  ],
+  "dropped_features": [
+    "setting_3",
+    "sensor_1",
+    "sensor_5",
+    "sensor_10",
+    "sensor_16",
+    "sensor_18",
+    "sensor_19"
+  ],
+  "clip_negative_rul": true,
+  "overall_comparison": [
+    {
+      "model": "LightGBM",
+      "validation_rows": 4070,
+      "MAE_cycles": 23.066,
+      "RMSE_cycles": 30.2975,
+      "training_duration_sec": 0.2345,
+      "trainable_parameters": "N/A (tree ensemble)",
+      "model_artifact_bytes": 721636,
+      "preprocessing_artifact_bytes": 1992,
+      "total_bundle_bytes": 723628,
+      "notes": "n_estimators=500"
+    },
+    {
+      "model": "PyTorch MLP",
+      "validation_rows": 4070,
+      "MAE_cycles": 21.8514,
+      "RMSE_cycles": 28.2145,
+      "training_duration_sec": 6.5053,
+      "trainable_parameters": 3329,
+      "model_artifact_bytes": 16213,
+      "preprocessing_artifact_bytes": 1992,
+      "total_bundle_bytes": 18205,
+      "notes": "best_epoch=18/26"
+    },
+    {
+      "model": "PyTorch 1D-CNN",
+      "validation_rows": 4070,
+      "MAE_cycles": 24.2801,
+      "RMSE_cycles": 31.3442,
+      "training_duration_sec": 8.9074,
+      "trainable_parameters": 5409,
+      "model_artifact_bytes": 25165,
+      "preprocessing_artifact_bytes": 1992,
+      "total_bundle_bytes": 27157,
+      "notes": "best_epoch=7/15"
+    }
+  ],
+  "lifecycle_fractions": [
+    {
+      "observation_point": "25%",
+      "fraction": 0.25,
+      "engines": 20,
+      "mean_actual_RUL": 152.55,
+      "model": "LightGBM",
+      "MAE_cycles": 30.7599,
+      "RMSE_cycles": 37.4357
+    },
+    {
+      "observation_point": "25%",
+      "fraction": 0.25,
+      "engines": 20,
+      "mean_actual_RUL": 152.55,
+      "model": "PyTorch MLP",
+      "MAE_cycles": 28.4056,
+      "RMSE_cycles": 32.6412
+    },
+    {
+      "observation_point": "25%",
+      "fraction": 0.25,
+      "engines": 20,
+      "mean_actual_RUL": 152.55,
+      "model": "PyTorch 1D-CNN",
+      "MAE_cycles": 27.9404,
+      "RMSE_cycles": 34.3749
+    },
+    {
+      "observation_point": "50%",
+      "fraction": 0.5,
+      "engines": 20,
+      "mean_actual_RUL": 101.65,
+      "model": "LightGBM",
+      "MAE_cycles": 25.9402,
+      "RMSE_cycles": 31.3511
+    },
+    {
+      "observation_point": "50%",
+      "fraction": 0.5,
+      "engines": 20,
+      "mean_actual_RUL": 101.65,
+      "model": "PyTorch MLP",
+      "MAE_cycles": 23.4853,
+      "RMSE_cycles": 29.296
+    },
+    {
+      "observation_point": "50%",
+      "fraction": 0.5,
+      "engines": 20,
+      "mean_actual_RUL": 101.65,
+      "model": "PyTorch 1D-CNN",
+      "MAE_cycles": 26.6122,
+      "RMSE_cycles": 31.6589
+    },
+    {
+      "observation_point": "75%",
+      "fraction": 0.75,
+      "engines": 20,
+      "mean_actual_RUL": 50.95,
+      "model": "LightGBM",
+      "MAE_cycles": 14.9688,
+      "RMSE_cycles": 18.8809
+    },
+    {
+      "observation_point": "75%",
+      "fraction": 0.75,
+      "engines": 20,
+      "mean_actual_RUL": 50.95,
+      "model": "PyTorch MLP",
+      "MAE_cycles": 16.9402,
+      "RMSE_cycles": 19.7722
+    },
+    {
+      "observation_point": "75%",
+      "fraction": 0.75,
+      "engines": 20,
+      "mean_actual_RUL": 50.95,
+      "model": "PyTorch 1D-CNN",
+      "MAE_cycles": 19.9248,
+      "RMSE_cycles": 23.6688
+    },
+    {
+      "observation_point": "90%",
+      "fraction": 0.9,
+      "engines": 20,
+      "mean_actual_RUL": 20.35,
+      "model": "LightGBM",
+      "MAE_cycles": 5.7187,
+      "RMSE_cycles": 8.4979
+    },
+    {
+      "observation_point": "90%",
+      "fraction": 0.9,
+      "engines": 20,
+      "mean_actual_RUL": 20.35,
+      "model": "PyTorch MLP",
+      "MAE_cycles": 8.6328,
+      "RMSE_cycles": 11.0697
+    },
+    {
+      "observation_point": "90%",
+      "fraction": 0.9,
+      "engines": 20,
+      "mean_actual_RUL": 20.35,
+      "model": "PyTorch 1D-CNN",
+      "MAE_cycles": 14.275,
+      "RMSE_cycles": 17.5794
+    },
+    {
+      "observation_point": "100% (Last Cycle Sanity Check, RUL=0)",
+      "fraction": 1.0,
+      "engines": 20,
+      "mean_actual_RUL": 0.0,
+      "model": "LightGBM",
+      "MAE_cycles": 3.8959,
+      "RMSE_cycles": 4.3688
+    },
+    {
+      "observation_point": "100% (Last Cycle Sanity Check, RUL=0)",
+      "fraction": 1.0,
+      "engines": 20,
+      "mean_actual_RUL": 0.0,
+      "model": "PyTorch MLP",
+      "MAE_cycles": 11.1124,
+      "RMSE_cycles": 12.6623
+    },
+    {
+      "observation_point": "100% (Last Cycle Sanity Check, RUL=0)",
+      "fraction": 1.0,
+      "engines": 20,
+      "mean_actual_RUL": 0.0,
+      "model": "PyTorch 1D-CNN",
+      "MAE_cycles": 17.5912,
+      "RMSE_cycles": 19.5645
+    }
+  ],
+  "rul_stage_breakdown": [
+    {
+      "rul_stage": "0-30",
+      "rows": 620,
+      "model": "LightGBM",
+      "MAE_cycles": 5.6926,
+      "RMSE_cycles": 8.1442
+    },
+    {
+      "rul_stage": "0-30",
+      "rows": 620,
+      "model": "PyTorch MLP",
+      "MAE_cycles": 10.2775,
+      "RMSE_cycles": 13.1203
+    },
+    {
+      "rul_stage": "0-30",
+      "rows": 620,
+      "model": "PyTorch 1D-CNN",
+      "MAE_cycles": 14.5663,
+      "RMSE_cycles": 18.1089
+    },
+    {
+      "rul_stage": "31-60",
+      "rows": 600,
+      "model": "LightGBM",
+      "MAE_cycles": 16.1696,
+      "RMSE_cycles": 21.263
+    },
+    {
+      "rul_stage": "31-60",
+      "rows": 600,
+      "model": "PyTorch MLP",
+      "MAE_cycles": 17.5966,
+      "RMSE_cycles": 21.633
+    },
+    {
+      "rul_stage": "31-60",
+      "rows": 600,
+      "model": "PyTorch 1D-CNN",
+      "MAE_cycles": 18.7727,
+      "RMSE_cycles": 23.0727
+    },
+    {
+      "rul_stage": "61-100",
+      "rows": 800,
+      "model": "LightGBM",
+      "MAE_cycles": 25.969,
+      "RMSE_cycles": 31.5014
+    },
+    {
+      "rul_stage": "61-100",
+      "rows": 800,
+      "model": "PyTorch MLP",
+      "MAE_cycles": 23.1165,
+      "RMSE_cycles": 27.7153
+    },
+    {
+      "rul_stage": "61-100",
+      "rows": 800,
+      "model": "PyTorch 1D-CNN",
+      "MAE_cycles": 26.2338,
+      "RMSE_cycles": 31.1937
+    },
+    {
+      "rul_stage": "101+",
+      "rows": 2050,
+      "model": "LightGBM",
+      "MAE_cycles": 29.2059,
+      "RMSE_cycles": 35.8163
+    },
+    {
+      "rul_stage": "101+",
+      "rows": 2050,
+      "model": "PyTorch MLP",
+      "MAE_cycles": 26.1035,
+      "RMSE_cycles": 33.0404
+    },
+    {
+      "rul_stage": "101+",
+      "rows": 2050,
+      "model": "PyTorch 1D-CNN",
+      "MAE_cycles": 28.0674,
+      "RMSE_cycles": 36.2742
+    }
+  ]
+}
