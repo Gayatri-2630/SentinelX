@@ -1,0 +1,2240 @@
+{
+  "methodology": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "python_version": "3.12.10",
+    "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+    "cpu_count_logical": 12,
+    "intra_op_num_threads": 4,
+    "inter_op_num_threads": 1,
+    "omp_num_threads": 4,
+    "independent_runs_per_config": 3,
+    "single_warmup": 100,
+    "single_reps": 1000,
+    "batch128_warmup": 20,
+    "batch128_reps": 200,
+    "full_val_rows": 4070,
+    "full_val_warmup": 5,
+    "full_val_reps": 30,
+    "init_reps": 10,
+    "memory_sampling_interval_ms": 2.0,
+    "memory_limitation_note": "RSS is sampled every 2 ms from a background psutil thread; transient sub-2 ms allocation spikes may be missed."
+  },
+  "exact_pytorch_fp32_validation": {
+    "mae_cycles": 21.85142995795688,
+    "rmse_cycles": 28.214487357977912
+  },
+  "summary": [
+    {
+      "runtime": "lightgbm",
+      "mode": "model_only",
+      "runs": 3,
+      "mae_cycles": 23.065961647319266,
+      "rmse_cycles": 30.297525181356974,
+      "mae_delta_vs_pt_fp32": 1.214531689362385,
+      "mae_pct_vs_pt_fp32": 5.558133685983927,
+      "rmse_delta_vs_pt_fp32": 2.083037823379062,
+      "rmse_pct_vs_pt_fp32": 7.382866103324975,
+      "model_artifact_bytes": 721636,
+      "preprocessing_artifact_bytes": 1992,
+      "total_bundle_bytes": 723628,
+      "bundle_reduction_pct_vs_pt_fp32": -3874.8860203240865,
+      "model_reduction_pct_vs_onnx_fp32": null,
+      "init_p50_ms_mean": 4.309633333333333,
+      "init_p50_ms_std": 0.22544016020517088,
+      "single_min_ms_mean": 0.4025,
+      "single_p50_ms_mean": 0.4649166666666667,
+      "single_p50_ms_std": 0.013599111490583966,
+      "single_p95_ms_mean": 0.7068049999999998,
+      "single_p95_ms_std": 0.026473947571149976,
+      "single_p95_ms_min": 0.685905,
+      "single_p95_ms_max": 0.7365749999999999,
+      "single_p99_ms_mean": 0.8915093333333332,
+      "single_p99_ms_std": 0.04422580073139815,
+      "batch128_p50_ms_mean": 1.3441166666666666,
+      "batch128_throughput_sps_mean": 90227.92329293466,
+      "batch128_throughput_sps_std": 1694.159948840711,
+      "full_val_throughput_sps_mean": 157946.37070122347,
+      "full_val_throughput_sps_std": 5601.815162124501,
+      "baseline_rss_mb_mean": 134.52734375,
+      "total_process_rss_mb_mean": 138.95572916666666,
+      "total_process_rss_mb_std": 0.18852799789310692,
+      "incremental_rss_mb_mean": 4.428385416666667,
+      "incremental_rss_mb_std": 0.07034865968354219,
+      "sampled_peak_rss_mb_mean": 138.95572916666666,
+      "sampled_peak_rss_mb_std": 0.18852799789310692,
+      "incremental_peak_rss_mb_mean": 4.428385416666667,
+      "incremental_peak_rss_mb_std": 0.07034865968354219
+    },
+    {
+      "runtime": "pytorch_fp32",
+      "mode": "model_only",
+      "runs": 3,
+      "mae_cycles": 21.85142995795688,
+      "rmse_cycles": 28.214487357977912,
+      "mae_delta_vs_pt_fp32": 0.0,
+      "mae_pct_vs_pt_fp32": 0.0,
+      "rmse_delta_vs_pt_fp32": 0.0,
+      "rmse_pct_vs_pt_fp32": 0.0,
+      "model_artifact_bytes": 16213,
+      "preprocessing_artifact_bytes": 1992,
+      "total_bundle_bytes": 18205,
+      "bundle_reduction_pct_vs_pt_fp32": 0.0,
+      "model_reduction_pct_vs_onnx_fp32": null,
+      "init_p50_ms_mean": 1.7816833333333335,
+      "init_p50_ms_std": 0.04554298336004513,
+      "single_min_ms_mean": 0.04103333333333333,
+      "single_p50_ms_mean": 0.049216666666666666,
+      "single_p50_ms_std": 0.008694298898320284,
+      "single_p95_ms_mean": 0.0917083333333333,
+      "single_p95_ms_std": 0.029400000141723358,
+      "single_p95_ms_min": 0.06230999999999999,
+      "single_p95_ms_max": 0.12111,
+      "single_p99_ms_mean": 0.23162466666666628,
+      "single_p99_ms_std": 0.09030633486823239,
+      "batch128_p50_ms_mean": 0.06013333333333334,
+      "batch128_throughput_sps_mean": 1772605.1766323347,
+      "batch128_throughput_sps_std": 34236.314075029244,
+      "full_val_throughput_sps_mean": 16709707.373616243,
+      "full_val_throughput_sps_std": 2608349.428475647,
+      "baseline_rss_mb_mean": 195.95963541666666,
+      "total_process_rss_mb_mean": 200.94921875,
+      "total_process_rss_mb_std": 0.3447473103706721,
+      "incremental_rss_mb_mean": 4.989583333333333,
+      "incremental_rss_mb_std": 0.28125904210002006,
+      "sampled_peak_rss_mb_mean": 200.99479166666666,
+      "sampled_peak_rss_mb_std": 0.3477732715037138,
+      "incremental_peak_rss_mb_mean": 5.03515625,
+      "incremental_peak_rss_mb_std": 0.28914166990151646
+    },
+    {
+      "runtime": "onnx_fp32",
+      "mode": "model_only",
+      "runs": 3,
+      "mae_cycles": 21.85143020235057,
+      "rmse_cycles": 28.214487384793845,
+      "mae_delta_vs_pt_fp32": 2.4439368928597105e-07,
+      "mae_pct_vs_pt_fp32": 1.1184333920306145e-06,
+      "rmse_delta_vs_pt_fp32": 2.6815932585577684e-08,
+      "rmse_pct_vs_pt_fp32": 9.50431324352779e-08,
+      "model_artifact_bytes": 21203,
+      "preprocessing_artifact_bytes": 1992,
+      "total_bundle_bytes": 23195,
+      "bundle_reduction_pct_vs_pt_fp32": -27.41005218346608,
+      "model_reduction_pct_vs_onnx_fp32": 0.0,
+      "init_p50_ms_mean": 4.4672833333333335,
+      "init_p50_ms_std": 0.46801643222576417,
+      "single_min_ms_mean": 0.01576666666666667,
+      "single_p50_ms_mean": 0.0165,
+      "single_p50_ms_std": 0.0,
+      "single_p95_ms_mean": 0.024016666666666648,
+      "single_p95_ms_std": 0.0007965916980067825,
+      "single_p95_ms_min": 0.023114999999999986,
+      "single_p95_ms_max": 0.024624999999999977,
+      "single_p99_ms_mean": 0.07749033333333329,
+      "single_p99_ms_std": 0.015937293256175374,
+      "batch128_p50_ms_mean": 0.037366666666666666,
+      "batch128_throughput_sps_mean": 3093833.693946036,
+      "batch128_throughput_sps_std": 189964.1532960418,
+      "full_val_throughput_sps_mean": 12068955.125813788,
+      "full_val_throughput_sps_std": 1227574.0550700095,
+      "baseline_rss_mb_mean": 51.06640625,
+      "total_process_rss_mb_mean": 61.024739583333336,
+      "total_process_rss_mb_std": 0.12815437290342782,
+      "incremental_rss_mb_mean": 9.958333333333334,
+      "incremental_rss_mb_std": 0.07657977058610735,
+      "sampled_peak_rss_mb_mean": 61.024739583333336,
+      "sampled_peak_rss_mb_std": 0.12815437290342782,
+      "incremental_peak_rss_mb_mean": 9.958333333333334,
+      "incremental_peak_rss_mb_std": 0.07657977058610735
+    },
+    {
+      "runtime": "onnx_int8_dynamic",
+      "mode": "model_only",
+      "runs": 3,
+      "mae_cycles": 21.862811470558952,
+      "rmse_cycles": 28.228154937810565,
+      "mae_delta_vs_pt_fp32": 0.011381512602071098,
+      "mae_pct_vs_pt_fp32": 0.05208589380177696,
+      "rmse_delta_vs_pt_fp32": 0.013667579832652876,
+      "rmse_pct_vs_pt_fp32": 0.04844170889671769,
+      "model_artifact_bytes": 9691,
+      "preprocessing_artifact_bytes": 1992,
+      "total_bundle_bytes": 11683,
+      "bundle_reduction_pct_vs_pt_fp32": 35.82532271354024,
+      "model_reduction_pct_vs_onnx_fp32": 54.29420365042683,
+      "init_p50_ms_mean": 5.0278,
+      "init_p50_ms_std": 2.373149180414076,
+      "single_min_ms_mean": 0.0213,
+      "single_p50_ms_mean": 0.02223333333333333,
+      "single_p50_ms_std": 0.00045092497528229016,
+      "single_p95_ms_mean": 0.033734999999999994,
+      "single_p95_ms_std": 0.005178240531300185,
+      "single_p95_ms_min": 0.027904999999999996,
+      "single_p95_ms_max": 0.0378,
+      "single_p99_ms_mean": 0.11101166666666662,
+      "single_p99_ms_std": 0.034901424073142576,
+      "batch128_p50_ms_mean": 0.04663333333333333,
+      "batch128_throughput_sps_mean": 2516317.1823721603,
+      "batch128_throughput_sps_std": 234227.46444802327,
+      "full_val_throughput_sps_mean": 10393683.916385362,
+      "full_val_throughput_sps_std": 1079205.5804254184,
+      "baseline_rss_mb_mean": 51.057291666666664,
+      "total_process_rss_mb_mean": 60.846354166666664,
+      "total_process_rss_mb_std": 0.11940182263012501,
+      "incremental_rss_mb_mean": 9.7890625,
+      "incremental_rss_mb_std": 0.010334966058846057,
+      "sampled_peak_rss_mb_mean": 60.846354166666664,
+      "sampled_peak_rss_mb_std": 0.11940182263012501,
+      "incremental_peak_rss_mb_mean": 9.7890625,
+      "incremental_peak_rss_mb_std": 0.010334966058846057
+    },
+    {
+      "runtime": "onnx_int8_static_qdq",
+      "mode": "model_only",
+      "runs": 3,
+      "mae_cycles": 21.885359743244816,
+      "rmse_cycles": 28.249549928796128,
+      "mae_delta_vs_pt_fp32": 0.03392978528793478,
+      "mae_pct_vs_pt_fp32": 0.15527489666908384,
+      "rmse_delta_vs_pt_fp32": 0.03506257081821573,
+      "rmse_pct_vs_pt_fp32": 0.12427151474826091,
+      "model_artifact_bytes": 13712,
+      "preprocessing_artifact_bytes": 1992,
+      "total_bundle_bytes": 15704,
+      "bundle_reduction_pct_vs_pt_fp32": 13.737984070310356,
+      "model_reduction_pct_vs_onnx_fp32": 35.32990614535679,
+      "init_p50_ms_mean": 5.356683333333334,
+      "init_p50_ms_std": 0.6033129791686348,
+      "single_min_ms_mean": 0.022066666666666665,
+      "single_p50_ms_mean": 0.026266666666666664,
+      "single_p50_ms_std": 0.00652405804184277,
+      "single_p95_ms_mean": 0.040506666666666656,
+      "single_p95_ms_std": 0.008078985600515285,
+      "single_p95_ms_min": 0.035205,
+      "single_p95_ms_max": 0.049804999999999995,
+      "single_p99_ms_mean": 0.10498566666666664,
+      "single_p99_ms_std": 0.018503834206275542,
+      "batch128_p50_ms_mean": 0.049383333333333335,
+      "batch128_throughput_sps_mean": 2297445.554442888,
+      "batch128_throughput_sps_std": 176928.65140679892,
+      "full_val_throughput_sps_mean": 8095107.892880295,
+      "full_val_throughput_sps_std": 1105215.7375140486,
+      "baseline_rss_mb_mean": 51.21875,
+      "total_process_rss_mb_mean": 61.334635416666664,
+      "total_process_rss_mb_std": 0.1093982490171613,
+      "incremental_rss_mb_mean": 10.115885416666666,
+      "incremental_rss_mb_std": 0.09012636708683443,
+      "sampled_peak_rss_mb_mean": 61.334635416666664,
+      "sampled_peak_rss_mb_std": 0.1093982490171613,
+      "incremental_peak_rss_mb_mean": 10.115885416666666,
+      "incremental_peak_rss_mb_std": 0.09012636708683443
+    },
+    {
+      "runtime": "lightgbm",
+      "mode": "end_to_end",
+      "runs": 3,
+      "mae_cycles": 23.065961647319266,
+      "rmse_cycles": 30.297525181356974,
+      "mae_delta_vs_pt_fp32": 1.214531689362385,
+      "mae_pct_vs_pt_fp32": 5.558133685983927,
+      "rmse_delta_vs_pt_fp32": 2.083037823379062,
+      "rmse_pct_vs_pt_fp32": 7.382866103324975,
+      "model_artifact_bytes": 721636,
+      "preprocessing_artifact_bytes": 1992,
+      "total_bundle_bytes": 723628,
+      "bundle_reduction_pct_vs_pt_fp32": -3874.8860203240865,
+      "model_reduction_pct_vs_onnx_fp32": null,
+      "init_p50_ms_mean": 5.898,
+      "init_p50_ms_std": 1.1058566498421027,
+      "single_min_ms_mean": 1.0261,
+      "single_p50_ms_mean": 1.3993,
+      "single_p50_ms_std": 0.039608805839106025,
+      "single_p95_ms_mean": 2.226571666666666,
+      "single_p95_ms_std": 0.048480680774235854,
+      "single_p95_ms_min": 2.191709999999999,
+      "single_p95_ms_max": 2.281935,
+      "single_p99_ms_mean": 2.718610333333333,
+      "single_p99_ms_std": 0.0640162963965688,
+      "batch128_p50_ms_mean": 2.5565166666666665,
+      "batch128_throughput_sps_mean": 48997.061795730224,
+      "batch128_throughput_sps_std": 2977.1837628567328,
+      "full_val_throughput_sps_mean": 129862.68288962966,
+      "full_val_throughput_sps_std": 8818.532180470842,
+      "baseline_rss_mb_mean": 135.27083333333334,
+      "total_process_rss_mb_mean": 140.90494791666666,
+      "total_process_rss_mb_std": 0.1964549917973156,
+      "incremental_rss_mb_mean": 5.634114583333333,
+      "incremental_rss_mb_std": 0.203325221832741,
+      "sampled_peak_rss_mb_mean": 140.90494791666666,
+      "sampled_peak_rss_mb_std": 0.1964549917973156,
+      "incremental_peak_rss_mb_mean": 5.634114583333333,
+      "incremental_peak_rss_mb_std": 0.203325221832741
+    },
+    {
+      "runtime": "pytorch_fp32",
+      "mode": "end_to_end",
+      "runs": 3,
+      "mae_cycles": 21.85142995795688,
+      "rmse_cycles": 28.214487357977912,
+      "mae_delta_vs_pt_fp32": 0.0,
+      "mae_pct_vs_pt_fp32": 0.0,
+      "rmse_delta_vs_pt_fp32": 0.0,
+      "rmse_pct_vs_pt_fp32": 0.0,
+      "model_artifact_bytes": 16213,
+      "preprocessing_artifact_bytes": 1992,
+      "total_bundle_bytes": 18205,
+      "bundle_reduction_pct_vs_pt_fp32": 0.0,
+      "model_reduction_pct_vs_onnx_fp32": null,
+      "init_p50_ms_mean": 5.895533333333333,
+      "init_p50_ms_std": 2.8329515413845914,
+      "single_min_ms_mean": 1.2651999999999999,
+      "single_p50_ms_mean": 1.6192166666666667,
+      "single_p50_ms_std": 0.7074817671384425,
+      "single_p95_ms_mean": 3.153819999999999,
+      "single_p95_ms_std": 0.9000890545246071,
+      "single_p95_ms_min": 2.217064999999998,
+      "single_p95_ms_max": 4.012104999999999,
+      "single_p99_ms_mean": 4.081077333333332,
+      "single_p99_ms_std": 1.1926952676926048,
+      "batch128_p50_ms_mean": 1.8152666666666664,
+      "batch128_throughput_sps_mean": 76380.96268947086,
+      "batch128_throughput_sps_std": 32757.4096574615,
+      "full_val_throughput_sps_mean": 1373982.670581699,
+      "full_val_throughput_sps_std": 695944.4530728552,
+      "baseline_rss_mb_mean": 283.3346354166667,
+      "total_process_rss_mb_mean": 292.5390625,
+      "total_process_rss_mb_std": 0.5422938701493523,
+      "incremental_rss_mb_mean": 9.204427083333334,
+      "incremental_rss_mb_std": 0.6209135613884962,
+      "sampled_peak_rss_mb_mean": 292.5390625,
+      "sampled_peak_rss_mb_std": 0.5422938701493523,
+      "incremental_peak_rss_mb_mean": 9.204427083333334,
+      "incremental_peak_rss_mb_std": 0.6209135613884962
+    },
+    {
+      "runtime": "onnx_fp32",
+      "mode": "end_to_end",
+      "runs": 3,
+      "mae_cycles": 21.85143020235057,
+      "rmse_cycles": 28.214487384793845,
+      "mae_delta_vs_pt_fp32": 2.4439368928597105e-07,
+      "mae_pct_vs_pt_fp32": 1.1184333920306145e-06,
+      "rmse_delta_vs_pt_fp32": 2.6815932585577684e-08,
+      "rmse_pct_vs_pt_fp32": 9.50431324352779e-08,
+      "model_artifact_bytes": 21203,
+      "preprocessing_artifact_bytes": 1992,
+      "total_bundle_bytes": 23195,
+      "bundle_reduction_pct_vs_pt_fp32": -27.41005218346608,
+      "model_reduction_pct_vs_onnx_fp32": 0.0,
+      "init_p50_ms_mean": 8.458633333333333,
+      "init_p50_ms_std": 1.3494743498241577,
+      "single_min_ms_mean": 1.2895,
+      "single_p50_ms_mean": 1.5517666666666667,
+      "single_p50_ms_std": 0.024413998716583275,
+      "single_p95_ms_mean": 2.9128249999999998,
+      "single_p95_ms_std": 0.5011604726781633,
+      "single_p95_ms_min": 2.4454749999999996,
+      "single_p95_ms_max": 3.4420499999999996,
+      "single_p99_ms_mean": 3.9539179999999994,
+      "single_p99_ms_std": 0.7980419370315073,
+      "batch128_p50_ms_mean": 1.7939333333333334,
+      "batch128_throughput_sps_mean": 67873.97959964292,
+      "batch128_throughput_sps_std": 2732.343030344007,
+      "full_val_throughput_sps_mean": 1002726.5224405918,
+      "full_val_throughput_sps_std": 49734.16677686182,
+      "baseline_rss_mb_mean": 148.3828125,
+      "total_process_rss_mb_mean": 163.23046875,
+      "total_process_rss_mb_std": 0.2627660946694084,
+      "incremental_rss_mb_mean": 14.84765625,
+      "incremental_rss_mb_std": 0.1457926375509494,
+      "sampled_peak_rss_mb_mean": 163.35807291666666,
+      "sampled_peak_rss_mb_std": 0.296626472179062,
+      "incremental_peak_rss_mb_mean": 14.975260416666666,
+      "incremental_peak_rss_mb_std": 0.14917238590351042
+    },
+    {
+      "runtime": "onnx_int8_dynamic",
+      "mode": "end_to_end",
+      "runs": 3,
+      "mae_cycles": 21.862811470558952,
+      "rmse_cycles": 28.228154937810565,
+      "mae_delta_vs_pt_fp32": 0.011381512602071098,
+      "mae_pct_vs_pt_fp32": 0.05208589380177696,
+      "rmse_delta_vs_pt_fp32": 0.013667579832652876,
+      "rmse_pct_vs_pt_fp32": 0.04844170889671769,
+      "model_artifact_bytes": 9691,
+      "preprocessing_artifact_bytes": 1992,
+      "total_bundle_bytes": 11683,
+      "bundle_reduction_pct_vs_pt_fp32": 35.82532271354024,
+      "model_reduction_pct_vs_onnx_fp32": 54.29420365042683,
+      "init_p50_ms_mean": 6.627466666666667,
+      "init_p50_ms_std": 2.351732663555391,
+      "single_min_ms_mean": 1.301,
+      "single_p50_ms_mean": 1.6534333333333333,
+      "single_p50_ms_std": 0.12936043959933557,
+      "single_p95_ms_mean": 2.9383766666666653,
+      "single_p95_ms_std": 0.28192451189694967,
+      "single_p95_ms_min": 2.625839999999999,
+      "single_p95_ms_max": 3.173524999999999,
+      "single_p99_ms_mean": 3.853145,
+      "single_p99_ms_std": 0.5621854452998578,
+      "batch128_p50_ms_mean": 1.8180666666666667,
+      "batch128_throughput_sps_mean": 67137.263028887,
+      "batch128_throughput_sps_std": 2967.743629766636,
+      "full_val_throughput_sps_mean": 959195.6622940773,
+      "full_val_throughput_sps_std": 59501.726388092,
+      "baseline_rss_mb_mean": 148.546875,
+      "total_process_rss_mb_mean": 162.57942708333334,
+      "total_process_rss_mb_std": 0.7397815993782528,
+      "incremental_rss_mb_mean": 14.032552083333334,
+      "incremental_rss_mb_std": 0.6984691046633851,
+      "sampled_peak_rss_mb_mean": 163.43619791666666,
+      "sampled_peak_rss_mb_std": 0.1206729921260173,
+      "incremental_peak_rss_mb_mean": 14.889322916666666,
+      "incremental_peak_rss_mb_std": 0.021513947450336336
+    },
+    {
+      "runtime": "onnx_int8_static_qdq",
+      "mode": "end_to_end",
+      "runs": 3,
+      "mae_cycles": 21.885359743244816,
+      "rmse_cycles": 28.249549928796128,
+      "mae_delta_vs_pt_fp32": 0.03392978528793478,
+      "mae_pct_vs_pt_fp32": 0.15527489666908384,
+      "rmse_delta_vs_pt_fp32": 0.03506257081821573,
+      "rmse_pct_vs_pt_fp32": 0.12427151474826091,
+      "model_artifact_bytes": 13712,
+      "preprocessing_artifact_bytes": 1992,
+      "total_bundle_bytes": 15704,
+      "bundle_reduction_pct_vs_pt_fp32": 13.737984070310356,
+      "model_reduction_pct_vs_onnx_fp32": 35.32990614535679,
+      "init_p50_ms_mean": 6.2956666666666665,
+      "init_p50_ms_std": 1.15183116963092,
+      "single_min_ms_mean": 1.3045666666666667,
+      "single_p50_ms_mean": 1.6292333333333335,
+      "single_p50_ms_std": 0.036885848686634956,
+      "single_p95_ms_mean": 3.1342483333333324,
+      "single_p95_ms_std": 0.27878693048335923,
+      "single_p95_ms_min": 2.9662649999999995,
+      "single_p95_ms_max": 3.4560599999999995,
+      "single_p99_ms_mean": 4.068415333333333,
+      "single_p99_ms_std": 0.765605058533662,
+      "batch128_p50_ms_mean": 1.8199999999999996,
+      "batch128_throughput_sps_mean": 66657.59277918393,
+      "batch128_throughput_sps_std": 1319.0026385255594,
+      "full_val_throughput_sps_mean": 964565.7532708691,
+      "full_val_throughput_sps_std": 16656.0817155588,
+      "baseline_rss_mb_mean": 148.46223958333334,
+      "total_process_rss_mb_mean": 163.5234375,
+      "total_process_rss_mb_std": 0.2967721861441028,
+      "incremental_rss_mb_mean": 15.061197916666666,
+      "incremental_rss_mb_std": 0.4002016195157396,
+      "sampled_peak_rss_mb_mean": 163.58463541666666,
+      "sampled_peak_rss_mb_std": 0.19399293825071529,
+      "incremental_peak_rss_mb_mean": 15.122395833333334,
+      "incremental_peak_rss_mb_std": 0.2973970875265439
+    }
+  ],
+  "raw_runs": [
+    {
+      "runtime": "lightgbm",
+      "mode": "model_only",
+      "meta": {
+        "execution_provider": "LightGBM CPU",
+        "intra_op_num_threads": 4,
+        "inter_op_num_threads": 1,
+        "model_file": "C:\\Users\\Gayatri\\SentinelX\\models\\v2\\stage1\\lightgbm\\model.joblib",
+        "requires_preprocessing": false
+      },
+      "imports_verified": {
+        "torch_imported": false,
+        "onnxruntime_imported": false,
+        "lightgbm_imported": true
+      },
+      "validation_rows": 4070,
+      "mae_cycles": 23.065961647319266,
+      "rmse_cycles": 30.297525181356974,
+      "init_ms": {
+        "min_ms": 3.671,
+        "p50_ms": 4.558249999999999,
+        "p95_ms": 21.75451999999997,
+        "p99_ms": 32.66842400000001,
+        "mean_ms": 7.456230000000001
+      },
+      "single_latency_ms": {
+        "min_ms": 0.3982,
+        "p50_ms": 0.44945,
+        "p95_ms": 0.6979349999999999,
+        "p99_ms": 0.8554599999999998,
+        "mean_ms": 0.48286809999999997
+      },
+      "batch128_latency_ms": {
+        "min_ms": 1.1192,
+        "p50_ms": 1.3469000000000002,
+        "p95_ms": 1.9287349999999992,
+        "p99_ms": 2.094077999999999,
+        "mean_ms": 1.4066679999999996
+      },
+      "batch128_throughput_sps": 90995.17441215698,
+      "full_val_latency_ms": {
+        "min_ms": 22.824,
+        "p50_ms": 24.7471,
+        "p95_ms": 29.33842,
+        "p99_ms": 30.024316,
+        "mean_ms": 25.32368333333333
+      },
+      "full_val_throughput_sps": 160719.1160316989,
+      "memory_mb": {
+        "sampling_interval_ms": 2.0,
+        "baseline_rss_mb": 134.296875,
+        "post_load_rss_mb": 137.33984375,
+        "total_process_rss_mb": 138.796875,
+        "incremental_load_rss_mb": 3.04296875,
+        "incremental_rss_mb": 4.5,
+        "sampled_peak_rss_mb": 138.796875,
+        "incremental_peak_rss_mb": 4.5
+      },
+      "run_index": 1
+    },
+    {
+      "runtime": "lightgbm",
+      "mode": "model_only",
+      "meta": {
+        "execution_provider": "LightGBM CPU",
+        "intra_op_num_threads": 4,
+        "inter_op_num_threads": 1,
+        "model_file": "C:\\Users\\Gayatri\\SentinelX\\models\\v2\\stage1\\lightgbm\\model.joblib",
+        "requires_preprocessing": false
+      },
+      "imports_verified": {
+        "torch_imported": false,
+        "onnxruntime_imported": false,
+        "lightgbm_imported": true
+      },
+      "validation_rows": 4070,
+      "mae_cycles": 23.065961647319266,
+      "rmse_cycles": 30.297525181356974,
+      "init_ms": {
+        "min_ms": 3.7469,
+        "p50_ms": 4.1185,
+        "p95_ms": 5.507784999999998,
+        "p99_ms": 6.259717,
+        "mean_ms": 4.272970000000001
+      },
+      "single_latency_ms": {
+        "min_ms": 0.4,
+        "p50_ms": 0.4703,
+        "p95_ms": 0.7365749999999999,
+        "p99_ms": 0.9408589999999999,
+        "mean_ms": 0.5142984
+      },
+      "batch128_latency_ms": {
+        "min_ms": 1.1257,
+        "p50_ms": 1.3853,
+        "p95_ms": 1.9812749999999995,
+        "p99_ms": 2.3620729999999996,
+        "mean_ms": 1.4498355
+      },
+      "batch128_throughput_sps": 88285.87794960187,
+      "full_val_latency_ms": {
+        "min_ms": 22.6603,
+        "p50_ms": 24.3671,
+        "p95_ms": 29.38999,
+        "p99_ms": 29.710235,
+        "mean_ms": 25.182363333333335
+      },
+      "full_val_throughput_sps": 161621.0498643958,
+      "memory_mb": {
+        "sampling_interval_ms": 2.0,
+        "baseline_rss_mb": 134.546875,
+        "post_load_rss_mb": 137.359375,
+        "total_process_rss_mb": 138.90625,
+        "incremental_load_rss_mb": 2.8125,
+        "incremental_rss_mb": 4.359375,
+        "sampled_peak_rss_mb": 138.90625,
+        "incremental_peak_rss_mb": 4.359375
+      },
+      "run_index": 2
+    },
+    {
+      "runtime": "lightgbm",
+      "mode": "model_only",
+      "meta": {
+        "execution_provider": "LightGBM CPU",
+        "intra_op_num_threads": 4,
+        "inter_op_num_threads": 1,
+        "model_file": "C:\\Users\\Gayatri\\SentinelX\\models\\v2\\stage1\\lightgbm\\model.joblib",
+        "requires_preprocessing": false
+      },
+      "imports_verified": {
+        "torch_imported": false,
+        "onnxruntime_imported": false,
+        "lightgbm_imported": true
+      },
+      "validation_rows": 4070,
+      "mae_cycles": 23.065961647319266,
+      "rmse_cycles": 30.297525181356974,
+      "init_ms": {
+        "min_ms": 3.6891,
+        "p50_ms": 4.25215,
+        "p95_ms": 5.609065,
+        "p99_ms": 5.627893,
+        "mean_ms": 4.581860000000001
+      },
+      "single_latency_ms": {
+        "min_ms": 0.4093,
+        "p50_ms": 0.475,
+        "p95_ms": 0.685905,
+        "p99_ms": 0.8782089999999999,
+        "mean_ms": 0.5122327
+      },
+      "batch128_latency_ms": {
+        "min_ms": 1.1321,
+        "p50_ms": 1.30015,
+        "p95_ms": 1.9527599999999998,
+        "p99_ms": 2.191701999999999,
+        "mean_ms": 1.400396
+      },
+      "batch128_throughput_sps": 91402.71751704518,
+      "full_val_latency_ms": {
+        "min_ms": 22.9189,
+        "p50_ms": 26.617150000000002,
+        "p95_ms": 30.219955,
+        "p99_ms": 30.675536,
+        "mean_ms": 26.86487333333333
+      },
+      "full_val_throughput_sps": 151498.94620757567,
+      "memory_mb": {
+        "sampling_interval_ms": 2.0,
+        "baseline_rss_mb": 134.73828125,
+        "post_load_rss_mb": 137.68359375,
+        "total_process_rss_mb": 139.1640625,
+        "incremental_load_rss_mb": 2.9453125,
+        "incremental_rss_mb": 4.42578125,
+        "sampled_peak_rss_mb": 139.1640625,
+        "incremental_peak_rss_mb": 4.42578125
+      },
+      "run_index": 3
+    },
+    {
+      "runtime": "pytorch_fp32",
+      "mode": "model_only",
+      "meta": {
+        "execution_provider": "PyTorch CPU",
+        "intra_op_num_threads": 4,
+        "inter_op_num_threads": 1,
+        "model_file": "C:\\Users\\Gayatri\\SentinelX\\models\\v2\\stage1\\mlp\\weights.pt",
+        "requires_preprocessing": false
+      },
+      "imports_verified": {
+        "torch_imported": true,
+        "onnxruntime_imported": false,
+        "lightgbm_imported": false
+      },
+      "validation_rows": 4070,
+      "mae_cycles": 21.85142995795688,
+      "rmse_cycles": 28.214487357977912,
+      "init_ms": {
+        "min_ms": 1.5907,
+        "p50_ms": 1.74925,
+        "p95_ms": 5.026339999999996,
+        "p99_ms": 6.605588000000001,
+        "mean_ms": 2.3476
+      },
+      "single_latency_ms": {
+        "min_ms": 0.0421,
+        "p50_ms": 0.0439,
+        "p95_ms": 0.06230999999999999,
+        "p99_ms": 0.15692999999999988,
+        "mean_ms": 0.0491131
+      },
+      "batch128_latency_ms": {
+        "min_ms": 0.0537,
+        "p50_ms": 0.057499999999999996,
+        "p95_ms": 0.19964999999999997,
+        "p99_ms": 0.32317899999999994,
+        "mean_ms": 0.07375599999999999
+      },
+      "batch128_throughput_sps": 1735452.0310212052,
+      "full_val_latency_ms": {
+        "min_ms": 0.1907,
+        "p50_ms": 0.2064,
+        "p95_ms": 0.29091,
+        "p99_ms": 0.3601310000000001,
+        "mean_ms": 0.21707
+      },
+      "full_val_throughput_sps": 18749712.07444603,
+      "memory_mb": {
+        "sampling_interval_ms": 2.0,
+        "baseline_rss_mb": 196.11328125,
+        "post_load_rss_mb": 197.171875,
+        "total_process_rss_mb": 200.8203125,
+        "incremental_load_rss_mb": 1.05859375,
+        "incremental_rss_mb": 4.70703125,
+        "sampled_peak_rss_mb": 200.85546875,
+        "incremental_peak_rss_mb": 4.7421875
+      },
+      "run_index": 1
+    },
+    {
+      "runtime": "pytorch_fp32",
+      "mode": "model_only",
+      "meta": {
+        "execution_provider": "PyTorch CPU",
+        "intra_op_num_threads": 4,
+        "inter_op_num_threads": 1,
+        "model_file": "C:\\Users\\Gayatri\\SentinelX\\models\\v2\\stage1\\mlp\\weights.pt",
+        "requires_preprocessing": false
+      },
+      "imports_verified": {
+        "torch_imported": true,
+        "onnxruntime_imported": false,
+        "lightgbm_imported": false
+      },
+      "validation_rows": 4070,
+      "mae_cycles": 21.85142995795688,
+      "rmse_cycles": 28.214487357977912,
+      "init_ms": {
+        "min_ms": 1.6263,
+        "p50_ms": 1.76205,
+        "p95_ms": 5.766539999999994,
+        "p99_ms": 7.831788000000001,
+        "mean_ms": 2.5090100000000004
+      },
+      "single_latency_ms": {
+        "min_ms": 0.0428,
+        "p50_ms": 0.05925,
+        "p95_ms": 0.12111,
+        "p99_ms": 0.33198599999999967,
+        "mean_ms": 0.06902979999999999
+      },
+      "batch128_latency_ms": {
+        "min_ms": 0.0561,
+        "p50_ms": 0.0619,
+        "p95_ms": 0.0947149999999999,
+        "p99_ms": 0.3207889999999999,
+        "mean_ms": 0.0709975
+      },
+      "batch128_throughput_sps": 1802880.3831120813,
+      "full_val_latency_ms": {
+        "min_ms": 0.2049,
+        "p50_ms": 0.21665,
+        "p95_ms": 0.308235,
+        "p99_ms": 0.4037180000000001,
+        "mean_ms": 0.23113666666666666
+      },
+      "full_val_throughput_sps": 17608629.814972386,
+      "memory_mb": {
+        "sampling_interval_ms": 2.0,
+        "baseline_rss_mb": 195.6953125,
+        "post_load_rss_mb": 196.87890625,
+        "total_process_rss_mb": 200.6875,
+        "incremental_load_rss_mb": 1.18359375,
+        "incremental_rss_mb": 4.9921875,
+        "sampled_peak_rss_mb": 200.73828125,
+        "incremental_peak_rss_mb": 5.04296875
+      },
+      "run_index": 2
+    },
+    {
+      "runtime": "pytorch_fp32",
+      "mode": "model_only",
+      "meta": {
+        "execution_provider": "PyTorch CPU",
+        "intra_op_num_threads": 4,
+        "inter_op_num_threads": 1,
+        "model_file": "C:\\Users\\Gayatri\\SentinelX\\models\\v2\\stage1\\mlp\\weights.pt",
+        "requires_preprocessing": false
+      },
+      "imports_verified": {
+        "torch_imported": true,
+        "onnxruntime_imported": false,
+        "lightgbm_imported": false
+      },
+      "validation_rows": 4070,
+      "mae_cycles": 21.85142995795688,
+      "rmse_cycles": 28.214487357977912,
+      "init_ms": {
+        "min_ms": 1.6941,
+        "p50_ms": 1.8337500000000002,
+        "p95_ms": 5.9343149999999945,
+        "p99_ms": 7.793823,
+        "mean_ms": 2.67674
+      },
+      "single_latency_ms": {
+        "min_ms": 0.0382,
+        "p50_ms": 0.0445,
+        "p95_ms": 0.09170499999999991,
+        "p99_ms": 0.2059579999999993,
+        "mean_ms": 0.052384
+      },
+      "batch128_latency_ms": {
+        "min_ms": 0.0586,
+        "p50_ms": 0.061,
+        "p95_ms": 0.11384999999999906,
+        "p99_ms": 0.23304999999999967,
+        "mean_ms": 0.07193100000000001
+      },
+      "batch128_throughput_sps": 1779483.1157637178,
+      "full_val_latency_ms": {
+        "min_ms": 0.2048,
+        "p50_ms": 0.23515,
+        "p95_ms": 0.5607699999999998,
+        "p99_ms": 0.595433,
+        "mean_ms": 0.2955533333333333
+      },
+      "full_val_throughput_sps": 13770780.231430314,
+      "memory_mb": {
+        "sampling_interval_ms": 2.0,
+        "baseline_rss_mb": 196.0703125,
+        "post_load_rss_mb": 197.08984375,
+        "total_process_rss_mb": 201.33984375,
+        "incremental_load_rss_mb": 1.01953125,
+        "incremental_rss_mb": 5.26953125,
+        "sampled_peak_rss_mb": 201.390625,
+        "incremental_peak_rss_mb": 5.3203125
+      },
+      "run_index": 3
+    },
+    {
+      "runtime": "onnx_fp32",
+      "mode": "model_only",
+      "meta": {
+        "execution_provider": "CPUExecutionProvider",
+        "intra_op_num_threads": 4,
+        "inter_op_num_threads": 1,
+        "model_file": "C:\\Users\\Gayatri\\SentinelX\\models\\v2\\stage2\\mlp_fp32.onnx",
+        "requires_preprocessing": false
+      },
+      "imports_verified": {
+        "torch_imported": false,
+        "onnxruntime_imported": true,
+        "lightgbm_imported": false
+      },
+      "validation_rows": 4070,
+      "mae_cycles": 21.85143020235057,
+      "rmse_cycles": 28.214487384793845,
+      "init_ms": {
+        "min_ms": 2.9915,
+        "p50_ms": 4.51485,
+        "p95_ms": 12.100409999999993,
+        "p99_ms": 14.946642000000002,
+        "mean_ms": 5.5825000000000005
+      },
+      "single_latency_ms": {
+        "min_ms": 0.0157,
+        "p50_ms": 0.0165,
+        "p95_ms": 0.024624999999999977,
+        "p99_ms": 0.07379399999999992,
+        "mean_ms": 0.019194700000000002
+      },
+      "batch128_latency_ms": {
+        "min_ms": 0.0345,
+        "p50_ms": 0.0373,
+        "p95_ms": 0.05966999999999997,
+        "p99_ms": 0.22026099999999985,
+        "mean_ms": 0.044382000000000005
+      },
+      "batch128_throughput_sps": 2884052.093190933,
+      "full_val_latency_ms": {
+        "min_ms": 0.2996,
+        "p50_ms": 0.30400000000000005,
+        "p95_ms": 0.333705,
+        "p99_ms": 0.37836400000000003,
+        "mean_ms": 0.3114033333333334
+      },
+      "full_val_throughput_sps": 13069866.518234655,
+      "memory_mb": {
+        "sampling_interval_ms": 2.0,
+        "baseline_rss_mb": 51.078125,
+        "post_load_rss_mb": 57.54296875,
+        "total_process_rss_mb": 60.96484375,
+        "incremental_load_rss_mb": 6.46484375,
+        "incremental_rss_mb": 9.88671875,
+        "sampled_peak_rss_mb": 60.96484375,
+        "incremental_peak_rss_mb": 9.88671875
+      },
+      "run_index": 1
+    },
+    {
+      "runtime": "onnx_fp32",
+      "mode": "model_only",
+      "meta": {
+        "execution_provider": "CPUExecutionProvider",
+        "intra_op_num_threads": 4,
+        "inter_op_num_threads": 1,
+        "model_file": "C:\\Users\\Gayatri\\SentinelX\\models\\v2\\stage2\\mlp_fp32.onnx",
+        "requires_preprocessing": false
+      },
+      "imports_verified": {
+        "torch_imported": false,
+        "onnxruntime_imported": true,
+        "lightgbm_imported": false
+      },
+      "validation_rows": 4070,
+      "mae_cycles": 21.85143020235057,
+      "rmse_cycles": 28.214487384793845,
+      "init_ms": {
+        "min_ms": 2.8594,
+        "p50_ms": 3.9773,
+        "p95_ms": 16.519014999999982,
+        "p99_ms": 22.681963000000003,
+        "mean_ms": 6.31661
+      },
+      "single_latency_ms": {
+        "min_ms": 0.0158,
+        "p50_ms": 0.0165,
+        "p95_ms": 0.02430999999999999,
+        "p99_ms": 0.06372599999999998,
+        "mean_ms": 0.018653
+      },
+      "batch128_latency_ms": {
+        "min_ms": 0.0345,
+        "p50_ms": 0.0374,
+        "p95_ms": 0.042034999999999954,
+        "p99_ms": 0.09745999999999985,
+        "mean_ms": 0.0393335
+      },
+      "batch128_throughput_sps": 3254223.49905297,
+      "full_val_latency_ms": {
+        "min_ms": 0.3107,
+        "p50_ms": 0.3214,
+        "p95_ms": 0.362355,
+        "p99_ms": 0.37856900000000004,
+        "mean_ms": 0.3272300000000001
+      },
+      "full_val_throughput_sps": 12437734.926504292,
+      "memory_mb": {
+        "sampling_interval_ms": 2.0,
+        "baseline_rss_mb": 50.98828125,
+        "post_load_rss_mb": 57.4921875,
+        "total_process_rss_mb": 60.9375,
+        "incremental_load_rss_mb": 6.50390625,
+        "incremental_rss_mb": 9.94921875,
+        "sampled_peak_rss_mb": 60.9375,
+        "incremental_peak_rss_mb": 9.94921875
+      },
+      "run_index": 2
+    },
+    {
+      "runtime": "onnx_fp32",
+      "mode": "model_only",
+      "meta": {
+        "execution_provider": "CPUExecutionProvider",
+        "intra_op_num_threads": 4,
+        "inter_op_num_threads": 1,
+        "model_file": "C:\\Users\\Gayatri\\SentinelX\\models\\v2\\stage2\\mlp_fp32.onnx",
+        "requires_preprocessing": false
+      },
+      "imports_verified": {
+        "torch_imported": false,
+        "onnxruntime_imported": true,
+        "lightgbm_imported": false
+      },
+      "validation_rows": 4070,
+      "mae_cycles": 21.85143020235057,
+      "rmse_cycles": 28.214487384793845,
+      "init_ms": {
+        "min_ms": 2.732,
+        "p50_ms": 4.9097,
+        "p95_ms": 13.190974999999987,
+        "p99_ms": 17.388755,
+        "mean_ms": 6.124750000000001
+      },
+      "single_latency_ms": {
+        "min_ms": 0.0158,
+        "p50_ms": 0.0165,
+        "p95_ms": 0.023114999999999986,
+        "p99_ms": 0.09495099999999995,
+        "mean_ms": 0.0192791
+      },
+      "batch128_latency_ms": {
+        "min_ms": 0.0356,
+        "p50_ms": 0.0374,
+        "p95_ms": 0.046304999999999964,
+        "p99_ms": 0.179116,
+        "mean_ms": 0.0407225
+      },
+      "batch128_throughput_sps": 3143225.4895942044,
+      "full_val_latency_ms": {
+        "min_ms": 0.3095,
+        "p50_ms": 0.3947,
+        "p95_ms": 0.4656949999999998,
+        "p99_ms": 0.5714380000000001,
+        "mean_ms": 0.38039999999999996
+      },
+      "full_val_throughput_sps": 10699263.932702418,
+      "memory_mb": {
+        "sampling_interval_ms": 2.0,
+        "baseline_rss_mb": 51.1328125,
+        "post_load_rss_mb": 57.58203125,
+        "total_process_rss_mb": 61.171875,
+        "incremental_load_rss_mb": 6.44921875,
+        "incremental_rss_mb": 10.0390625,
+        "sampled_peak_rss_mb": 61.171875,
+        "incremental_peak_rss_mb": 10.0390625
+      },
+      "run_index": 3
+    },
+    {
+      "runtime": "onnx_int8_dynamic",
+      "mode": "model_only",
+      "meta": {
+        "execution_provider": "CPUExecutionProvider",
+        "intra_op_num_threads": 4,
+        "inter_op_num_threads": 1,
+        "model_file": "C:\\Users\\Gayatri\\SentinelX\\models\\v2\\stage2\\mlp_int8_dynamic.onnx",
+        "requires_preprocessing": false
+      },
+      "imports_verified": {
+        "torch_imported": false,
+        "onnxruntime_imported": true,
+        "lightgbm_imported": false
+      },
+      "validation_rows": 4070,
+      "mae_cycles": 21.862811470558952,
+      "rmse_cycles": 28.228154937810565,
+      "init_ms": {
+        "min_ms": 2.7984,
+        "p50_ms": 5.239599999999999,
+        "p95_ms": 16.488864999999983,
+        "p99_ms": 22.311613,
+        "mean_ms": 6.921469999999999
+      },
+      "single_latency_ms": {
+        "min_ms": 0.0211,
+        "p50_ms": 0.0218,
+        "p95_ms": 0.027904999999999996,
+        "p99_ms": 0.0762099999999999,
+        "mean_ms": 0.024262799999999998
+      },
+      "batch128_latency_ms": {
+        "min_ms": 0.0428,
+        "p50_ms": 0.0448,
+        "p95_ms": 0.06927499999999998,
+        "p99_ms": 0.1934199999999999,
+        "mean_ms": 0.051459000000000005
+      },
+      "batch128_throughput_sps": 2487417.167065042,
+      "full_val_latency_ms": {
+        "min_ms": 0.3242,
+        "p50_ms": 0.3396,
+        "p95_ms": 0.7088149999999988,
+        "p99_ms": 1.0514610000000002,
+        "mean_ms": 0.39221666666666655
+      },
+      "full_val_throughput_sps": 10376917.520078192,
+      "memory_mb": {
+        "sampling_interval_ms": 2.0,
+        "baseline_rss_mb": 50.94140625,
+        "post_load_rss_mb": 57.38671875,
+        "total_process_rss_mb": 60.72265625,
+        "incremental_load_rss_mb": 6.4453125,
+        "incremental_rss_mb": 9.78125,
+        "sampled_peak_rss_mb": 60.72265625,
+        "incremental_peak_rss_mb": 9.78125
+      },
+      "run_index": 1
+    },
+    {
+      "runtime": "onnx_int8_dynamic",
+      "mode": "model_only",
+      "meta": {
+        "execution_provider": "CPUExecutionProvider",
+        "intra_op_num_threads": 4,
+        "inter_op_num_threads": 1,
+        "model_file": "C:\\Users\\Gayatri\\SentinelX\\models\\v2\\stage2\\mlp_int8_dynamic.onnx",
+        "requires_preprocessing": false
+      },
+      "imports_verified": {
+        "torch_imported": false,
+        "onnxruntime_imported": true,
+        "lightgbm_imported": false
+      },
+      "validation_rows": 4070,
+      "mae_cycles": 21.862811470558952,
+      "rmse_cycles": 28.228154937810565,
+      "init_ms": {
+        "min_ms": 2.2682,
+        "p50_ms": 2.5558500000000004,
+        "p95_ms": 8.505094999999992,
+        "p99_ms": 11.511419000000002,
+        "mean_ms": 3.6123600000000002
+      },
+      "single_latency_ms": {
+        "min_ms": 0.0215,
+        "p50_ms": 0.0222,
+        "p95_ms": 0.0355,
+        "p99_ms": 0.14601199999999998,
+        "mean_ms": 0.026305500000000002
+      },
+      "batch128_latency_ms": {
+        "min_ms": 0.0465,
+        "p50_ms": 0.0495,
+        "p95_ms": 0.09602,
+        "p99_ms": 0.13976999999999976,
+        "mean_ms": 0.0557035
+      },
+      "batch128_throughput_sps": 2297880.743579847,
+      "full_val_latency_ms": {
+        "min_ms": 0.3373,
+        "p50_ms": 0.34850000000000003,
+        "p95_ms": 0.38129499999999994,
+        "p99_ms": 0.4479990000000001,
+        "mean_ms": 0.3544933333333333
+      },
+      "full_val_throughput_sps": 11481175.0103434,
+      "memory_mb": {
+        "sampling_interval_ms": 2.0,
+        "baseline_rss_mb": 51.16015625,
+        "post_load_rss_mb": 57.50390625,
+        "total_process_rss_mb": 60.9609375,
+        "incremental_load_rss_mb": 6.34375,
+        "incremental_rss_mb": 9.80078125,
+        "sampled_peak_rss_mb": 60.9609375,
+        "incremental_peak_rss_mb": 9.80078125
+      },
+      "run_index": 2
+    },
+    {
+      "runtime": "onnx_int8_dynamic",
+      "mode": "model_only",
+      "meta": {
+        "execution_provider": "CPUExecutionProvider",
+        "intra_op_num_threads": 4,
+        "inter_op_num_threads": 1,
+        "model_file": "C:\\Users\\Gayatri\\SentinelX\\models\\v2\\stage2\\mlp_int8_dynamic.onnx",
+        "requires_preprocessing": false
+      },
+      "imports_verified": {
+        "torch_imported": false,
+        "onnxruntime_imported": true,
+        "lightgbm_imported": false
+      },
+      "validation_rows": 4070,
+      "mae_cycles": 21.862811470558952,
+      "rmse_cycles": 28.228154937810565,
+      "init_ms": {
+        "min_ms": 3.0432,
+        "p50_ms": 7.28795,
+        "p95_ms": 20.944624999999977,
+        "p99_ms": 29.004845000000003,
+        "mean_ms": 8.862150000000002
+      },
+      "single_latency_ms": {
+        "min_ms": 0.0213,
+        "p50_ms": 0.0227,
+        "p95_ms": 0.0378,
+        "p99_ms": 0.11081299999999998,
+        "mean_ms": 0.0266773
+      },
+      "batch128_latency_ms": {
+        "min_ms": 0.0444,
+        "p50_ms": 0.0456,
+        "p95_ms": 0.047624999999999994,
+        "p99_ms": 0.057825999999999975,
+        "mean_ms": 0.046315499999999996
+      },
+      "batch128_throughput_sps": 2763653.636471592,
+      "full_val_latency_ms": {
+        "min_ms": 0.335,
+        "p50_ms": 0.38255,
+        "p95_ms": 0.6875449999999999,
+        "p99_ms": 0.731699,
+        "mean_ms": 0.43655666666666665
+      },
+      "full_val_throughput_sps": 9322959.218734492,
+      "memory_mb": {
+        "sampling_interval_ms": 2.0,
+        "baseline_rss_mb": 51.0703125,
+        "post_load_rss_mb": 57.46875,
+        "total_process_rss_mb": 60.85546875,
+        "incremental_load_rss_mb": 6.3984375,
+        "incremental_rss_mb": 9.78515625,
+        "sampled_peak_rss_mb": 60.85546875,
+        "incremental_peak_rss_mb": 9.78515625
+      },
+      "run_index": 3
+    },
+    {
+      "runtime": "onnx_int8_static_qdq",
+      "mode": "model_only",
+      "meta": {
+        "execution_provider": "CPUExecutionProvider",
+        "intra_op_num_threads": 4,
+        "inter_op_num_threads": 1,
+        "model_file": "C:\\Users\\Gayatri\\SentinelX\\models\\v2\\stage2\\mlp_int8_static_qdq.onnx",
+        "requires_preprocessing": false
+      },
+      "imports_verified": {
+        "torch_imported": false,
+        "onnxruntime_imported": true,
+        "lightgbm_imported": false
+      },
+      "validation_rows": 4070,
+      "mae_cycles": 21.885359743244816,
+      "rmse_cycles": 28.249549928796128,
+      "init_ms": {
+        "min_ms": 4.4621,
+        "p50_ms": 5.7198,
+        "p95_ms": 13.18076999999999,
+        "p99_ms": 16.325514000000002,
+        "mean_ms": 7.129080000000002
+      },
+      "single_latency_ms": {
+        "min_ms": 0.0229,
+        "p50_ms": 0.0338,
+        "p95_ms": 0.049804999999999995,
+        "p99_ms": 0.12563299999999997,
+        "mean_ms": 0.0355955
+      },
+      "batch128_latency_ms": {
+        "min_ms": 0.0453,
+        "p50_ms": 0.054150000000000004,
+        "p95_ms": 0.0808849999999999,
+        "p99_ms": 0.13290699999999983,
+        "mean_ms": 0.061057999999999994
+      },
+      "batch128_throughput_sps": 2096367.3883848146,
+      "full_val_latency_ms": {
+        "min_ms": 0.4771,
+        "p50_ms": 0.5338,
+        "p95_ms": 0.7050949999999999,
+        "p99_ms": 0.8241200000000001,
+        "mean_ms": 0.5804233333333334
+      },
+      "full_val_throughput_sps": 7012123.335266787,
+      "memory_mb": {
+        "sampling_interval_ms": 2.0,
+        "baseline_rss_mb": 51.2421875,
+        "post_load_rss_mb": 57.76171875,
+        "total_process_rss_mb": 61.4609375,
+        "incremental_load_rss_mb": 6.51953125,
+        "incremental_rss_mb": 10.21875,
+        "sampled_peak_rss_mb": 61.4609375,
+        "incremental_peak_rss_mb": 10.21875
+      },
+      "run_index": 1
+    },
+    {
+      "runtime": "onnx_int8_static_qdq",
+      "mode": "model_only",
+      "meta": {
+        "execution_provider": "CPUExecutionProvider",
+        "intra_op_num_threads": 4,
+        "inter_op_num_threads": 1,
+        "model_file": "C:\\Users\\Gayatri\\SentinelX\\models\\v2\\stage2\\mlp_int8_static_qdq.onnx",
+        "requires_preprocessing": false
+      },
+      "imports_verified": {
+        "torch_imported": false,
+        "onnxruntime_imported": true,
+        "lightgbm_imported": false
+      },
+      "validation_rows": 4070,
+      "mae_cycles": 21.885359743244816,
+      "rmse_cycles": 28.249549928796128,
+      "init_ms": {
+        "min_ms": 3.2316,
+        "p50_ms": 5.6899999999999995,
+        "p95_ms": 19.240524999999984,
+        "p99_ms": 25.027705,
+        "mean_ms": 7.7245800000000004
+      },
+      "single_latency_ms": {
+        "min_ms": 0.0216,
+        "p50_ms": 0.0225,
+        "p95_ms": 0.03650999999999999,
+        "p99_ms": 0.09942199999999998,
+        "mean_ms": 0.0262808
+      },
+      "batch128_latency_ms": {
+        "min_ms": 0.0428,
+        "p50_ms": 0.046,
+        "p95_ms": 0.07730999999999993,
+        "p99_ms": 0.16704599999999933,
+        "mean_ms": 0.054084
+      },
+      "batch128_throughput_sps": 2366688.8543746765,
+      "full_val_latency_ms": {
+        "min_ms": 0.404,
+        "p50_ms": 0.41359999999999997,
+        "p95_ms": 0.6400899999999993,
+        "p99_ms": 0.7606710000000001,
+        "mean_ms": 0.44137000000000004
+      },
+      "full_val_throughput_sps": 9221288.261549266,
+      "memory_mb": {
+        "sampling_interval_ms": 2.0,
+        "baseline_rss_mb": 51.1953125,
+        "post_load_rss_mb": 57.58984375,
+        "total_process_rss_mb": 61.2734375,
+        "incremental_load_rss_mb": 6.39453125,
+        "incremental_rss_mb": 10.078125,
+        "sampled_peak_rss_mb": 61.2734375,
+        "incremental_peak_rss_mb": 10.078125
+      },
+      "run_index": 2
+    },
+    {
+      "runtime": "onnx_int8_static_qdq",
+      "mode": "model_only",
+      "meta": {
+        "execution_provider": "CPUExecutionProvider",
+        "intra_op_num_threads": 4,
+        "inter_op_num_threads": 1,
+        "model_file": "C:\\Users\\Gayatri\\SentinelX\\models\\v2\\stage2\\mlp_int8_static_qdq.onnx",
+        "requires_preprocessing": false
+      },
+      "imports_verified": {
+        "torch_imported": false,
+        "onnxruntime_imported": true,
+        "lightgbm_imported": false
+      },
+      "validation_rows": 4070,
+      "mae_cycles": 21.885359743244816,
+      "rmse_cycles": 28.249549928796128,
+      "init_ms": {
+        "min_ms": 3.9304,
+        "p50_ms": 4.66025,
+        "p95_ms": 19.06460499999998,
+        "p99_ms": 26.149081000000002,
+        "mean_ms": 7.334460000000002
+      },
+      "single_latency_ms": {
+        "min_ms": 0.0217,
+        "p50_ms": 0.0225,
+        "p95_ms": 0.035205,
+        "p99_ms": 0.089902,
+        "mean_ms": 0.025084899999999997
+      },
+      "batch128_latency_ms": {
+        "min_ms": 0.0441,
+        "p50_ms": 0.048,
+        "p95_ms": 0.06652999999999999,
+        "p99_ms": 0.1402539999999998,
+        "mean_ms": 0.0526905
+      },
+      "batch128_throughput_sps": 2429280.4205691726,
+      "full_val_latency_ms": {
+        "min_ms": 0.4144,
+        "p50_ms": 0.44065,
+        "p95_ms": 0.7237549999999999,
+        "p99_ms": 0.752772,
+        "mean_ms": 0.5054700000000001
+      },
+      "full_val_throughput_sps": 8051912.081824835,
+      "memory_mb": {
+        "sampling_interval_ms": 2.0,
+        "baseline_rss_mb": 51.21875,
+        "post_load_rss_mb": 57.65234375,
+        "total_process_rss_mb": 61.26953125,
+        "incremental_load_rss_mb": 6.43359375,
+        "incremental_rss_mb": 10.05078125,
+        "sampled_peak_rss_mb": 61.26953125,
+        "incremental_peak_rss_mb": 10.05078125
+      },
+      "run_index": 3
+    },
+    {
+      "runtime": "lightgbm",
+      "mode": "end_to_end",
+      "meta": {
+        "execution_provider": "LightGBM CPU",
+        "intra_op_num_threads": 4,
+        "inter_op_num_threads": 1,
+        "model_file": "C:\\Users\\Gayatri\\SentinelX\\models\\v2\\stage1\\lightgbm\\model.joblib",
+        "requires_preprocessing": true
+      },
+      "imports_verified": {
+        "torch_imported": false,
+        "onnxruntime_imported": false,
+        "lightgbm_imported": true
+      },
+      "validation_rows": 4070,
+      "mae_cycles": 23.065961647319266,
+      "rmse_cycles": 30.297525181356974,
+      "init_ms": {
+        "min_ms": 5.127,
+        "p50_ms": 6.4501,
+        "p95_ms": 8.293774999999998,
+        "p99_ms": 8.517875,
+        "mean_ms": 6.561660000000001
+      },
+      "single_latency_ms": {
+        "min_ms": 1.1212,
+        "p50_ms": 1.37215,
+        "p95_ms": 2.191709999999999,
+        "p99_ms": 2.6710079999999996,
+        "mean_ms": 1.4734137999999999
+      },
+      "batch128_latency_ms": {
+        "min_ms": 1.9413,
+        "p50_ms": 2.65295,
+        "p95_ms": 3.7718149999999993,
+        "p99_ms": 6.123235999999993,
+        "mean_ms": 2.7600315
+      },
+      "batch128_throughput_sps": 46376.28229967665,
+      "full_val_latency_ms": {
+        "min_ms": 27.4585,
+        "p50_ms": 32.18115,
+        "p95_ms": 41.336154999999984,
+        "p99_ms": 44.699546000000005,
+        "mean_ms": 32.610836666666664
+      },
+      "full_val_throughput_sps": 124805.13890525758,
+      "memory_mb": {
+        "sampling_interval_ms": 2.0,
+        "baseline_rss_mb": 135.6328125,
+        "post_load_rss_mb": 138.375,
+        "total_process_rss_mb": 141.05859375,
+        "incremental_load_rss_mb": 2.7421875,
+        "incremental_rss_mb": 5.42578125,
+        "sampled_peak_rss_mb": 141.05859375,
+        "incremental_peak_rss_mb": 5.42578125
+      },
+      "run_index": 1
+    },
+    {
+      "runtime": "lightgbm",
+      "mode": "end_to_end",
+      "meta": {
+        "execution_provider": "LightGBM CPU",
+        "intra_op_num_threads": 4,
+        "inter_op_num_threads": 1,
+        "model_file": "C:\\Users\\Gayatri\\SentinelX\\models\\v2\\stage1\\lightgbm\\model.joblib",
+        "requires_preprocessing": true
+      },
+      "imports_verified": {
+        "torch_imported": false,
+        "onnxruntime_imported": false,
+        "lightgbm_imported": true
+      },
+      "validation_rows": 4070,
+      "mae_cycles": 23.065961647319266,
+      "rmse_cycles": 30.297525181356974,
+      "init_ms": {
+        "min_ms": 4.0562,
+        "p50_ms": 4.6248000000000005,
+        "p95_ms": 6.39821,
+        "p99_ms": 6.495482,
+        "mean_ms": 4.939200000000001
+      },
+      "single_latency_ms": {
+        "min_ms": 1.0981,
+        "p50_ms": 1.44475,
+        "p95_ms": 2.2060699999999995,
+        "p99_ms": 2.6934359999999997,
+        "mean_ms": 1.505883
+      },
+      "batch128_latency_ms": {
+        "min_ms": 1.8767,
+        "p50_ms": 2.4402,
+        "p95_ms": 3.1501449999999998,
+        "p99_ms": 3.4157779999999964,
+        "mean_ms": 2.450503
+      },
+      "batch128_throughput_sps": 52234.17396346792,
+      "full_val_latency_ms": {
+        "min_ms": 25.8701,
+        "p50_ms": 28.9024,
+        "p95_ms": 32.918405,
+        "p99_ms": 33.183597,
+        "mean_ms": 29.062009999999994
+      },
+      "full_val_throughput_sps": 140045.37194777653,
+      "memory_mb": {
+        "sampling_interval_ms": 2.0,
+        "baseline_rss_mb": 134.8515625,
+        "post_load_rss_mb": 137.76171875,
+        "total_process_rss_mb": 140.68359375,
+        "incremental_load_rss_mb": 2.91015625,
+        "incremental_rss_mb": 5.83203125,
+        "sampled_peak_rss_mb": 140.68359375,
+        "incremental_peak_rss_mb": 5.83203125
+      },
+      "run_index": 2
+    },
+    {
+      "runtime": "lightgbm",
+      "mode": "end_to_end",
+      "meta": {
+        "execution_provider": "LightGBM CPU",
+        "intra_op_num_threads": 4,
+        "inter_op_num_threads": 1,
+        "model_file": "C:\\Users\\Gayatri\\SentinelX\\models\\v2\\stage1\\lightgbm\\model.joblib",
+        "requires_preprocessing": true
+      },
+      "imports_verified": {
+        "torch_imported": false,
+        "onnxruntime_imported": false,
+        "lightgbm_imported": true
+      },
+      "validation_rows": 4070,
+      "mae_cycles": 23.065961647319266,
+      "rmse_cycles": 30.297525181356974,
+      "init_ms": {
+        "min_ms": 5.2634,
+        "p50_ms": 6.6190999999999995,
+        "p95_ms": 7.317044999999999,
+        "p99_ms": 7.472529,
+        "mean_ms": 6.60581
+      },
+      "single_latency_ms": {
+        "min_ms": 0.859,
+        "p50_ms": 1.381,
+        "p95_ms": 2.281935,
+        "p99_ms": 2.791387,
+        "mean_ms": 1.4628464
+      },
+      "batch128_latency_ms": {
+        "min_ms": 1.5714,
+        "p50_ms": 2.5764,
+        "p95_ms": 3.6156549999999994,
+        "p99_ms": 3.8121609999999997,
+        "mean_ms": 2.6456815000000002
+      },
+      "batch128_throughput_sps": 48380.729124046105,
+      "full_val_latency_ms": {
+        "min_ms": 28.1736,
+        "p50_ms": 32.2462,
+        "p95_ms": 40.976609999999994,
+        "p99_ms": 41.457371,
+        "mean_ms": 32.62851
+      },
+      "full_val_throughput_sps": 124737.53781585491,
+      "memory_mb": {
+        "sampling_interval_ms": 2.0,
+        "baseline_rss_mb": 135.328125,
+        "post_load_rss_mb": 138.26171875,
+        "total_process_rss_mb": 140.97265625,
+        "incremental_load_rss_mb": 2.93359375,
+        "incremental_rss_mb": 5.64453125,
+        "sampled_peak_rss_mb": 140.97265625,
+        "incremental_peak_rss_mb": 5.64453125
+      },
+      "run_index": 3
+    },
+    {
+      "runtime": "pytorch_fp32",
+      "mode": "end_to_end",
+      "meta": {
+        "execution_provider": "PyTorch CPU",
+        "intra_op_num_threads": 4,
+        "inter_op_num_threads": 1,
+        "model_file": "C:\\Users\\Gayatri\\SentinelX\\models\\v2\\stage1\\mlp\\weights.pt",
+        "requires_preprocessing": true
+      },
+      "imports_verified": {
+        "torch_imported": true,
+        "onnxruntime_imported": false,
+        "lightgbm_imported": false
+      },
+      "validation_rows": 4070,
+      "mae_cycles": 21.85142995795688,
+      "rmse_cycles": 28.214487357977912,
+      "init_ms": {
+        "min_ms": 7.1977,
+        "p50_ms": 8.03295,
+        "p95_ms": 16.40048999999999,
+        "p99_ms": 19.847058,
+        "mean_ms": 9.45861
+      },
+      "single_latency_ms": {
+        "min_ms": 1.9134,
+        "p50_ms": 2.3931,
+        "p95_ms": 4.012104999999999,
+        "p99_ms": 5.376792999999999,
+        "mean_ms": 2.6643787000000003
+      },
+      "batch128_latency_ms": {
+        "min_ms": 2.3269,
+        "p50_ms": 2.6517999999999997,
+        "p95_ms": 3.6421799999999998,
+        "p99_ms": 3.7983819999999997,
+        "mean_ms": 2.7837445
+      },
+      "batch128_throughput_sps": 45981.23139533818,
+      "full_val_latency_ms": {
+        "min_ms": 4.0224,
+        "p50_ms": 4.782299999999999,
+        "p95_ms": 5.8205849999999995,
+        "p99_ms": 6.179327000000001,
+        "mean_ms": 4.798873333333333
+      },
+      "full_val_throughput_sps": 848115.738277457,
+      "memory_mb": {
+        "sampling_interval_ms": 2.0,
+        "baseline_rss_mb": 283.25,
+        "post_load_rss_mb": 284.37890625,
+        "total_process_rss_mb": 291.9765625,
+        "incremental_load_rss_mb": 1.12890625,
+        "incremental_rss_mb": 8.7265625,
+        "sampled_peak_rss_mb": 291.9765625,
+        "incremental_peak_rss_mb": 8.7265625
+      },
+      "run_index": 1
+    },
+    {
+      "runtime": "pytorch_fp32",
+      "mode": "end_to_end",
+      "meta": {
+        "execution_provider": "PyTorch CPU",
+        "intra_op_num_threads": 4,
+        "inter_op_num_threads": 1,
+        "model_file": "C:\\Users\\Gayatri\\SentinelX\\models\\v2\\stage1\\mlp\\weights.pt",
+        "requires_preprocessing": true
+      },
+      "imports_verified": {
+        "torch_imported": true,
+        "onnxruntime_imported": false,
+        "lightgbm_imported": false
+      },
+      "validation_rows": 4070,
+      "mae_cycles": 21.85142995795688,
+      "rmse_cycles": 28.214487357977912,
+      "init_ms": {
+        "min_ms": 2.193,
+        "p50_ms": 2.68225,
+        "p95_ms": 6.549624999999995,
+        "p99_ms": 8.368885,
+        "mean_ms": 3.35602
+      },
+      "single_latency_ms": {
+        "min_ms": 0.8188,
+        "p50_ms": 1.0056500000000002,
+        "p95_ms": 2.217064999999998,
+        "p99_ms": 3.0290379999999986,
+        "mean_ms": 1.1816338
+      },
+      "batch128_latency_ms": {
+        "min_ms": 0.9211,
+        "p50_ms": 1.0703999999999998,
+        "p95_ms": 1.6999849999999999,
+        "p99_ms": 2.0575649999999994,
+        "mean_ms": 1.1523965
+      },
+      "batch128_throughput_sps": 111072.88159934535,
+      "full_val_latency_ms": {
+        "min_ms": 1.4767,
+        "p50_ms": 1.75125,
+        "p95_ms": 2.4698999999999995,
+        "p99_ms": 2.622011,
+        "mean_ms": 1.8815033333333333
+      },
+      "full_val_throughput_sps": 2163163.8530182424,
+      "memory_mb": {
+        "sampling_interval_ms": 2.0,
+        "baseline_rss_mb": 283.6015625,
+        "post_load_rss_mb": 284.96875,
+        "total_process_rss_mb": 292.58203125,
+        "incremental_load_rss_mb": 1.3671875,
+        "incremental_rss_mb": 8.98046875,
+        "sampled_peak_rss_mb": 292.58203125,
+        "incremental_peak_rss_mb": 8.98046875
+      },
+      "run_index": 2
+    },
+    {
+      "runtime": "pytorch_fp32",
+      "mode": "end_to_end",
+      "meta": {
+        "execution_provider": "PyTorch CPU",
+        "intra_op_num_threads": 4,
+        "inter_op_num_threads": 1,
+        "model_file": "C:\\Users\\Gayatri\\SentinelX\\models\\v2\\stage1\\mlp\\weights.pt",
+        "requires_preprocessing": true
+      },
+      "imports_verified": {
+        "torch_imported": true,
+        "onnxruntime_imported": false,
+        "lightgbm_imported": false
+      },
+      "validation_rows": 4070,
+      "mae_cycles": 21.85142995795688,
+      "rmse_cycles": 28.214487357977912,
+      "init_ms": {
+        "min_ms": 5.7909,
+        "p50_ms": 6.971399999999999,
+        "p95_ms": 17.631524999999986,
+        "p99_ms": 23.033505,
+        "mean_ms": 8.874849999999999
+      },
+      "single_latency_ms": {
+        "min_ms": 1.0634,
+        "p50_ms": 1.4589,
+        "p95_ms": 3.23229,
+        "p99_ms": 3.837401,
+        "mean_ms": 1.7170658
+      },
+      "batch128_latency_ms": {
+        "min_ms": 1.1979,
+        "p50_ms": 1.7236,
+        "p95_ms": 2.5505699999999996,
+        "p99_ms": 2.8186239999999994,
+        "mean_ms": 1.7755885
+      },
+      "batch128_throughput_sps": 72088.77507372908,
+      "full_val_latency_ms": {
+        "min_ms": 2.8714,
+        "p50_ms": 3.55385,
+        "p95_ms": 4.75902,
+        "p99_ms": 4.902096,
+        "mean_ms": 3.6644599999999996
+      },
+      "full_val_throughput_sps": 1110668.4204493978,
+      "memory_mb": {
+        "sampling_interval_ms": 2.0,
+        "baseline_rss_mb": 283.15234375,
+        "post_load_rss_mb": 284.26171875,
+        "total_process_rss_mb": 293.05859375,
+        "incremental_load_rss_mb": 1.109375,
+        "incremental_rss_mb": 9.90625,
+        "sampled_peak_rss_mb": 293.05859375,
+        "incremental_peak_rss_mb": 9.90625
+      },
+      "run_index": 3
+    },
+    {
+      "runtime": "onnx_fp32",
+      "mode": "end_to_end",
+      "meta": {
+        "execution_provider": "CPUExecutionProvider",
+        "intra_op_num_threads": 4,
+        "inter_op_num_threads": 1,
+        "model_file": "C:\\Users\\Gayatri\\SentinelX\\models\\v2\\stage2\\mlp_fp32.onnx",
+        "requires_preprocessing": true
+      },
+      "imports_verified": {
+        "torch_imported": false,
+        "onnxruntime_imported": true,
+        "lightgbm_imported": false
+      },
+      "validation_rows": 4070,
+      "mae_cycles": 21.85143020235057,
+      "rmse_cycles": 28.214487384793845,
+      "init_ms": {
+        "min_ms": 6.0632,
+        "p50_ms": 9.57455,
+        "p95_ms": 15.686079999999992,
+        "p99_ms": 18.483856,
+        "mean_ms": 9.8788
+      },
+      "single_latency_ms": {
+        "min_ms": 1.2711,
+        "p50_ms": 1.5245000000000002,
+        "p95_ms": 2.4454749999999996,
+        "p99_ms": 3.2295379999999994,
+        "mean_ms": 1.6576961
+      },
+      "batch128_latency_ms": {
+        "min_ms": 1.5242,
+        "p50_ms": 1.75115,
+        "p95_ms": 2.4958199999999997,
+        "p99_ms": 2.7831429999999977,
+        "mean_ms": 1.8497674999999998
+      },
+      "batch128_throughput_sps": 69197.8856802274,
+      "full_val_latency_ms": {
+        "min_ms": 3.473,
+        "p50_ms": 3.97225,
+        "p95_ms": 4.477069999999999,
+        "p99_ms": 4.606235,
+        "mean_ms": 3.9766700000000004
+      },
+      "full_val_throughput_sps": 1023469.3851891153,
+      "memory_mb": {
+        "sampling_interval_ms": 2.0,
+        "baseline_rss_mb": 148.515625,
+        "post_load_rss_mb": 154.8046875,
+        "total_process_rss_mb": 163.5234375,
+        "incremental_load_rss_mb": 6.2890625,
+        "incremental_rss_mb": 15.0078125,
+        "sampled_peak_rss_mb": 163.5234375,
+        "incremental_peak_rss_mb": 15.0078125
+      },
+      "run_index": 1
+    },
+    {
+      "runtime": "onnx_fp32",
+      "mode": "end_to_end",
+      "meta": {
+        "execution_provider": "CPUExecutionProvider",
+        "intra_op_num_threads": 4,
+        "inter_op_num_threads": 1,
+        "model_file": "C:\\Users\\Gayatri\\SentinelX\\models\\v2\\stage2\\mlp_fp32.onnx",
+        "requires_preprocessing": true
+      },
+      "imports_verified": {
+        "torch_imported": false,
+        "onnxruntime_imported": true,
+        "lightgbm_imported": false
+      },
+      "validation_rows": 4070,
+      "mae_cycles": 21.85143020235057,
+      "rmse_cycles": 28.214487384793845,
+      "init_ms": {
+        "min_ms": 7.2864,
+        "p50_ms": 8.84255,
+        "p95_ms": 16.133564999999994,
+        "p99_ms": 18.731433000000003,
+        "mean_ms": 9.94637
+      },
+      "single_latency_ms": {
+        "min_ms": 1.2966,
+        "p50_ms": 1.5592,
+        "p95_ms": 2.850949999999999,
+        "p99_ms": 3.8228269999999984,
+        "mean_ms": 1.7858351000000001
+      },
+      "batch128_latency_ms": {
+        "min_ms": 1.5192,
+        "p50_ms": 1.7706499999999998,
+        "p95_ms": 2.38989,
+        "p99_ms": 2.669685,
+        "mean_ms": 1.836648
+      },
+      "batch128_throughput_sps": 69692.17835970747,
+      "full_val_latency_ms": {
+        "min_ms": 3.528,
+        "p50_ms": 3.8789,
+        "p95_ms": 4.40616,
+        "p99_ms": 4.476248,
+        "mean_ms": 3.9182400000000004
+      },
+      "full_val_throughput_sps": 1038731.6754461185,
+      "memory_mb": {
+        "sampling_interval_ms": 2.0,
+        "baseline_rss_mb": 148.4296875,
+        "post_load_rss_mb": 155.05859375,
+        "total_process_rss_mb": 163.15234375,
+        "incremental_load_rss_mb": 6.62890625,
+        "incremental_rss_mb": 14.72265625,
+        "sampled_peak_rss_mb": 163.53515625,
+        "incremental_peak_rss_mb": 15.10546875
+      },
+      "run_index": 2
+    },
+    {
+      "runtime": "onnx_fp32",
+      "mode": "end_to_end",
+      "meta": {
+        "execution_provider": "CPUExecutionProvider",
+        "intra_op_num_threads": 4,
+        "inter_op_num_threads": 1,
+        "model_file": "C:\\Users\\Gayatri\\SentinelX\\models\\v2\\stage2\\mlp_fp32.onnx",
+        "requires_preprocessing": true
+      },
+      "imports_verified": {
+        "torch_imported": false,
+        "onnxruntime_imported": true,
+        "lightgbm_imported": false
+      },
+      "validation_rows": 4070,
+      "mae_cycles": 21.85143020235057,
+      "rmse_cycles": 28.214487384793845,
+      "init_ms": {
+        "min_ms": 4.5747,
+        "p50_ms": 6.9588,
+        "p95_ms": 12.920049999999993,
+        "p99_ms": 15.18697,
+        "mean_ms": 7.40222
+      },
+      "single_latency_ms": {
+        "min_ms": 1.3008,
+        "p50_ms": 1.5716,
+        "p95_ms": 3.4420499999999996,
+        "p99_ms": 4.8093889999999995,
+        "mean_ms": 1.8750049
+      },
+      "batch128_latency_ms": {
+        "min_ms": 1.5667,
+        "p50_ms": 1.8599999999999999,
+        "p95_ms": 2.65758,
+        "p99_ms": 2.957054,
+        "mean_ms": 1.9773874999999999
+      },
+      "batch128_throughput_sps": 64731.87475899388,
+      "full_val_latency_ms": {
+        "min_ms": 3.8252,
+        "p50_ms": 4.21815,
+        "p95_ms": 4.738805,
+        "p99_ms": 5.530843000000001,
+        "mean_ms": 4.302423333333334
+      },
+      "full_val_throughput_sps": 945978.5066865415,
+      "memory_mb": {
+        "sampling_interval_ms": 2.0,
+        "baseline_rss_mb": 148.203125,
+        "post_load_rss_mb": 154.62890625,
+        "total_process_rss_mb": 163.015625,
+        "incremental_load_rss_mb": 6.42578125,
+        "incremental_rss_mb": 14.8125,
+        "sampled_peak_rss_mb": 163.015625,
+        "incremental_peak_rss_mb": 14.8125
+      },
+      "run_index": 3
+    },
+    {
+      "runtime": "onnx_int8_dynamic",
+      "mode": "end_to_end",
+      "meta": {
+        "execution_provider": "CPUExecutionProvider",
+        "intra_op_num_threads": 4,
+        "inter_op_num_threads": 1,
+        "model_file": "C:\\Users\\Gayatri\\SentinelX\\models\\v2\\stage2\\mlp_int8_dynamic.onnx",
+        "requires_preprocessing": true
+      },
+      "imports_verified": {
+        "torch_imported": false,
+        "onnxruntime_imported": true,
+        "lightgbm_imported": false
+      },
+      "validation_rows": 4070,
+      "mae_cycles": 21.862811470558952,
+      "rmse_cycles": 28.228154937810565,
+      "init_ms": {
+        "min_ms": 4.1783,
+        "p50_ms": 4.7185500000000005,
+        "p95_ms": 8.870354999999996,
+        "p99_ms": 10.102311,
+        "mean_ms": 5.44909
+      },
+      "single_latency_ms": {
+        "min_ms": 1.3177,
+        "p50_ms": 1.5326,
+        "p95_ms": 2.625839999999999,
+        "p99_ms": 3.442771,
+        "mean_ms": 1.7148193999999999
+      },
+      "batch128_latency_ms": {
+        "min_ms": 1.5298,
+        "p50_ms": 1.7882500000000001,
+        "p95_ms": 2.3383599999999998,
+        "p99_ms": 2.865923999999998,
+        "mean_ms": 1.8562279999999998
+      },
+      "batch128_throughput_sps": 68957.04622492497,
+      "full_val_latency_ms": {
+        "min_ms": 3.9924,
+        "p50_ms": 4.53985,
+        "p95_ms": 5.071335,
+        "p99_ms": 5.200757,
+        "mean_ms": 4.567676666666667
+      },
+      "full_val_throughput_sps": 891043.8056400664,
+      "memory_mb": {
+        "sampling_interval_ms": 2.0,
+        "baseline_rss_mb": 148.50390625,
+        "post_load_rss_mb": 154.7421875,
+        "total_process_rss_mb": 161.73046875,
+        "incremental_load_rss_mb": 6.23828125,
+        "incremental_rss_mb": 13.2265625,
+        "sampled_peak_rss_mb": 163.4140625,
+        "incremental_peak_rss_mb": 14.91015625
+      },
+      "run_index": 1
+    },
+    {
+      "runtime": "onnx_int8_dynamic",
+      "mode": "end_to_end",
+      "meta": {
+        "execution_provider": "CPUExecutionProvider",
+        "intra_op_num_threads": 4,
+        "inter_op_num_threads": 1,
+        "model_file": "C:\\Users\\Gayatri\\SentinelX\\models\\v2\\stage2\\mlp_int8_dynamic.onnx",
+        "requires_preprocessing": true
+      },
+      "imports_verified": {
+        "torch_imported": false,
+        "onnxruntime_imported": true,
+        "lightgbm_imported": false
+      },
+      "validation_rows": 4070,
+      "mae_cycles": 21.862811470558952,
+      "rmse_cycles": 28.228154937810565,
+      "init_ms": {
+        "min_ms": 4.2967,
+        "p50_ms": 5.9093,
+        "p95_ms": 11.816464999999992,
+        "p99_ms": 14.515853,
+        "mean_ms": 6.83613
+      },
+      "single_latency_ms": {
+        "min_ms": 1.3051,
+        "p50_ms": 1.6378,
+        "p95_ms": 3.0157649999999987,
+        "p99_ms": 4.493931999999999,
+        "mean_ms": 1.9034259999999998
+      },
+      "batch128_latency_ms": {
+        "min_ms": 1.5885,
+        "p50_ms": 1.79215,
+        "p95_ms": 2.384734999999999,
+        "p99_ms": 2.749116,
+        "mean_ms": 1.8620325000000002
+      },
+      "batch128_throughput_sps": 68742.08693994331,
+      "full_val_latency_ms": {
+        "min_ms": 3.5583,
+        "p50_ms": 3.97355,
+        "p95_ms": 4.937614999999998,
+        "p99_ms": 5.160203,
+        "mean_ms": 4.066673333333333
+      },
+      "full_val_throughput_sps": 1000818.0314458502,
+      "memory_mb": {
+        "sampling_interval_ms": 2.0,
+        "baseline_rss_mb": 148.4609375,
+        "post_load_rss_mb": 154.73046875,
+        "total_process_rss_mb": 162.921875,
+        "incremental_load_rss_mb": 6.26953125,
+        "incremental_rss_mb": 14.4609375,
+        "sampled_peak_rss_mb": 163.328125,
+        "incremental_peak_rss_mb": 14.8671875
+      },
+      "run_index": 2
+    },
+    {
+      "runtime": "onnx_int8_dynamic",
+      "mode": "end_to_end",
+      "meta": {
+        "execution_provider": "CPUExecutionProvider",
+        "intra_op_num_threads": 4,
+        "inter_op_num_threads": 1,
+        "model_file": "C:\\Users\\Gayatri\\SentinelX\\models\\v2\\stage2\\mlp_int8_dynamic.onnx",
+        "requires_preprocessing": true
+      },
+      "imports_verified": {
+        "torch_imported": false,
+        "onnxruntime_imported": true,
+        "lightgbm_imported": false
+      },
+      "validation_rows": 4070,
+      "mae_cycles": 21.862811470558952,
+      "rmse_cycles": 28.228154937810565,
+      "init_ms": {
+        "min_ms": 5.7005,
+        "p50_ms": 9.25455,
+        "p95_ms": 16.429389999999994,
+        "p99_ms": 18.489238,
+        "mean_ms": 9.786830000000002
+      },
+      "single_latency_ms": {
+        "min_ms": 1.2802,
+        "p50_ms": 1.7899,
+        "p95_ms": 3.173524999999999,
+        "p99_ms": 3.622732,
+        "mean_ms": 1.9561081999999999
+      },
+      "batch128_latency_ms": {
+        "min_ms": 1.5894,
+        "p50_ms": 1.8738000000000001,
+        "p95_ms": 2.83832,
+        "p99_ms": 3.2524219999999997,
+        "mean_ms": 2.00902
+      },
+      "batch128_throughput_sps": 63712.65592179272,
+      "full_val_latency_ms": {
+        "min_ms": 3.5922,
+        "p50_ms": 3.94765,
+        "p95_ms": 4.827084999999999,
+        "p99_ms": 5.597014000000001,
+        "mean_ms": 4.12894
+      },
+      "full_val_throughput_sps": 985725.1497963157,
+      "memory_mb": {
+        "sampling_interval_ms": 2.0,
+        "baseline_rss_mb": 148.67578125,
+        "post_load_rss_mb": 155.0,
+        "total_process_rss_mb": 163.0859375,
+        "incremental_load_rss_mb": 6.32421875,
+        "incremental_rss_mb": 14.41015625,
+        "sampled_peak_rss_mb": 163.56640625,
+        "incremental_peak_rss_mb": 14.890625
+      },
+      "run_index": 3
+    },
+    {
+      "runtime": "onnx_int8_static_qdq",
+      "mode": "end_to_end",
+      "meta": {
+        "execution_provider": "CPUExecutionProvider",
+        "intra_op_num_threads": 4,
+        "inter_op_num_threads": 1,
+        "model_file": "C:\\Users\\Gayatri\\SentinelX\\models\\v2\\stage2\\mlp_int8_static_qdq.onnx",
+        "requires_preprocessing": true
+      },
+      "imports_verified": {
+        "torch_imported": false,
+        "onnxruntime_imported": true,
+        "lightgbm_imported": false
+      },
+      "validation_rows": 4070,
+      "mae_cycles": 21.885359743244816,
+      "rmse_cycles": 28.249549928796128,
+      "init_ms": {
+        "min_ms": 5.0768,
+        "p50_ms": 5.7399000000000004,
+        "p95_ms": 10.218089999999997,
+        "p99_ms": 11.734338000000001,
+        "mean_ms": 6.44628
+      },
+      "single_latency_ms": {
+        "min_ms": 1.3135,
+        "p50_ms": 1.66995,
+        "p95_ms": 2.9662649999999995,
+        "p99_ms": 3.4560999999999997,
+        "mean_ms": 1.8729741999999998
+      },
+      "batch128_latency_ms": {
+        "min_ms": 1.5762,
+        "p50_ms": 1.79315,
+        "p95_ms": 2.6159499999999998,
+        "p99_ms": 3.048190999999999,
+        "mean_ms": 1.8866100000000001
+      },
+      "batch128_throughput_sps": 67846.56076242572,
+      "full_val_latency_ms": {
+        "min_ms": 3.6515,
+        "p50_ms": 4.16235,
+        "p95_ms": 5.060655,
+        "p99_ms": 5.146117,
+        "mean_ms": 4.239533333333334
+      },
+      "full_val_throughput_sps": 960011.322000849,
+      "memory_mb": {
+        "sampling_interval_ms": 2.0,
+        "baseline_rss_mb": 148.4296875,
+        "post_load_rss_mb": 154.9375,
+        "total_process_rss_mb": 163.6328125,
+        "incremental_load_rss_mb": 6.5078125,
+        "incremental_rss_mb": 15.203125,
+        "sampled_peak_rss_mb": 163.6328125,
+        "incremental_peak_rss_mb": 15.203125
+      },
+      "run_index": 1
+    },
+    {
+      "runtime": "onnx_int8_static_qdq",
+      "mode": "end_to_end",
+      "meta": {
+        "execution_provider": "CPUExecutionProvider",
+        "intra_op_num_threads": 4,
+        "inter_op_num_threads": 1,
+        "model_file": "C:\\Users\\Gayatri\\SentinelX\\models\\v2\\stage2\\mlp_int8_static_qdq.onnx",
+        "requires_preprocessing": true
+      },
+      "imports_verified": {
+        "torch_imported": false,
+        "onnxruntime_imported": true,
+        "lightgbm_imported": false
+      },
+      "validation_rows": 4070,
+      "mae_cycles": 21.885359743244816,
+      "rmse_cycles": 28.249549928796128,
+      "init_ms": {
+        "min_ms": 5.1322,
+        "p50_ms": 5.5271,
+        "p95_ms": 10.847344999999997,
+        "p99_ms": 11.860349000000001,
+        "mean_ms": 6.639570000000001
+      },
+      "single_latency_ms": {
+        "min_ms": 1.3031,
+        "p50_ms": 1.5980500000000002,
+        "p95_ms": 2.980419999999999,
+        "p99_ms": 3.8223469999999997,
+        "mean_ms": 1.8440618
+      },
+      "batch128_latency_ms": {
+        "min_ms": 1.5862,
+        "p50_ms": 1.8510499999999999,
+        "p95_ms": 2.634204999999998,
+        "p99_ms": 3.4145309999999998,
+        "mean_ms": 1.9620235000000001
+      },
+      "batch128_throughput_sps": 65238.77007589359,
+      "full_val_latency_ms": {
+        "min_ms": 3.5744,
+        "p50_ms": 4.105700000000001,
+        "p95_ms": 4.703094999999999,
+        "p99_ms": 4.785431,
+        "mean_ms": 4.140280000000001
+      },
+      "full_val_throughput_sps": 983025.3026365365,
+      "memory_mb": {
+        "sampling_interval_ms": 2.0,
+        "baseline_rss_mb": 148.37890625,
+        "post_load_rss_mb": 154.96484375,
+        "total_process_rss_mb": 163.75,
+        "incremental_load_rss_mb": 6.5859375,
+        "incremental_rss_mb": 15.37109375,
+        "sampled_peak_rss_mb": 163.75,
+        "incremental_peak_rss_mb": 15.37109375
+      },
+      "run_index": 2
+    },
+    {
+      "runtime": "onnx_int8_static_qdq",
+      "mode": "end_to_end",
+      "meta": {
+        "execution_provider": "CPUExecutionProvider",
+        "intra_op_num_threads": 4,
+        "inter_op_num_threads": 1,
+        "model_file": "C:\\Users\\Gayatri\\SentinelX\\models\\v2\\stage2\\mlp_int8_static_qdq.onnx",
+        "requires_preprocessing": true
+      },
+      "imports_verified": {
+        "torch_imported": false,
+        "onnxruntime_imported": true,
+        "lightgbm_imported": false
+      },
+      "validation_rows": 4070,
+      "mae_cycles": 21.885359743244816,
+      "rmse_cycles": 28.249549928796128,
+      "init_ms": {
+        "min_ms": 5.0314,
+        "p50_ms": 7.62,
+        "p95_ms": 13.928774999999998,
+        "p99_ms": 14.382555,
+        "mean_ms": 8.61973
+      },
+      "single_latency_ms": {
+        "min_ms": 1.2971,
+        "p50_ms": 1.6197,
+        "p95_ms": 3.4560599999999995,
+        "p99_ms": 4.926798999999998,
+        "mean_ms": 1.9495986
+      },
+      "batch128_latency_ms": {
+        "min_ms": 1.5418,
+        "p50_ms": 1.8157999999999999,
+        "p95_ms": 2.537595,
+        "p99_ms": 2.7692659999999982,
+        "mean_ms": 1.9136625
+      },
+      "batch128_throughput_sps": 66887.4474992325,
+      "full_val_latency_ms": {
+        "min_ms": 3.7151,
+        "p50_ms": 4.146100000000001,
+        "p95_ms": 5.2238299999999995,
+        "p99_ms": 5.260959,
+        "mean_ms": 4.281233333333334
+      },
+      "full_val_throughput_sps": 950660.635175222,
+      "memory_mb": {
+        "sampling_interval_ms": 2.0,
+        "baseline_rss_mb": 148.578125,
+        "post_load_rss_mb": 154.875,
+        "total_process_rss_mb": 163.1875,
+        "incremental_load_rss_mb": 6.296875,
+        "incremental_rss_mb": 14.609375,
+        "sampled_peak_rss_mb": 163.37109375,
+        "incremental_peak_rss_mb": 14.79296875
+      },
+      "run_index": 3
+    }
+  ]
+}
