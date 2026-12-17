@@ -1,0 +1,20 @@
+[
+  {"question":"What does remaining useful life mean for an aircraft engine?","expected":["engine-rul"]},
+  {"question":"Can an Isolation Forest flag prove that a fault happened?","expected":["engine-anomaly"]},
+  {"question":"Why does stale telemetry produce UNKNOWN?","expected":["engine-unknown"]},
+  {"question":"How does hysteresis prevent repeatedly changing the engine warning level?","expected":["engine-persistence"]},
+  {"question":"What happens to the buffer when engine cycles arrive out of order?","expected":["engine-order"]},
+  {"question":"Can high RUL cancel a persistent anomaly?","expected":["engine-conflict"]},
+  {"question":"What is battery state of health and is it the same as SOC?","expected":["battery-soh"]},
+  {"question":"Why are features limited to the first 600 seconds of discharge?","expected":["battery-window"]},
+  {"question":"Which CALCE cell was held out and what was the battery model MAE?","expected":["battery-model"]},
+  {"question":"How many repeated low SOH observations change the battery diagnostic state?","expected":["battery-states"]},
+  {"question":"Was battery temperature measured and can this generalize to EV packs?","expected":["battery-limit"]},
+  {"question":"How much disk space does the battery ONNX bundle take and what is its p95 latency?","expected":["battery-speed"]},
+  {"question":"Why did INT8 quantization not speed up the engine model?","expected":["engine-quantization"]},
+  {"question":"Did the RUL container run within half a CPU and 128 MiB?","expected":["engine-container"]},
+  {"question":"What if the anomaly scorer is unavailable in the edge image?","expected":["engine-edge-fallback"]},
+  {"question":"What is the capital of Iceland?","expected":[]},
+  {"question":"Give me a chocolate cake recipe","expected":[]},
+  {"question":"Who won the cricket championship?","expected":[]}
+]

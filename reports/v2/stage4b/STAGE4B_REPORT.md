@@ -1,10 +1,9 @@
 # Stage 4B — CALCE battery health extension
 
-**Status: implementation delivered; actual dataset parsing, model training,
-ONNX parity, and held-out results pending execution on the project owner's
-machine.** No battery accuracy, latency, or battery-fault detection performance
-has been measured in the implementation environment. No raw CALCE data or
-synthetic model weights are included.
+**Status: completed and verified on the project owner's Windows laptop.**
+The frozen models and measured results were committed as `c236250`.
+No raw data is committed. No simulated battery benchmark is represented as
+a real measurement.
 
 Base commit: `4b22441` on feature/sentinelx-2.0. Stages 1–4A and legacy
 files are preserved. The battery module is independent of the engine RUL
@@ -51,10 +50,7 @@ merges cycle groups by measured timestamp across dated workbooks, deduplicates e
 Incomplete, sparse or malformed cycles are excluded with counts. Rejected
 cycle groups remain in the global cycle-group index. It fails explicitly on
 ambiguous chronology rather than guessing the order. Partial cycles across
-workbooks are not silently stitched. Until the real files are parsed, the
-parser cannot be claimed verified on the CALCE schema. Inspect any parser
-errors before changing criteria, and do not tune preprocessing based on the
-held-out results.
+workbooks are not silently stitched. The real files were parsed for all four cells. Do not tune preprocessing based on the held-out results.
 
 A completed-discharge target is necessary for supervised evaluation. This
 restricts the evaluated population: short, incomplete or altered-protocol
@@ -100,14 +96,16 @@ Legacy and v2 regression suites should be run locally after the new tests:
 .\.venv-v2\Scripts\python.exe -m pytest tests/v2 -q
 ```
 
-## Implementation-environment verification
+## Regression verification
 
-Twelve unittest cases executed on controlled synthetic workbook/array fixtures:
-**eleven passed, one skipped** (PyTorch/ONNX/ONNX Runtime not installed in the implementation environment). The project owner separately confirmed eight tests passed before this cumulative-export hardening, including the ONNX roundtrip.
-These are software verification fixtures, not training data. Syntax
-compilation passed. Real archive access, full PyTorch model training, actual
-ONNX export, local performance, and full prior regression suites await the
-project owner's execution; no new performance claims are justified yet.
+On the project owner's Windows laptop (2026-12-17), the legacy test suite
+reported 14 passed and one warning; the v2 suite reported 49 passed, eight
+warnings and five subtests passed. This includes the 12 Stage 4B test cases.
+The warnings involve legacy scikit-learn pickle versions, the legacy
+TorchScript ONNX exporter, and the Starlette test client. They are recorded
+rather than suppressed. The implementation environment separately ran 11
+fixture tests with one optional ONNX test skipped because its training
+dependencies were absent.
 
 ## Rejected development experiment (before holdout access)
 
@@ -124,8 +122,50 @@ artifacts and reports should be retained locally outside the corrected
 output directories, under ignored data/. No held-out model selection uses
 these rejected results.
 
-## Next checkpoint
+## Final measured results
 
-Complete actual Stage 4B evaluation and review per-cell coverage, data quality,
-test results and artifact manifests. Only then commit the extension. The
-diagnostic retrieval and unified application stages have not been implemented.
+| Cell | Partition | Accepted / unique cycle groups | Exclusions (unique) |
+|---|---|---:|---:|
+| CS2_35 | Train | 880 / 886 | 6 |
+| CS2_36 | Train | 948 / 976 | 28 |
+| CS2_37 | Validation | 1036 / 1043 | 7 |
+| CS2_38 | Test | 1025 / 1032 | 7 |
+
+All accepted cycles used the preceding non-discharge capacity baseline.
+Duplicate exports are counted separately from unique cycle groups. The three
+development cells yielded 2,864 accepted groups out of 2,905 (98.6%);
+the test cell yielded 1,025 out of 1,032 (99.3%). Temperature was unavailable.
+There were 21 training groups with insufficient early-window coverage.
+
+| Model | Validation MAE (pp) | Validation RMSE (pp) | Held-out MAE (pp) | Held-out RMSE (pp) |
+|---|---:|---:|---:|---:|
+| Cycle-index linear | 8.8045 | 10.1806 | 9.1414 | 10.6696 |
+| LightGBM | 0.9206 | 1.2587 | 1.8316 | 3.0625 |
+| PyTorch ONNX MLP | 1.2520 | 1.6971 | 1.8028 | 2.6855 |
+
+LightGBM remains the validation-selected accuracy model. The MLP remains
+the predesignated edge model and happened to outperform LightGBM on this
+one held-out cell; no post-test reselection or retraining was performed.
+The MLP reduces held-out MAE by 80.3% relative to the cycle-index baseline.
+The MLP has 961 trainable parameters, and the maximum
+validation PyTorch/ONNX difference was 7.63e-06 pp.
+The model and NumPy preprocessing bundle totals 5,494 bytes.
+Local CPU benchmark: p50 0.0284 ms, p95 0.0544 ms,
+p99 0.0650 ms, 30,187 rows/s, measured over
+1000 single-row repetitions after 50 warm-ups.
+This excludes telemetry acquisition and early-window feature extraction;
+the battery pipeline is not validated in the Stage 4A Linux container.
+
+Evidence: [validation metrics](validation_metrics.json), [held-out metrics](test_metrics.json),
+[dataset manifest](dataset_manifest.json), [benchmark](edge_benchmark.json),
+[observed vs predicted plot](heldout_soh.png), [diagnostic replay](diagnostic_replay.json).
+
+## Limitations and next step
+
+Four closely related laboratory cells, one held-out cell and one discharge
+protocol cannot establish performance on arbitrary EV packs. The stage
+estimates capacity-based SOH after 600 seconds of discharge, not battery
+RUL, safety status, or real-time control. The low-SOH band has higher
+error than the middle band. No cell fault labels or safety certification
+are provided. Battery telemetry outside the validated domain requires
+further evaluation. The next stage adds a read-only diagnostic assistant.

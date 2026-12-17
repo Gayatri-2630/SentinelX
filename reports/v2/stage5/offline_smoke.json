@@ -1,0 +1,334 @@
+{
+  "scope": "Author-created development smoke questions; extractive grounding and ID membership only, not independent semantic correctness or hallucination evaluation.",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "questions": 18,
+  "in_scope": 15,
+  "top1_accuracy": 0.9333333333333333,
+  "hit_at_3": 0.9333333333333333,
+  "mrr": 0.9333333333333333,
+  "out_of_scope_abstentions": 3,
+  "out_of_scope_total": 3,
+  "citation_valid_count": 18,
+  "latency_median_ms": 0.61985,
+  "details": [
+    {
+      "question": "What does remaining useful life mean for an aircraft engine?",
+      "expected": [
+        "engine-rul"
+      ],
+      "retrieved": [
+        "engine-rul"
+      ],
+      "top1_hit": true,
+      "hit_at_3": true,
+      "rr": 1.0,
+      "abstained": false,
+      "mode": "offline_extract",
+      "retrieval_mode": "tfidf",
+      "warning": null,
+      "citation_valid": true,
+      "latency_ms": 0.985
+    },
+    {
+      "question": "Can an Isolation Forest flag prove that a fault happened?",
+      "expected": [
+        "engine-anomaly"
+      ],
+      "retrieved": [
+        "engine-anomaly"
+      ],
+      "top1_hit": true,
+      "hit_at_3": true,
+      "rr": 1.0,
+      "abstained": false,
+      "mode": "offline_extract",
+      "retrieval_mode": "tfidf",
+      "warning": null,
+      "citation_valid": true,
+      "latency_ms": 0.7502
+    },
+    {
+      "question": "Why does stale telemetry produce UNKNOWN?",
+      "expected": [
+        "engine-unknown"
+      ],
+      "retrieved": [
+        "engine-unknown"
+      ],
+      "top1_hit": true,
+      "hit_at_3": true,
+      "rr": 1.0,
+      "abstained": false,
+      "mode": "offline_extract",
+      "retrieval_mode": "tfidf",
+      "warning": null,
+      "citation_valid": true,
+      "latency_ms": 0.6951
+    },
+    {
+      "question": "How does hysteresis prevent repeatedly changing the engine warning level?",
+      "expected": [
+        "engine-persistence"
+      ],
+      "retrieved": [
+        "engine-persistence",
+        "engine-conflict",
+        "battery-states"
+      ],
+      "top1_hit": true,
+      "hit_at_3": true,
+      "rr": 1.0,
+      "abstained": false,
+      "mode": "offline_extract",
+      "retrieval_mode": "tfidf",
+      "warning": null,
+      "citation_valid": true,
+      "latency_ms": 0.6587
+    },
+    {
+      "question": "What happens to the buffer when engine cycles arrive out of order?",
+      "expected": [
+        "engine-order"
+      ],
+      "retrieved": [
+        "engine-order",
+        "engine-rul"
+      ],
+      "top1_hit": true,
+      "hit_at_3": true,
+      "rr": 1.0,
+      "abstained": false,
+      "mode": "offline_extract",
+      "retrieval_mode": "tfidf",
+      "warning": null,
+      "citation_valid": true,
+      "latency_ms": 0.6517
+    },
+    {
+      "question": "Can high RUL cancel a persistent anomaly?",
+      "expected": [
+        "engine-conflict"
+      ],
+      "retrieved": [
+        "engine-conflict"
+      ],
+      "top1_hit": true,
+      "hit_at_3": true,
+      "rr": 1.0,
+      "abstained": false,
+      "mode": "offline_extract",
+      "retrieval_mode": "tfidf",
+      "warning": null,
+      "citation_valid": true,
+      "latency_ms": 0.671
+    },
+    {
+      "question": "What is battery state of health and is it the same as SOC?",
+      "expected": [
+        "battery-soh"
+      ],
+      "retrieved": [
+        "battery-soh",
+        "battery-states"
+      ],
+      "top1_hit": true,
+      "hit_at_3": true,
+      "rr": 1.0,
+      "abstained": false,
+      "mode": "offline_extract",
+      "retrieval_mode": "tfidf",
+      "warning": null,
+      "citation_valid": true,
+      "latency_ms": 0.5859
+    },
+    {
+      "question": "Why are features limited to the first 600 seconds of discharge?",
+      "expected": [
+        "battery-window"
+      ],
+      "retrieved": [
+        "battery-window"
+      ],
+      "top1_hit": true,
+      "hit_at_3": true,
+      "rr": 1.0,
+      "abstained": false,
+      "mode": "offline_extract",
+      "retrieval_mode": "tfidf",
+      "warning": null,
+      "citation_valid": true,
+      "latency_ms": 0.5981
+    },
+    {
+      "question": "Which CALCE cell was held out and what was the battery model MAE?",
+      "expected": [
+        "battery-model"
+      ],
+      "retrieved": [
+        "battery-model",
+        "battery-limit"
+      ],
+      "top1_hit": true,
+      "hit_at_3": true,
+      "rr": 1.0,
+      "abstained": false,
+      "mode": "offline_extract",
+      "retrieval_mode": "tfidf",
+      "warning": null,
+      "citation_valid": true,
+      "latency_ms": 0.6003
+    },
+    {
+      "question": "How many repeated low SOH observations change the battery diagnostic state?",
+      "expected": [
+        "battery-states"
+      ],
+      "retrieved": [
+        "engine-persistence",
+        "battery-soh",
+        "engine-unknown"
+      ],
+      "top1_hit": false,
+      "hit_at_3": false,
+      "rr": 0,
+      "abstained": false,
+      "mode": "offline_extract",
+      "retrieval_mode": "tfidf",
+      "warning": null,
+      "citation_valid": true,
+      "latency_ms": 0.6067
+    },
+    {
+      "question": "Was battery temperature measured and can this generalize to EV packs?",
+      "expected": [
+        "battery-limit"
+      ],
+      "retrieved": [
+        "battery-limit"
+      ],
+      "top1_hit": true,
+      "hit_at_3": true,
+      "rr": 1.0,
+      "abstained": false,
+      "mode": "offline_extract",
+      "retrieval_mode": "tfidf",
+      "warning": null,
+      "citation_valid": true,
+      "latency_ms": 0.5776
+    },
+    {
+      "question": "How much disk space does the battery ONNX bundle take and what is its p95 latency?",
+      "expected": [
+        "battery-speed"
+      ],
+      "retrieved": [
+        "battery-speed"
+      ],
+      "top1_hit": true,
+      "hit_at_3": true,
+      "rr": 1.0,
+      "abstained": false,
+      "mode": "offline_extract",
+      "retrieval_mode": "tfidf",
+      "warning": null,
+      "citation_valid": true,
+      "latency_ms": 0.8187
+    },
+    {
+      "question": "Why did INT8 quantization not speed up the engine model?",
+      "expected": [
+        "engine-quantization"
+      ],
+      "retrieved": [
+        "engine-quantization"
+      ],
+      "top1_hit": true,
+      "hit_at_3": true,
+      "rr": 1.0,
+      "abstained": false,
+      "mode": "offline_extract",
+      "retrieval_mode": "tfidf",
+      "warning": null,
+      "citation_valid": true,
+      "latency_ms": 0.8405
+    },
+    {
+      "question": "Did the RUL container run within half a CPU and 128 MiB?",
+      "expected": [
+        "engine-container"
+      ],
+      "retrieved": [
+        "engine-container"
+      ],
+      "top1_hit": true,
+      "hit_at_3": true,
+      "rr": 1.0,
+      "abstained": false,
+      "mode": "offline_extract",
+      "retrieval_mode": "tfidf",
+      "warning": null,
+      "citation_valid": true,
+      "latency_ms": 0.633
+    },
+    {
+      "question": "What if the anomaly scorer is unavailable in the edge image?",
+      "expected": [
+        "engine-edge-fallback"
+      ],
+      "retrieved": [
+        "engine-edge-fallback"
+      ],
+      "top1_hit": true,
+      "hit_at_3": true,
+      "rr": 1.0,
+      "abstained": false,
+      "mode": "offline_extract",
+      "retrieval_mode": "tfidf",
+      "warning": null,
+      "citation_valid": true,
+      "latency_ms": 0.5786
+    },
+    {
+      "question": "What is the capital of Iceland?",
+      "expected": [],
+      "retrieved": [],
+      "top1_hit": false,
+      "hit_at_3": false,
+      "rr": 0,
+      "abstained": true,
+      "mode": "offline_extract",
+      "retrieval_mode": "tfidf",
+      "warning": null,
+      "citation_valid": true,
+      "latency_ms": 0.5344
+    },
+    {
+      "question": "Give me a chocolate cake recipe",
+      "expected": [],
+      "retrieved": [],
+      "top1_hit": false,
+      "hit_at_3": false,
+      "rr": 0,
+      "abstained": true,
+      "mode": "offline_extract",
+      "retrieval_mode": "tfidf",
+      "warning": null,
+      "citation_valid": true,
+      "latency_ms": 0.5594
+    },
+    {
+      "question": "Who won the cricket championship?",
+      "expected": [],
+      "retrieved": [],
+      "top1_hit": false,
+      "hit_at_3": false,
+      "rr": 0,
+      "abstained": true,
+      "mode": "offline_extract",
+      "retrieval_mode": "tfidf",
+      "warning": null,
+      "citation_valid": true,
+      "latency_ms": 0.5519
+    }
+  ]
+}
