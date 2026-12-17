@@ -33,7 +33,7 @@ class DiagnosticAssistant:
     def ask(self,question,event=None,k=3):
         started=time.perf_counter_ns()
         context=describe_event(event)
-        matches, retrieval_mode, failure=self.retriever.search(question,k)
+        matches, retrieval_mode, failure=self.retriever.search(question,k,domain=context["domain"] if context else None)
         selected=[p for p,_ in matches]
         mode="offline_extract"
         warning=failure

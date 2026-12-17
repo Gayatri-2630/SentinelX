@@ -1,0 +1,18 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: sentinelx
+      POSTGRES_DB: sentinelx
+      POSTGRES_PASSWORD: ${SENTINELX_DB_PASSWORD:?Set SENTINELX_DB_PASSWORD in an ignored local env file}
+    ports:
+      - "127.0.0.1:55432:5432"
+    volumes:
+      - sentinelx_monitoring_db:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U sentinelx -d sentinelx"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+volumes:
+  sentinelx_monitoring_db:

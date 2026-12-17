@@ -71,13 +71,17 @@ class Retriever:
             pass  # Optional cache must not prevent answering.
         return vectors
 
-    def search(self, query, k=3):
+    def search(self, query, k=3, domain=None):
         if not isinstance(query,str) or not query.strip() or len(query)>1200:
             raise ValueError("Question must have 1–1200 characters")
         if not 1<=k<=5:
             raise ValueError("k must be between 1 and 5")
         q=self.vectorizer.transform([query])
         lexical=(self.matrix@q.T).toarray().ravel()
+        if domain not in (None,"engine","battery"):
+            raise ValueError("Invalid retrieval domain")
+        allowed=np.array([domain is None or d.id.startswith(domain+"-") for d in self.docs])
+        lexical[~allowed]=0.0
         # A conservative lexical gate protects against remote embedding
         # matches to totally unsupported topics; not a calibrated confidence.
         if lexical.max()<0.075:
@@ -98,5 +102,5 @@ class Retriever:
                 failure="embedding_unavailable"
         # Require actual lexical support for each returned passage.
         order=np.argsort(-scores,kind="stable")
-        chosen=[(self.docs[j],float(scores[j])) for j in order if lexical[j]>=max(0.035,0.45*float(lexical.max()))][:k]
+        chosen=[(self.docs[j],float(scores[j])) for j in order if allowed[j] and lexical[j]>=max(0.035,0.45*float(lexical.max()))][:k]
         return chosen,mode,failure

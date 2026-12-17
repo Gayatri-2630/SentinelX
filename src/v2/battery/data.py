@@ -175,7 +175,7 @@ def _workbook(fileobj, name):
     finally:
         wb.close()
 
-def parse_archive(path, cell):
+def parse_archive(path, cell, *, include_windows=False):
     """Merge dated exports, deduplicate identical cycles and verified prefixes.
 
     File boundaries are not silently stitched into completed cycles. A cycle
@@ -207,6 +207,18 @@ def parse_archive(path, cell):
                 digest = hashlib.sha256(signature).digest()
                 try:
                     record, error = _summarize(rows, 1), None
+                    if include_windows:
+                        # Preserve only observed early telemetry for replay.
+                        start = next(j for j,r in enumerate(rows) if r[3] < -0.05)
+                        t0 = rows[start][1]
+                        window = []
+                        for r in rows[start:]:
+                            if r[3] >= -0.05 or r[1]-t0 > 600:break
+                            window.append(r)
+                        record["replay_window"] = {
+                            "time_seconds":[r[1]-t0 for r in window],
+                            "voltage":[r[2] for r in window],
+                            "current":[r[3] for r in window]}
                 except ValueError as e:
                     record, error = None, str(e)
                 compact.append((min(dates), max(dates), digest, record, error, zlib.compress(signature, level=1)))
