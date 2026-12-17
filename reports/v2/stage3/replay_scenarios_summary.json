@@ -1,0 +1,185 @@
+{
+  "disclaimer": "Development replay uses only the 10 mutually non-reserved FD001 validation engines plus clearly labeled synthetic fault-injection scenarios. Replay timestamps are synthetic (`synthetic_replay_clock`), not recorded live vehicle timestamps. No ground-truth anomaly labels exist; no confirmed fault-detection accuracy or lead-time claims are made.",
+  "development_replay_units": [
+    1,
+    5,
+    11,
+    34,
+    40,
+    46,
+    54,
+    74,
+    81,
+    84
+  ],
+  "total_events_logged": 369,
+  "scenarios": [
+    {
+      "scenario": "1_normal_sequential",
+      "type": "recorded_development_replay",
+      "events": 40,
+      "states_observed": [
+        "NORMAL"
+      ],
+      "final_state": "NORMAL",
+      "mean_latency_ms": 27.581585
+    },
+    {
+      "scenario": "2_persistent_lifecycle_progression",
+      "type": "recorded_development_replay",
+      "engine_unit": 5,
+      "events": 269,
+      "anomaly_flags": 8,
+      "range_warnings_events": 0,
+      "final_state": "CRITICAL",
+      "transitions": [
+        {
+          "cycle": 1,
+          "from": "UNKNOWN",
+          "to": "NORMAL",
+          "rul": 210.14454650878906,
+          "is_anomaly": false,
+          "reasons": [
+            "INITIAL_NORMAL"
+          ]
+        },
+        {
+          "cycle": 199,
+          "from": "NORMAL",
+          "to": "WATCH",
+          "rul": 59.52874755859375,
+          "is_anomaly": false,
+          "reasons": [
+            "PERSISTENT_WATCH_RUL"
+          ]
+        },
+        {
+          "cycle": 228,
+          "from": "WATCH",
+          "to": "WARNING",
+          "rul": 37.95775604248047,
+          "is_anomaly": false,
+          "reasons": [
+            "PERSISTENT_WARNING_RUL"
+          ]
+        },
+        {
+          "cycle": 246,
+          "from": "WARNING",
+          "to": "CRITICAL",
+          "rul": 14.708059310913086,
+          "is_anomaly": false,
+          "reasons": [
+            "LOW_RUL_WITHOUT_ANOMALY_FLAG",
+            "PERSISTENT_CRITICAL_RUL"
+          ]
+        }
+      ]
+    },
+    {
+      "scenario": "3_transient_anomaly_recovery",
+      "type": "synthetic_fault_injection",
+      "events": 12,
+      "state_sequence": [
+        "NORMAL",
+        "NORMAL",
+        "NORMAL",
+        "NORMAL",
+        "WATCH",
+        "WATCH",
+        "WATCH",
+        "NORMAL",
+        "NORMAL",
+        "NORMAL",
+        "NORMAL",
+        "NORMAL"
+      ],
+      "final_state": "NORMAL"
+    },
+    {
+      "scenario": "4_invalid_reading_unknown",
+      "type": "synthetic_fault_injection",
+      "events": 8,
+      "state_sequence": [
+        "NORMAL",
+        "NORMAL",
+        "NORMAL",
+        "UNKNOWN",
+        "UNKNOWN",
+        "NORMAL",
+        "NORMAL",
+        "NORMAL"
+      ],
+      "dispositions": [
+        "ACCEPTED",
+        "ACCEPTED",
+        "ACCEPTED",
+        "REJECTED_INVALID_TELEMETRY",
+        "ACCEPTED",
+        "ACCEPTED",
+        "ACCEPTED",
+        "ACCEPTED"
+      ]
+    },
+    {
+      "scenario": "5_duplicate_and_ordering",
+      "type": "synthetic_fault_injection",
+      "dispositions": [
+        "ACCEPTED",
+        "ACCEPTED",
+        "IGNORED_DUPLICATE",
+        "REJECTED_CONFLICTING_DUPLICATE",
+        "REJECTED_OUT_OF_ORDER",
+        "REJECTED_NON_MONOTONIC_TIMESTAMP",
+        "ACCEPTED_CYCLE_GAP_RESET"
+      ],
+      "states": [
+        "NORMAL",
+        "NORMAL",
+        "NORMAL",
+        "NORMAL",
+        "NORMAL",
+        "NORMAL",
+        "NORMAL"
+      ]
+    },
+    {
+      "scenario": "6_interleaved_engines",
+      "type": "recorded_development_replay",
+      "engine_1_final_state": "NORMAL",
+      "engine_11_final_state": "CRITICAL"
+    },
+    {
+      "scenario": "7_persistent_recovery",
+      "type": "synthetic_fault_injection",
+      "state_sequence": [
+        "WATCH",
+        "WARNING",
+        "WARNING",
+        "WARNING",
+        "WARNING",
+        "WATCH",
+        "WATCH",
+        "WATCH",
+        "NORMAL",
+        "NORMAL",
+        "NORMAL",
+        "NORMAL"
+      ],
+      "final_state": "NORMAL"
+    },
+    {
+      "scenario": "8_inference_failure_degraded",
+      "type": "synthetic_and_env_failure",
+      "anomaly_scorer_available": false,
+      "anomaly_error_code": "ANOMALY_MODEL_INCOMPATIBLE",
+      "state": "UNKNOWN",
+      "reason_codes": [
+        "ANOMALY_MODEL_INCOMPATIBLE"
+      ],
+      "degraded_flags": [
+        "ANOMALY_MODEL_INCOMPATIBLE"
+      ]
+    }
+  ]
+}

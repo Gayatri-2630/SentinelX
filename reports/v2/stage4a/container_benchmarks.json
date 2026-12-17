@@ -1,0 +1,1704 @@
+{
+  "methodology": {
+    "host_os": "Windows-11-10.0.26300-SP0",
+    "host_processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+    "independent_runs": 3,
+    "threads": {
+      "intra_op_num_threads": 1,
+      "inter_op_num_threads": 1,
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1"
+    },
+    "single_warmup": 100,
+    "single_reps": 1000,
+    "batch128_warmup": 20,
+    "batch128_reps": 200,
+    "container_security_flags": [
+      "--read-only",
+      "--network=none",
+      "non-root edgeuser"
+    ]
+  },
+  "docker_environment": {
+    "docker_daemon": {
+      "server_version": "29.8.2",
+      "os_type": "linux",
+      "architecture": "x86_64",
+      "ncpu": 12,
+      "mem_total_bytes": 8167563264,
+      "cgroup_driver": "cgroupfs",
+      "cgroup_version": "2"
+    },
+    "base_image": {
+      "tag": "python:3.12-slim",
+      "id": "sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016",
+      "repo_digests": [
+        "python@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016"
+      ]
+    },
+    "edge_image": {
+      "tag": "sentinelx-edge:stage4a",
+      "id": "sha256:7ee525f09d1abf4f8fbcbab7e12c7cad1751571b483d7ffee08b4e3e079e40ae",
+      "size_bytes": 383076693,
+      "size_mib": 365.33,
+      "size_mb_si": 383.08,
+      "os": "linux",
+      "architecture": "amd64",
+      "user": "edgeuser",
+      "env": [
+        "PATH=/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+        "LANG=C.UTF-8",
+        "GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305",
+        "PYTHON_VERSION=3.12.16",
+        "PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c",
+        "PYTHONDONTWRITEBYTECODE=1",
+        "PYTHONUNBUFFERED=1",
+        "OMP_NUM_THREADS=1",
+        "OPENBLAS_NUM_THREADS=1",
+        "MKL_NUM_THREADS=1",
+        "NUMEXPR_NUM_THREADS=1"
+      ],
+      "installed_packages": [
+        "flatbuffers==26.12.11",
+        "numpy==2.5.5",
+        "onnxruntime==1.32.0",
+        "packaging==26.4",
+        "protobuf==7.37.0"
+      ]
+    },
+    "in_container_verify": {
+      "status": "verified",
+      "platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.41",
+      "machine": "x86_64",
+      "python_version": "3.12.16",
+      "uid": 100,
+      "is_non_root": true,
+      "execution_provider": "CPUExecutionProvider",
+      "intra_op_num_threads": 1,
+      "inter_op_num_threads": 1,
+      "thread_env": {
+        "OMP_NUM_THREADS": "1",
+        "OPENBLAS_NUM_THREADS": "1",
+        "MKL_NUM_THREADS": "1",
+        "NUMEXPR_NUM_THREADS": "1"
+      },
+      "heavy_modules_loaded": [],
+      "checksums": {
+        "onnx_model": {
+          "path": "models/v2/stage2/mlp_fp32.onnx",
+          "size_bytes": 8147,
+          "sha256": "f1fb735c760611cde713b291e61d3fd09ad0045aab7a90cf0b55e2c8307546fb",
+          "verified": true
+        },
+        "onnx_external_data": {
+          "path": "models/v2/stage2/mlp_fp32.onnx.data",
+          "size_bytes": 13056,
+          "sha256": "c384b12ff7d62da50e6df3ef63c7cd9e01966a9ec0245fffeeba1ec151b2c3df",
+          "verified": true
+        },
+        "edge_preprocessor": {
+          "path": "models/v2/stage3/edge_preprocessor.json",
+          "size_bytes": 4396,
+          "sha256": "d48bdcbbc7eba961d67fcdf5c12f648c061bf9d38986d693ca392a99b493f33c",
+          "verified": true
+        }
+      },
+      "startup_verify_ms": 30.816111
+    }
+  },
+  "summary": [
+    {
+      "config": "windows_host_reference",
+      "total_runs": 3,
+      "succeeded_runs": 3,
+      "failed_runs": 0,
+      "oom_killed_runs": 0,
+      "cgroup_cpu_max": null,
+      "cgroup_effective_cpus": null,
+      "cgroup_memory_max_mib": null,
+      "proc_threads": null,
+      "cold_startup_ms_mean": 1416.3805,
+      "cold_startup_ms_std": 187.17357888166262,
+      "init_ms_mean": 14.975333333333333,
+      "init_ms_std": 2.127219133830206,
+      "model_only_single_p50_ms_mean": 0.024833333333333336,
+      "model_only_single_p50_ms_std": 0.003370954365359064,
+      "model_only_single_p95_ms_mean": 0.02977,
+      "model_only_single_p95_ms_std": 0.0061222299858793225,
+      "model_only_single_p99_ms_mean": 0.07917099999999998,
+      "model_only_single_p99_ms_std": 0.022838247021170436,
+      "end_to_end_single_p50_ms_mean": 0.057133333333333335,
+      "end_to_end_single_p50_ms_std": 0.007203702751594717,
+      "end_to_end_single_p95_ms_mean": 0.09005166666666664,
+      "end_to_end_single_p95_ms_std": 0.006200633704173582,
+      "end_to_end_single_p99_ms_mean": 0.3620613333333331,
+      "end_to_end_single_p99_ms_std": 0.05648527813805412,
+      "end_to_end_single_tps_mean": 15292.47232162057,
+      "end_to_end_single_tps_std": 838.1233156978586,
+      "model_only_batch128_tps_mean": 2046601.7253536128,
+      "model_only_batch128_tps_std": 127120.16448244745,
+      "end_to_end_batch128_tps_mean": 112584.05350004234,
+      "end_to_end_batch128_tps_std": 20901.2787796998,
+      "proc_vm_rss_mib_mean": null,
+      "proc_vm_rss_mib_std": null,
+      "proc_vm_hwm_mib_mean": null,
+      "proc_vm_hwm_mib_std": null,
+      "cgroup_memory_current_mib_mean": null,
+      "cgroup_memory_current_mib_std": null,
+      "cgroup_memory_peak_mib_mean": null,
+      "cgroup_memory_peak_mib_std": null,
+      "cgroup_nr_throttled_mean": null,
+      "model_bundle_bytes": 25599,
+      "docker_image_bytes": null
+    },
+    {
+      "config": "linux_unrestricted",
+      "total_runs": 3,
+      "succeeded_runs": 3,
+      "failed_runs": 0,
+      "oom_killed_runs": 0,
+      "cgroup_cpu_max": "max 100000",
+      "cgroup_effective_cpus": null,
+      "cgroup_memory_max_mib": null,
+      "proc_threads": 2,
+      "cold_startup_ms_mean": 1503.9084666666668,
+      "cold_startup_ms_std": 44.3922020251681,
+      "init_ms_mean": 5.813358000000001,
+      "init_ms_std": 0.7850981587470446,
+      "model_only_single_p50_ms_mean": 0.011525333333333332,
+      "model_only_single_p50_ms_std": 0.0020582855932385407,
+      "model_only_single_p95_ms_mean": 0.015001033333333332,
+      "model_only_single_p95_ms_std": 0.0021597313642750414,
+      "model_only_single_p99_ms_mean": 0.038747626666666625,
+      "model_only_single_p99_ms_std": 0.01679042310855307,
+      "end_to_end_single_p50_ms_mean": 0.038673000000000006,
+      "end_to_end_single_p50_ms_std": 0.006259314599059552,
+      "end_to_end_single_p95_ms_mean": 0.06428616666666666,
+      "end_to_end_single_p95_ms_std": 0.013804706515563207,
+      "end_to_end_single_p99_ms_mean": 0.14168466333333327,
+      "end_to_end_single_p99_ms_std": 0.057233219939098655,
+      "end_to_end_single_tps_mean": 23148.921025413667,
+      "end_to_end_single_tps_std": 4209.388058966477,
+      "model_only_batch128_tps_mean": 3472282.5972544556,
+      "model_only_batch128_tps_std": 915239.514708362,
+      "end_to_end_batch128_tps_mean": 135357.5937930011,
+      "end_to_end_batch128_tps_std": 30282.24575431651,
+      "proc_vm_rss_mib_mean": 63.484375,
+      "proc_vm_rss_mib_std": 0.33023410700545075,
+      "proc_vm_hwm_mib_mean": 63.484375,
+      "proc_vm_hwm_mib_std": 0.33023410700545075,
+      "cgroup_memory_current_mib_mean": 28.247395833333332,
+      "cgroup_memory_current_mib_std": 0.22036005323083363,
+      "cgroup_memory_peak_mib_mean": 28.27734375,
+      "cgroup_memory_peak_mib_std": 0.17464913207896998,
+      "cgroup_nr_throttled_mean": 0.0,
+      "model_bundle_bytes": 25599,
+      "docker_image_bytes": 383076693
+    },
+    {
+      "config": "linux_1cpu_256m",
+      "total_runs": 3,
+      "succeeded_runs": 3,
+      "failed_runs": 0,
+      "oom_killed_runs": 0,
+      "cgroup_cpu_max": "100000 100000",
+      "cgroup_effective_cpus": 1.0,
+      "cgroup_memory_max_mib": 256.0,
+      "proc_threads": 2,
+      "cold_startup_ms_mean": 1402.7893666666666,
+      "cold_startup_ms_std": 28.60558345224467,
+      "init_ms_mean": 5.981252333333333,
+      "init_ms_std": 0.7328314448263893,
+      "model_only_single_p50_ms_mean": 0.011771833333333334,
+      "model_only_single_p50_ms_std": 0.0011860819252198953,
+      "model_only_single_p95_ms_mean": 0.014295516666666666,
+      "model_only_single_p95_ms_std": 0.0007858150296560462,
+      "model_only_single_p99_ms_mean": 0.041671139999999975,
+      "model_only_single_p99_ms_std": 0.008025077545874558,
+      "end_to_end_single_p50_ms_mean": 0.0440495,
+      "end_to_end_single_p50_ms_std": 0.003924577397631497,
+      "end_to_end_single_p95_ms_mean": 0.07655106666666665,
+      "end_to_end_single_p95_ms_std": 0.005539504214578545,
+      "end_to_end_single_p99_ms_mean": 0.17952220999999993,
+      "end_to_end_single_p99_ms_std": 0.05788312659264692,
+      "end_to_end_single_tps_mean": 19681.08461808035,
+      "end_to_end_single_tps_std": 2802.748136220173,
+      "model_only_batch128_tps_mean": 3048664.4945293707,
+      "model_only_batch128_tps_std": 320291.75250944437,
+      "end_to_end_batch128_tps_mean": 135332.08735224267,
+      "end_to_end_batch128_tps_std": 7938.017447243777,
+      "proc_vm_rss_mib_mean": 63.755208333333336,
+      "proc_vm_rss_mib_std": 0.15049627647144906,
+      "proc_vm_hwm_mib_mean": 63.755208333333336,
+      "proc_vm_hwm_mib_std": 0.15049627647144906,
+      "cgroup_memory_current_mib_mean": 28.505208333333332,
+      "cgroup_memory_current_mib_std": 0.34993837813189815,
+      "cgroup_memory_peak_mib_mean": 28.576822916666668,
+      "cgroup_memory_peak_mib_std": 0.23340729040915975,
+      "cgroup_nr_throttled_mean": 0.0,
+      "model_bundle_bytes": 25599,
+      "docker_image_bytes": 383076693
+    },
+    {
+      "config": "linux_0_5cpu_128m",
+      "total_runs": 3,
+      "succeeded_runs": 3,
+      "failed_runs": 0,
+      "oom_killed_runs": 0,
+      "cgroup_cpu_max": "50000 100000",
+      "cgroup_effective_cpus": 0.5,
+      "cgroup_memory_max_mib": 128.0,
+      "proc_threads": 2,
+      "cold_startup_ms_mean": 2373.1455666666666,
+      "cold_startup_ms_std": 56.42829066543969,
+      "init_ms_mean": 6.921302,
+      "init_ms_std": 0.49105020869458954,
+      "model_only_single_p50_ms_mean": 0.013249666666666667,
+      "model_only_single_p50_ms_std": 0.0016293327110609825,
+      "model_only_single_p95_ms_mean": 0.015665949999999998,
+      "model_only_single_p95_ms_std": 0.002927801955392475,
+      "model_only_single_p99_ms_mean": 0.041815843333333304,
+      "model_only_single_p99_ms_std": 0.006185527675359115,
+      "end_to_end_single_p50_ms_mean": 0.0440295,
+      "end_to_end_single_p50_ms_std": 0.0047191898404281216,
+      "end_to_end_single_p95_ms_mean": 0.08541466666666664,
+      "end_to_end_single_p95_ms_std": 0.021374939193734163,
+      "end_to_end_single_p99_ms_mean": 0.28988657333333284,
+      "end_to_end_single_p99_ms_std": 0.1616597090252217,
+      "end_to_end_single_tps_mean": 9881.56464327462,
+      "end_to_end_single_tps_std": 1192.620551434226,
+      "model_only_batch128_tps_mean": 1542075.9389729388,
+      "model_only_batch128_tps_std": 966549.5332309306,
+      "end_to_end_batch128_tps_mean": 62305.76514681467,
+      "end_to_end_batch128_tps_std": 1855.3854784594773,
+      "proc_vm_rss_mib_mean": 63.608072916666664,
+      "proc_vm_rss_mib_std": 0.22593303361191636,
+      "proc_vm_hwm_mib_mean": 63.608072916666664,
+      "proc_vm_hwm_mib_std": 0.22593303361191636,
+      "cgroup_memory_current_mib_mean": 28.223958333333332,
+      "cgroup_memory_current_mib_std": 0.10911893388303806,
+      "cgroup_memory_peak_mib_mean": 28.225260416666668,
+      "cgroup_memory_peak_mib_std": 0.10953763949504222,
+      "cgroup_nr_throttled_mean": 21.333333333333332,
+      "model_bundle_bytes": 25599,
+      "docker_image_bytes": 383076693
+    }
+  ],
+  "individual_runs": [
+    {
+      "config": "windows_host_reference",
+      "succeeded": true,
+      "exit_code": 0,
+      "oom_killed": false,
+      "cold_startup_ms": 1629.9701,
+      "probe": {
+        "os": "Windows-11-10.0.26300-SP0",
+        "machine": "AMD64",
+        "python_version": "3.12.10",
+        "uid": null,
+        "threads": {
+          "intra_op_num_threads": 1,
+          "inter_op_num_threads": 1,
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "proc_threads": null
+        },
+        "heavy_modules_loaded": [],
+        "checksums_verified": true,
+        "checksums": {
+          "onnx_model": {
+            "path": "models/v2/stage2/mlp_fp32.onnx",
+            "size_bytes": 8147,
+            "sha256": "f1fb735c760611cde713b291e61d3fd09ad0045aab7a90cf0b55e2c8307546fb",
+            "verified": true
+          },
+          "onnx_external_data": {
+            "path": "models/v2/stage2/mlp_fp32.onnx.data",
+            "size_bytes": 13056,
+            "sha256": "c384b12ff7d62da50e6df3ef63c7cd9e01966a9ec0245fffeeba1ec151b2c3df",
+            "verified": true
+          },
+          "edge_preprocessor": {
+            "path": "models/v2/stage3/edge_preprocessor.json",
+            "size_bytes": 4396,
+            "sha256": "d48bdcbbc7eba961d67fcdf5c12f648c061bf9d38986d693ca392a99b493f33c",
+            "verified": true
+          }
+        },
+        "init_ms": 17.3189,
+        "model_only_single_ms": {
+          "min_ms": 0.0198,
+          "p50_ms": 0.0286,
+          "p95_ms": 0.03560999999999999,
+          "p99_ms": 0.09795199999999996,
+          "mean_ms": 0.029784400000000006
+        },
+        "model_only_single_throughput_sps": 33574.62295698419,
+        "end_to_end_single_ms": {
+          "min_ms": 0.0453,
+          "p50_ms": 0.0654,
+          "p95_ms": 0.08673999999999996,
+          "p99_ms": 0.36906699999999953,
+          "mean_ms": 0.0682732
+        },
+        "end_to_end_single_throughput_sps": 14647.035732908373,
+        "model_only_batch128_ms": {
+          "min_ms": 0.0457,
+          "p50_ms": 0.0488,
+          "p95_ms": 0.08059499999999997,
+          "p99_ms": 0.13835999999999957,
+          "mean_ms": 0.058430499999999996
+        },
+        "model_only_batch128_throughput_sps": 2190636.739374128,
+        "end_to_end_batch128_ms": {
+          "min_ms": 0.8077,
+          "p50_ms": 1.41365,
+          "p95_ms": 2.1986749999999993,
+          "p99_ms": 2.7634309999999997,
+          "mean_ms": 1.4460655
+        },
+        "end_to_end_batch128_throughput_sps": 88516.04578077549,
+        "proc_status": {
+          "baseline": {
+            "supported": false
+          },
+          "post_init": {
+            "supported": false
+          },
+          "steady": {
+            "supported": false
+          }
+        },
+        "cgroup_v2": {
+          "supported": false
+        }
+      },
+      "run_index": 1,
+      "label": "Windows Host Reference (.venv-v2)"
+    },
+    {
+      "config": "windows_host_reference",
+      "succeeded": true,
+      "exit_code": 0,
+      "oom_killed": false,
+      "cold_startup_ms": 1338.1962,
+      "probe": {
+        "os": "Windows-11-10.0.26300-SP0",
+        "machine": "AMD64",
+        "python_version": "3.12.10",
+        "uid": null,
+        "threads": {
+          "intra_op_num_threads": 1,
+          "inter_op_num_threads": 1,
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "proc_threads": null
+        },
+        "heavy_modules_loaded": [],
+        "checksums_verified": true,
+        "checksums": {
+          "onnx_model": {
+            "path": "models/v2/stage2/mlp_fp32.onnx",
+            "size_bytes": 8147,
+            "sha256": "f1fb735c760611cde713b291e61d3fd09ad0045aab7a90cf0b55e2c8307546fb",
+            "verified": true
+          },
+          "onnx_external_data": {
+            "path": "models/v2/stage2/mlp_fp32.onnx.data",
+            "size_bytes": 13056,
+            "sha256": "c384b12ff7d62da50e6df3ef63c7cd9e01966a9ec0245fffeeba1ec151b2c3df",
+            "verified": true
+          },
+          "edge_preprocessor": {
+            "path": "models/v2/stage3/edge_preprocessor.json",
+            "size_bytes": 4396,
+            "sha256": "d48bdcbbc7eba961d67fcdf5c12f648c061bf9d38986d693ca392a99b493f33c",
+            "verified": true
+          }
+        },
+        "init_ms": 14.4406,
+        "model_only_single_ms": {
+          "min_ms": 0.0193,
+          "p50_ms": 0.0238,
+          "p95_ms": 0.0303,
+          "p99_ms": 0.08581299999999999,
+          "mean_ms": 0.0261577
+        },
+        "model_only_single_throughput_sps": 38229.66086467847,
+        "end_to_end_single_ms": {
+          "min_ms": 0.0452,
+          "p50_ms": 0.0538,
+          "p95_ms": 0.08621,
+          "p99_ms": 0.30239999999999984,
+          "mean_ms": 0.0615775
+        },
+        "end_to_end_single_throughput_sps": 16239.697941618286,
+        "model_only_batch128_ms": {
+          "min_ms": 0.0589,
+          "p50_ms": 0.06395,
+          "p95_ms": 0.07123499999999995,
+          "p99_ms": 0.158429,
+          "mean_ms": 0.065638
+        },
+        "model_only_batch128_throughput_sps": 1950089.886955727,
+        "end_to_end_batch128_ms": {
+          "min_ms": 0.8183,
+          "p50_ms": 0.9761500000000001,
+          "p95_ms": 1.4487099999999997,
+          "p99_ms": 1.8497539999999995,
+          "mean_ms": 1.0401
+        },
+        "end_to_end_batch128_throughput_sps": 123065.08989520239,
+        "proc_status": {
+          "baseline": {
+            "supported": false
+          },
+          "post_init": {
+            "supported": false
+          },
+          "steady": {
+            "supported": false
+          }
+        },
+        "cgroup_v2": {
+          "supported": false
+        }
+      },
+      "run_index": 2,
+      "label": "Windows Host Reference (.venv-v2)"
+    },
+    {
+      "config": "windows_host_reference",
+      "succeeded": true,
+      "exit_code": 0,
+      "oom_killed": false,
+      "cold_startup_ms": 1280.9752,
+      "probe": {
+        "os": "Windows-11-10.0.26300-SP0",
+        "machine": "AMD64",
+        "python_version": "3.12.10",
+        "uid": null,
+        "threads": {
+          "intra_op_num_threads": 1,
+          "inter_op_num_threads": 1,
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "proc_threads": null
+        },
+        "heavy_modules_loaded": [],
+        "checksums_verified": true,
+        "checksums": {
+          "onnx_model": {
+            "path": "models/v2/stage2/mlp_fp32.onnx",
+            "size_bytes": 8147,
+            "sha256": "f1fb735c760611cde713b291e61d3fd09ad0045aab7a90cf0b55e2c8307546fb",
+            "verified": true
+          },
+          "onnx_external_data": {
+            "path": "models/v2/stage2/mlp_fp32.onnx.data",
+            "size_bytes": 13056,
+            "sha256": "c384b12ff7d62da50e6df3ef63c7cd9e01966a9ec0245fffeeba1ec151b2c3df",
+            "verified": true
+          },
+          "edge_preprocessor": {
+            "path": "models/v2/stage3/edge_preprocessor.json",
+            "size_bytes": 4396,
+            "sha256": "d48bdcbbc7eba961d67fcdf5c12f648c061bf9d38986d693ca392a99b493f33c",
+            "verified": true
+          }
+        },
+        "init_ms": 13.1665,
+        "model_only_single_ms": {
+          "min_ms": 0.0195,
+          "p50_ms": 0.0221,
+          "p95_ms": 0.0234,
+          "p99_ms": 0.053747999999999956,
+          "mean_ms": 0.0230537
+        },
+        "model_only_single_throughput_sps": 43376.98503927786,
+        "end_to_end_single_ms": {
+          "min_ms": 0.0455,
+          "p50_ms": 0.0522,
+          "p95_ms": 0.09720499999999999,
+          "p99_ms": 0.4147169999999999,
+          "mean_ms": 0.0667081
+        },
+        "end_to_end_single_throughput_sps": 14990.683290335055,
+        "model_only_batch128_ms": {
+          "min_ms": 0.0464,
+          "p50_ms": 0.056249999999999994,
+          "p95_ms": 0.08908999999999996,
+          "p99_ms": 0.15961799999999998,
+          "mean_ms": 0.0640295
+        },
+        "model_only_batch128_throughput_sps": 1999078.5497309833,
+        "end_to_end_batch128_ms": {
+          "min_ms": 0.8058,
+          "p50_ms": 0.9722999999999999,
+          "p95_ms": 1.4290999999999998,
+          "p99_ms": 1.8647399999999987,
+          "mean_ms": 1.014496
+        },
+        "end_to_end_batch128_throughput_sps": 126171.02482414912,
+        "proc_status": {
+          "baseline": {
+            "supported": false
+          },
+          "post_init": {
+            "supported": false
+          },
+          "steady": {
+            "supported": false
+          }
+        },
+        "cgroup_v2": {
+          "supported": false
+        }
+      },
+      "run_index": 3,
+      "label": "Windows Host Reference (.venv-v2)"
+    },
+    {
+      "config": "linux_unrestricted",
+      "label": "Linux Container (Unrestricted)",
+      "run_index": 1,
+      "succeeded": true,
+      "exit_code": 0,
+      "oom_killed": false,
+      "cold_startup_ms": 1554.3267,
+      "host_config": {
+        "nano_cpus": 0,
+        "memory": 0,
+        "memory_swap": 0
+      },
+      "probe": {
+        "os": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.41",
+        "machine": "x86_64",
+        "python_version": "3.12.16",
+        "uid": 100,
+        "threads": {
+          "intra_op_num_threads": 1,
+          "inter_op_num_threads": 1,
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "proc_threads": 2
+        },
+        "heavy_modules_loaded": [],
+        "checksums_verified": true,
+        "checksums": {
+          "onnx_model": {
+            "path": "models/v2/stage2/mlp_fp32.onnx",
+            "size_bytes": 8147,
+            "sha256": "f1fb735c760611cde713b291e61d3fd09ad0045aab7a90cf0b55e2c8307546fb",
+            "verified": true
+          },
+          "onnx_external_data": {
+            "path": "models/v2/stage2/mlp_fp32.onnx.data",
+            "size_bytes": 13056,
+            "sha256": "c384b12ff7d62da50e6df3ef63c7cd9e01966a9ec0245fffeeba1ec151b2c3df",
+            "verified": true
+          },
+          "edge_preprocessor": {
+            "path": "models/v2/stage3/edge_preprocessor.json",
+            "size_bytes": 4396,
+            "sha256": "d48bdcbbc7eba961d67fcdf5c12f648c061bf9d38986d693ca392a99b493f33c",
+            "verified": true
+          }
+        },
+        "init_ms": 6.044326,
+        "model_only_single_ms": {
+          "min_ms": 0.008704,
+          "p50_ms": 0.0091845,
+          "p95_ms": 0.01251625,
+          "p99_ms": 0.019363109999999975,
+          "mean_ms": 0.009823526
+        },
+        "model_only_single_throughput_sps": 101796.44254008183,
+        "end_to_end_single_ms": {
+          "min_ms": 0.030615,
+          "p50_ms": 0.031567,
+          "p95_ms": 0.049760399999999996,
+          "p99_ms": 0.08151319999999984,
+          "mean_ms": 0.03581709400000001
+        },
+        "end_to_end_single_throughput_sps": 27919.62966063075,
+        "model_only_batch128_ms": {
+          "min_ms": 0.027121,
+          "p50_ms": 0.0280445,
+          "p95_ms": 0.0344302,
+          "p99_ms": 0.05844427999999979,
+          "mean_ms": 0.031412934999999996
+        },
+        "model_only_batch128_throughput_sps": 4074754.5557268057,
+        "end_to_end_batch128_ms": {
+          "min_ms": 0.675859,
+          "p50_ms": 0.7547055,
+          "p95_ms": 1.1555834999999999,
+          "p99_ms": 1.6544215299999996,
+          "mean_ms": 0.8266695150000001
+        },
+        "end_to_end_batch128_throughput_sps": 154838.17617249378,
+        "proc_status": {
+          "baseline": {
+            "supported": true,
+            "threads": 2,
+            "uid_line": "100\t100\t100\t100",
+            "vm_rss_mib": 54.5078125,
+            "vm_hwm_mib": 54.5078125
+          },
+          "post_init": {
+            "supported": true,
+            "threads": 2,
+            "uid_line": "100\t100\t100\t100",
+            "vm_rss_mib": 62.6328125,
+            "vm_hwm_mib": 62.6328125
+          },
+          "steady": {
+            "supported": true,
+            "threads": 2,
+            "uid_line": "100\t100\t100\t100",
+            "vm_rss_mib": 63.2578125,
+            "vm_hwm_mib": 63.2578125
+          }
+        },
+        "cgroup_v2": {
+          "supported": true,
+          "cpu_max_raw": "max 100000",
+          "effective_cpu_quota": null,
+          "memory_max_raw": "max",
+          "cpu_stat": {
+            "usage_usec": 989068,
+            "user_usec": 888553,
+            "system_usec": 100515,
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_max_mib": null,
+          "memory_current_mib": 28.29296875,
+          "memory_peak_mib": 28.296875
+        }
+      }
+    },
+    {
+      "config": "linux_unrestricted",
+      "label": "Linux Container (Unrestricted)",
+      "run_index": 2,
+      "succeeded": true,
+      "exit_code": 0,
+      "oom_killed": false,
+      "cold_startup_ms": 1470.6888,
+      "host_config": {
+        "nano_cpus": 0,
+        "memory": 0,
+        "memory_swap": 0
+      },
+      "probe": {
+        "os": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.41",
+        "machine": "x86_64",
+        "python_version": "3.12.16",
+        "uid": 100,
+        "threads": {
+          "intra_op_num_threads": 1,
+          "inter_op_num_threads": 1,
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "proc_threads": 2
+        },
+        "heavy_modules_loaded": [],
+        "checksums_verified": true,
+        "checksums": {
+          "onnx_model": {
+            "path": "models/v2/stage2/mlp_fp32.onnx",
+            "size_bytes": 8147,
+            "sha256": "f1fb735c760611cde713b291e61d3fd09ad0045aab7a90cf0b55e2c8307546fb",
+            "verified": true
+          },
+          "onnx_external_data": {
+            "path": "models/v2/stage2/mlp_fp32.onnx.data",
+            "size_bytes": 13056,
+            "sha256": "c384b12ff7d62da50e6df3ef63c7cd9e01966a9ec0245fffeeba1ec151b2c3df",
+            "verified": true
+          },
+          "edge_preprocessor": {
+            "path": "models/v2/stage3/edge_preprocessor.json",
+            "size_bytes": 4396,
+            "sha256": "d48bdcbbc7eba961d67fcdf5c12f648c061bf9d38986d693ca392a99b493f33c",
+            "verified": true
+          }
+        },
+        "init_ms": 6.457064,
+        "model_only_single_ms": {
+          "min_ms": 0.011094,
+          "p50_ms": 0.013052,
+          "p95_ms": 0.0160595,
+          "p99_ms": 0.04812572999999994,
+          "mean_ms": 0.015222943
+        },
+        "model_only_single_throughput_sps": 65690.32019629845,
+        "end_to_end_single_ms": {
+          "min_ms": 0.03236,
+          "p50_ms": 0.043369500000000005,
+          "p95_ms": 0.07723424999999999,
+          "p99_ms": 0.19543867999999995,
+          "mean_ms": 0.050105633
+        },
+        "end_to_end_single_throughput_sps": 19957.83587845303,
+        "model_only_batch128_ms": {
+          "min_ms": 0.027001,
+          "p50_ms": 0.02819,
+          "p95_ms": 0.04331844999999989,
+          "p99_ms": 0.08838604999999986,
+          "mean_ms": 0.03262809
+        },
+        "model_only_batch128_throughput_sps": 3923000.089799924,
+        "end_to_end_batch128_ms": {
+          "min_ms": 0.672754,
+          "p50_ms": 0.7645845,
+          "p95_ms": 1.1978239999999998,
+          "p99_ms": 1.6517717599999995,
+          "mean_ms": 0.8490047700000001
+        },
+        "end_to_end_batch128_throughput_sps": 150764.75954310596,
+        "proc_status": {
+          "baseline": {
+            "supported": true,
+            "threads": 2,
+            "uid_line": "100\t100\t100\t100",
+            "vm_rss_mib": 54.58203125,
+            "vm_hwm_mib": 54.58203125
+          },
+          "post_init": {
+            "supported": true,
+            "threads": 2,
+            "uid_line": "100\t100\t100\t100",
+            "vm_rss_mib": 62.70703125,
+            "vm_hwm_mib": 62.70703125
+          },
+          "steady": {
+            "supported": true,
+            "threads": 2,
+            "uid_line": "100\t100\t100\t100",
+            "vm_rss_mib": 63.33203125,
+            "vm_hwm_mib": 63.33203125
+          }
+        },
+        "cgroup_v2": {
+          "supported": true,
+          "cpu_max_raw": "max 100000",
+          "effective_cpu_quota": null,
+          "memory_max_raw": "max",
+          "cpu_stat": {
+            "usage_usec": 1033381,
+            "user_usec": 917225,
+            "system_usec": 116155,
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_max_mib": null,
+          "memory_current_mib": 28.44140625,
+          "memory_peak_mib": 28.44140625
+        }
+      }
+    },
+    {
+      "config": "linux_unrestricted",
+      "label": "Linux Container (Unrestricted)",
+      "run_index": 3,
+      "succeeded": true,
+      "exit_code": 0,
+      "oom_killed": false,
+      "cold_startup_ms": 1486.7099,
+      "host_config": {
+        "nano_cpus": 0,
+        "memory": 0,
+        "memory_swap": 0
+      },
+      "probe": {
+        "os": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.41",
+        "machine": "x86_64",
+        "python_version": "3.12.16",
+        "uid": 100,
+        "threads": {
+          "intra_op_num_threads": 1,
+          "inter_op_num_threads": 1,
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "proc_threads": 2
+        },
+        "heavy_modules_loaded": [],
+        "checksums_verified": true,
+        "checksums": {
+          "onnx_model": {
+            "path": "models/v2/stage2/mlp_fp32.onnx",
+            "size_bytes": 8147,
+            "sha256": "f1fb735c760611cde713b291e61d3fd09ad0045aab7a90cf0b55e2c8307546fb",
+            "verified": true
+          },
+          "onnx_external_data": {
+            "path": "models/v2/stage2/mlp_fp32.onnx.data",
+            "size_bytes": 13056,
+            "sha256": "c384b12ff7d62da50e6df3ef63c7cd9e01966a9ec0245fffeeba1ec151b2c3df",
+            "verified": true
+          },
+          "edge_preprocessor": {
+            "path": "models/v2/stage3/edge_preprocessor.json",
+            "size_bytes": 4396,
+            "sha256": "d48bdcbbc7eba961d67fcdf5c12f648c061bf9d38986d693ca392a99b493f33c",
+            "verified": true
+          }
+        },
+        "init_ms": 4.938684,
+        "model_only_single_ms": {
+          "min_ms": 0.009571,
+          "p50_ms": 0.0123395,
+          "p95_ms": 0.016427349999999997,
+          "p99_ms": 0.048754039999999964,
+          "mean_ms": 0.013933714000000002
+        },
+        "model_only_single_throughput_sps": 71768.37417504047,
+        "end_to_end_single_ms": {
+          "min_ms": 0.030758,
+          "p50_ms": 0.0410825,
+          "p95_ms": 0.06586384999999999,
+          "p99_ms": 0.14810210999999993,
+          "mean_ms": 0.046362195999999994
+        },
+        "end_to_end_single_throughput_sps": 21569.297537157217,
+        "model_only_batch128_ms": {
+          "min_ms": 0.038685,
+          "p50_ms": 0.043614,
+          "p95_ms": 0.09557669999999993,
+          "p99_ms": 0.25823612999999923,
+          "mean_ms": 0.052912390000000004
+        },
+        "model_only_batch128_throughput_sps": 2419093.1462366376,
+        "end_to_end_batch128_ms": {
+          "min_ms": 0.692641,
+          "p50_ms": 1.2009495000000001,
+          "p95_ms": 2.044226849999997,
+          "p99_ms": 2.878267919999996,
+          "mean_ms": 1.2740141
+        },
+        "end_to_end_batch128_throughput_sps": 100469.84566340357,
+        "proc_status": {
+          "baseline": {
+            "supported": true,
+            "threads": 2,
+            "uid_line": "100\t100\t100\t100",
+            "vm_rss_mib": 54.61328125,
+            "vm_hwm_mib": 54.61328125
+          },
+          "post_init": {
+            "supported": true,
+            "threads": 2,
+            "uid_line": "100\t100\t100\t100",
+            "vm_rss_mib": 63.23828125,
+            "vm_hwm_mib": 63.23828125
+          },
+          "steady": {
+            "supported": true,
+            "threads": 2,
+            "uid_line": "100\t100\t100\t100",
+            "vm_rss_mib": 63.86328125,
+            "vm_hwm_mib": 63.86328125
+          }
+        },
+        "cgroup_v2": {
+          "supported": true,
+          "cpu_max_raw": "max 100000",
+          "effective_cpu_quota": null,
+          "memory_max_raw": "max",
+          "cpu_stat": {
+            "usage_usec": 1068787,
+            "user_usec": 1024422,
+            "system_usec": 44364,
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_max_mib": null,
+          "memory_current_mib": 28.0078125,
+          "memory_peak_mib": 28.09375
+        }
+      }
+    },
+    {
+      "config": "linux_1cpu_256m",
+      "label": "Linux Container (1 CPU, 256 MiB)",
+      "run_index": 1,
+      "succeeded": true,
+      "exit_code": 0,
+      "oom_killed": false,
+      "cold_startup_ms": 1383.6033,
+      "host_config": {
+        "nano_cpus": 1000000000,
+        "memory": 268435456,
+        "memory_swap": 268435456
+      },
+      "probe": {
+        "os": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.41",
+        "machine": "x86_64",
+        "python_version": "3.12.16",
+        "uid": 100,
+        "threads": {
+          "intra_op_num_threads": 1,
+          "inter_op_num_threads": 1,
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "proc_threads": 2
+        },
+        "heavy_modules_loaded": [],
+        "checksums_verified": true,
+        "checksums": {
+          "onnx_model": {
+            "path": "models/v2/stage2/mlp_fp32.onnx",
+            "size_bytes": 8147,
+            "sha256": "f1fb735c760611cde713b291e61d3fd09ad0045aab7a90cf0b55e2c8307546fb",
+            "verified": true
+          },
+          "onnx_external_data": {
+            "path": "models/v2/stage2/mlp_fp32.onnx.data",
+            "size_bytes": 13056,
+            "sha256": "c384b12ff7d62da50e6df3ef63c7cd9e01966a9ec0245fffeeba1ec151b2c3df",
+            "verified": true
+          },
+          "edge_preprocessor": {
+            "path": "models/v2/stage3/edge_preprocessor.json",
+            "size_bytes": 4396,
+            "sha256": "d48bdcbbc7eba961d67fcdf5c12f648c061bf9d38986d693ca392a99b493f33c",
+            "verified": true
+          }
+        },
+        "init_ms": 6.109226,
+        "model_only_single_ms": {
+          "min_ms": 0.009001,
+          "p50_ms": 0.011870499999999999,
+          "p95_ms": 0.013426099999999998,
+          "p99_ms": 0.03630296999999999,
+          "mean_ms": 0.013422745000000002
+        },
+        "model_only_single_throughput_sps": 74500.40956600157,
+        "end_to_end_single_ms": {
+          "min_ms": 0.030928,
+          "p50_ms": 0.039974499999999996,
+          "p95_ms": 0.07192679999999999,
+          "p99_ms": 0.16555419,
+          "mean_ms": 0.045809634
+        },
+        "end_to_end_single_throughput_sps": 21829.469320798325,
+        "model_only_batch128_ms": {
+          "min_ms": 0.02747,
+          "p50_ms": 0.034915,
+          "p95_ms": 0.04744669999999991,
+          "p99_ms": 0.09865301999999891,
+          "mean_ms": 0.038144475
+        },
+        "model_only_batch128_throughput_sps": 3355662.9105525766,
+        "end_to_end_batch128_ms": {
+          "min_ms": 0.661334,
+          "p50_ms": 0.892691,
+          "p95_ms": 1.1890042999999992,
+          "p99_ms": 1.412107549999997,
+          "mean_ms": 0.88990853
+        },
+        "end_to_end_batch128_throughput_sps": 143835.00740238998,
+        "proc_status": {
+          "baseline": {
+            "supported": true,
+            "threads": 2,
+            "uid_line": "100\t100\t100\t100",
+            "vm_rss_mib": 54.62109375,
+            "vm_hwm_mib": 54.62109375
+          },
+          "post_init": {
+            "supported": true,
+            "threads": 2,
+            "uid_line": "100\t100\t100\t100",
+            "vm_rss_mib": 62.99609375,
+            "vm_hwm_mib": 62.99609375
+          },
+          "steady": {
+            "supported": true,
+            "threads": 2,
+            "uid_line": "100\t100\t100\t100",
+            "vm_rss_mib": 63.62109375,
+            "vm_hwm_mib": 63.62109375
+          }
+        },
+        "cgroup_v2": {
+          "supported": true,
+          "cpu_max_raw": "100000 100000",
+          "effective_cpu_quota": 1.0,
+          "memory_max_raw": "268435456",
+          "cpu_stat": {
+            "usage_usec": 987017,
+            "user_usec": 879124,
+            "system_usec": 107892,
+            "nr_periods": 11,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_max_mib": 256.0,
+          "memory_current_mib": 28.796875,
+          "memory_peak_mib": 28.796875
+        }
+      }
+    },
+    {
+      "config": "linux_1cpu_256m",
+      "label": "Linux Container (1 CPU, 256 MiB)",
+      "run_index": 2,
+      "succeeded": true,
+      "exit_code": 0,
+      "oom_killed": false,
+      "cold_startup_ms": 1435.6676,
+      "host_config": {
+        "nano_cpus": 1000000000,
+        "memory": 268435456,
+        "memory_swap": 268435456
+      },
+      "probe": {
+        "os": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.41",
+        "machine": "x86_64",
+        "python_version": "3.12.16",
+        "uid": 100,
+        "threads": {
+          "intra_op_num_threads": 1,
+          "inter_op_num_threads": 1,
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "proc_threads": 2
+        },
+        "heavy_modules_loaded": [],
+        "checksums_verified": true,
+        "checksums": {
+          "onnx_model": {
+            "path": "models/v2/stage2/mlp_fp32.onnx",
+            "size_bytes": 8147,
+            "sha256": "f1fb735c760611cde713b291e61d3fd09ad0045aab7a90cf0b55e2c8307546fb",
+            "verified": true
+          },
+          "onnx_external_data": {
+            "path": "models/v2/stage2/mlp_fp32.onnx.data",
+            "size_bytes": 13056,
+            "sha256": "c384b12ff7d62da50e6df3ef63c7cd9e01966a9ec0245fffeeba1ec151b2c3df",
+            "verified": true
+          },
+          "edge_preprocessor": {
+            "path": "models/v2/stage3/edge_preprocessor.json",
+            "size_bytes": 4396,
+            "sha256": "d48bdcbbc7eba961d67fcdf5c12f648c061bf9d38986d693ca392a99b493f33c",
+            "verified": true
+          }
+        },
+        "init_ms": 5.192863,
+        "model_only_single_ms": {
+          "min_ms": 0.008649,
+          "p50_ms": 0.0105395,
+          "p95_ms": 0.014955149999999997,
+          "p99_ms": 0.05089654999999998,
+          "mean_ms": 0.01258483
+        },
+        "model_only_single_throughput_sps": 79460.7475826054,
+        "end_to_end_single_ms": {
+          "min_ms": 0.035832,
+          "p50_ms": 0.047804,
+          "p95_ms": 0.0826905,
+          "p99_ms": 0.24311122999999982,
+          "mean_ms": 0.060566528
+        },
+        "end_to_end_single_throughput_sps": 16510.769776996298,
+        "model_only_batch128_ms": {
+          "min_ms": 0.031776,
+          "p50_ms": 0.039981,
+          "p95_ms": 0.052863899999999985,
+          "p99_ms": 0.07933216999999988,
+          "mean_ms": 0.04164263
+        },
+        "model_only_batch128_throughput_sps": 3073773.198282625,
+        "end_to_end_batch128_ms": {
+          "min_ms": 0.661201,
+          "p50_ms": 0.9384035,
+          "p95_ms": 1.5427449499999988,
+          "p99_ms": 2.5335925299999964,
+          "mean_ms": 0.9990924250000001
+        },
+        "end_to_end_batch128_throughput_sps": 128116.27512839965,
+        "proc_status": {
+          "baseline": {
+            "supported": true,
+            "threads": 2,
+            "uid_line": "100\t100\t100\t100",
+            "vm_rss_mib": 54.54296875,
+            "vm_hwm_mib": 54.54296875
+          },
+          "post_init": {
+            "supported": true,
+            "threads": 2,
+            "uid_line": "100\t100\t100\t100",
+            "vm_rss_mib": 63.16796875,
+            "vm_hwm_mib": 63.16796875
+          },
+          "steady": {
+            "supported": true,
+            "threads": 2,
+            "uid_line": "100\t100\t100\t100",
+            "vm_rss_mib": 63.91796875,
+            "vm_hwm_mib": 63.91796875
+          }
+        },
+        "cgroup_v2": {
+          "supported": true,
+          "cpu_max_raw": "100000 100000",
+          "effective_cpu_quota": 1.0,
+          "memory_max_raw": "268435456",
+          "cpu_stat": {
+            "usage_usec": 1060477,
+            "user_usec": 964070,
+            "system_usec": 96407,
+            "nr_periods": 12,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_max_mib": 256.0,
+          "memory_current_mib": 28.1171875,
+          "memory_peak_mib": 28.33203125
+        }
+      }
+    },
+    {
+      "config": "linux_1cpu_256m",
+      "label": "Linux Container (1 CPU, 256 MiB)",
+      "run_index": 3,
+      "succeeded": true,
+      "exit_code": 0,
+      "oom_killed": false,
+      "cold_startup_ms": 1389.0972,
+      "host_config": {
+        "nano_cpus": 1000000000,
+        "memory": 268435456,
+        "memory_swap": 268435456
+      },
+      "probe": {
+        "os": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.41",
+        "machine": "x86_64",
+        "python_version": "3.12.16",
+        "uid": 100,
+        "threads": {
+          "intra_op_num_threads": 1,
+          "inter_op_num_threads": 1,
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "proc_threads": 2
+        },
+        "heavy_modules_loaded": [],
+        "checksums_verified": true,
+        "checksums": {
+          "onnx_model": {
+            "path": "models/v2/stage2/mlp_fp32.onnx",
+            "size_bytes": 8147,
+            "sha256": "f1fb735c760611cde713b291e61d3fd09ad0045aab7a90cf0b55e2c8307546fb",
+            "verified": true
+          },
+          "onnx_external_data": {
+            "path": "models/v2/stage2/mlp_fp32.onnx.data",
+            "size_bytes": 13056,
+            "sha256": "c384b12ff7d62da50e6df3ef63c7cd9e01966a9ec0245fffeeba1ec151b2c3df",
+            "verified": true
+          },
+          "edge_preprocessor": {
+            "path": "models/v2/stage3/edge_preprocessor.json",
+            "size_bytes": 4396,
+            "sha256": "d48bdcbbc7eba961d67fcdf5c12f648c061bf9d38986d693ca392a99b493f33c",
+            "verified": true
+          }
+        },
+        "init_ms": 6.641668,
+        "model_only_single_ms": {
+          "min_ms": 0.00876,
+          "p50_ms": 0.0129055,
+          "p95_ms": 0.014505299999999999,
+          "p99_ms": 0.03781389999999996,
+          "mean_ms": 0.013759105999999998
+        },
+        "model_only_single_throughput_sps": 72679.1406360268,
+        "end_to_end_single_ms": {
+          "min_ms": 0.03057,
+          "p50_ms": 0.04437,
+          "p95_ms": 0.07503589999999996,
+          "p99_ms": 0.12990121,
+          "mean_ms": 0.048302144
+        },
+        "end_to_end_single_throughput_sps": 20703.014756446424,
+        "model_only_batch128_ms": {
+          "min_ms": 0.029968,
+          "p50_ms": 0.036462999999999995,
+          "p95_ms": 0.09531969999999992,
+          "p99_ms": 0.3240584499999995,
+          "mean_ms": 0.047118459999999994
+        },
+        "model_only_batch128_throughput_sps": 2716557.3747529103,
+        "end_to_end_batch128_ms": {
+          "min_ms": 0.659436,
+          "p50_ms": 0.944837,
+          "p95_ms": 1.3319839499999993,
+          "p99_ms": 1.84633087,
+          "mean_ms": 0.95490335
+        },
+        "end_to_end_batch128_throughput_sps": 134044.9795259384,
+        "proc_status": {
+          "baseline": {
+            "supported": true,
+            "threads": 2,
+            "uid_line": "100\t100\t100\t100",
+            "vm_rss_mib": 54.3515625,
+            "vm_hwm_mib": 54.3515625
+          },
+          "post_init": {
+            "supported": true,
+            "threads": 2,
+            "uid_line": "100\t100\t100\t100",
+            "vm_rss_mib": 62.9765625,
+            "vm_hwm_mib": 62.9765625
+          },
+          "steady": {
+            "supported": true,
+            "threads": 2,
+            "uid_line": "100\t100\t100\t100",
+            "vm_rss_mib": 63.7265625,
+            "vm_hwm_mib": 63.7265625
+          }
+        },
+        "cgroup_v2": {
+          "supported": true,
+          "cpu_max_raw": "100000 100000",
+          "effective_cpu_quota": 1.0,
+          "memory_max_raw": "268435456",
+          "cpu_stat": {
+            "usage_usec": 1080854,
+            "user_usec": 993109,
+            "system_usec": 87744,
+            "nr_periods": 12,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_max_mib": 256.0,
+          "memory_current_mib": 28.6015625,
+          "memory_peak_mib": 28.6015625
+        }
+      }
+    },
+    {
+      "config": "linux_0_5cpu_128m",
+      "label": "Linux Container (0.5 CPU, 128 MiB)",
+      "run_index": 1,
+      "succeeded": true,
+      "exit_code": 0,
+      "oom_killed": false,
+      "cold_startup_ms": 2318.1146,
+      "host_config": {
+        "nano_cpus": 500000000,
+        "memory": 134217728,
+        "memory_swap": 134217728
+      },
+      "probe": {
+        "os": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.41",
+        "machine": "x86_64",
+        "python_version": "3.12.16",
+        "uid": 100,
+        "threads": {
+          "intra_op_num_threads": 1,
+          "inter_op_num_threads": 1,
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "proc_threads": 2
+        },
+        "heavy_modules_loaded": [],
+        "checksums_verified": true,
+        "checksums": {
+          "onnx_model": {
+            "path": "models/v2/stage2/mlp_fp32.onnx",
+            "size_bytes": 8147,
+            "sha256": "f1fb735c760611cde713b291e61d3fd09ad0045aab7a90cf0b55e2c8307546fb",
+            "verified": true
+          },
+          "onnx_external_data": {
+            "path": "models/v2/stage2/mlp_fp32.onnx.data",
+            "size_bytes": 13056,
+            "sha256": "c384b12ff7d62da50e6df3ef63c7cd9e01966a9ec0245fffeeba1ec151b2c3df",
+            "verified": true
+          },
+          "edge_preprocessor": {
+            "path": "models/v2/stage3/edge_preprocessor.json",
+            "size_bytes": 4396,
+            "sha256": "d48bdcbbc7eba961d67fcdf5c12f648c061bf9d38986d693ca392a99b493f33c",
+            "verified": true
+          }
+        },
+        "init_ms": 6.358099,
+        "model_only_single_ms": {
+          "min_ms": 0.010988,
+          "p50_ms": 0.0121715,
+          "p95_ms": 0.01341225,
+          "p99_ms": 0.03726607999999997,
+          "mean_ms": 0.01287162
+        },
+        "model_only_single_throughput_sps": 77690.2985016649,
+        "end_to_end_single_ms": {
+          "min_ms": 0.03832,
+          "p50_ms": 0.042464,
+          "p95_ms": 0.07513079999999996,
+          "p99_ms": 0.21035294999999946,
+          "mean_ms": 0.09932902899999999
+        },
+        "end_to_end_single_throughput_sps": 10067.550343213363,
+        "model_only_batch128_ms": {
+          "min_ms": 0.038485,
+          "p50_ms": 0.040043,
+          "p95_ms": 0.06732919999999992,
+          "p99_ms": 0.25759943999999885,
+          "mean_ms": 0.06821353000000001
+        },
+        "model_only_batch128_throughput_sps": 1876460.5790082994,
+        "end_to_end_batch128_ms": {
+          "min_ms": 0.668734,
+          "p50_ms": 0.9317435000000001,
+          "p95_ms": 1.655051449999999,
+          "p99_ms": 49.736692989999966,
+          "mean_ms": 2.00235143
+        },
+        "end_to_end_batch128_throughput_sps": 63924.84260367822,
+        "proc_status": {
+          "baseline": {
+            "supported": true,
+            "threads": 2,
+            "uid_line": "100\t100\t100\t100",
+            "vm_rss_mib": 54.68359375,
+            "vm_hwm_mib": 54.68359375
+          },
+          "post_init": {
+            "supported": true,
+            "threads": 2,
+            "uid_line": "100\t100\t100\t100",
+            "vm_rss_mib": 62.93359375,
+            "vm_hwm_mib": 62.93359375
+          },
+          "steady": {
+            "supported": true,
+            "threads": 2,
+            "uid_line": "100\t100\t100\t100",
+            "vm_rss_mib": 63.43359375,
+            "vm_hwm_mib": 63.43359375
+          }
+        },
+        "cgroup_v2": {
+          "supported": true,
+          "cpu_max_raw": "50000 100000",
+          "effective_cpu_quota": 0.5,
+          "memory_max_raw": "134217728",
+          "cpu_stat": {
+            "usage_usec": 1114347,
+            "user_usec": 1034178,
+            "system_usec": 80168,
+            "nr_periods": 22,
+            "nr_throttled": 20,
+            "throttled_usec": 984746,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_max_mib": 128.0,
+          "memory_current_mib": 28.3203125,
+          "memory_peak_mib": 28.3203125
+        }
+      }
+    },
+    {
+      "config": "linux_0_5cpu_128m",
+      "label": "Linux Container (0.5 CPU, 128 MiB)",
+      "run_index": 2,
+      "succeeded": true,
+      "exit_code": 0,
+      "oom_killed": false,
+      "cold_startup_ms": 2370.4477,
+      "host_config": {
+        "nano_cpus": 500000000,
+        "memory": 134217728,
+        "memory_swap": 134217728
+      },
+      "probe": {
+        "os": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.41",
+        "machine": "x86_64",
+        "python_version": "3.12.16",
+        "uid": 100,
+        "threads": {
+          "intra_op_num_threads": 1,
+          "inter_op_num_threads": 1,
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "proc_threads": 2
+        },
+        "heavy_modules_loaded": [],
+        "checksums_verified": true,
+        "checksums": {
+          "onnx_model": {
+            "path": "models/v2/stage2/mlp_fp32.onnx",
+            "size_bytes": 8147,
+            "sha256": "f1fb735c760611cde713b291e61d3fd09ad0045aab7a90cf0b55e2c8307546fb",
+            "verified": true
+          },
+          "onnx_external_data": {
+            "path": "models/v2/stage2/mlp_fp32.onnx.data",
+            "size_bytes": 13056,
+            "sha256": "c384b12ff7d62da50e6df3ef63c7cd9e01966a9ec0245fffeeba1ec151b2c3df",
+            "verified": true
+          },
+          "edge_preprocessor": {
+            "path": "models/v2/stage3/edge_preprocessor.json",
+            "size_bytes": 4396,
+            "sha256": "d48bdcbbc7eba961d67fcdf5c12f648c061bf9d38986d693ca392a99b493f33c",
+            "verified": true
+          }
+        },
+        "init_ms": 7.146052,
+        "model_only_single_ms": {
+          "min_ms": 0.011653,
+          "p50_ms": 0.0124535,
+          "p95_ms": 0.014610449999999999,
+          "p99_ms": 0.03932254999999996,
+          "mean_ms": 0.013723582
+        },
+        "model_only_single_throughput_sps": 72867.27328185891,
+        "end_to_end_single_ms": {
+          "min_ms": 0.030869,
+          "p50_ms": 0.040292,
+          "p95_ms": 0.07112545,
+          "p99_ms": 0.18340132999999992,
+          "mean_ms": 0.091155494
+        },
+        "end_to_end_single_throughput_sps": 10970.2658185364,
+        "model_only_batch128_ms": {
+          "min_ms": 0.030023,
+          "p50_ms": 0.032676,
+          "p95_ms": 0.051080549999999995,
+          "p99_ms": 0.13502917999999978,
+          "mean_ms": 0.282726135
+        },
+        "model_only_batch128_throughput_sps": 452734.94082886964,
+        "end_to_end_batch128_ms": {
+          "min_ms": 0.676841,
+          "p50_ms": 1.0205755,
+          "p95_ms": 1.88009035,
+          "p99_ms": 50.37523983,
+          "mean_ms": 2.123383305
+        },
+        "end_to_end_batch128_throughput_sps": 60281.15587920194,
+        "proc_status": {
+          "baseline": {
+            "supported": true,
+            "threads": 2,
+            "uid_line": "100\t100\t100\t100",
+            "vm_rss_mib": 54.61328125,
+            "vm_hwm_mib": 54.61328125
+          },
+          "post_init": {
+            "supported": true,
+            "threads": 2,
+            "uid_line": "100\t100\t100\t100",
+            "vm_rss_mib": 63.23828125,
+            "vm_hwm_mib": 63.23828125
+          },
+          "steady": {
+            "supported": true,
+            "threads": 2,
+            "uid_line": "100\t100\t100\t100",
+            "vm_rss_mib": 63.86328125,
+            "vm_hwm_mib": 63.86328125
+          }
+        },
+        "cgroup_v2": {
+          "supported": true,
+          "cpu_max_raw": "50000 100000",
+          "effective_cpu_quota": 0.5,
+          "memory_max_raw": "134217728",
+          "cpu_stat": {
+            "usage_usec": 1182238,
+            "user_usec": 1111067,
+            "system_usec": 71171,
+            "nr_periods": 24,
+            "nr_throttled": 23,
+            "throttled_usec": 1093018,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_max_mib": 128.0,
+          "memory_current_mib": 28.10546875,
+          "memory_peak_mib": 28.10546875
+        }
+      }
+    },
+    {
+      "config": "linux_0_5cpu_128m",
+      "label": "Linux Container (0.5 CPU, 128 MiB)",
+      "run_index": 3,
+      "succeeded": true,
+      "exit_code": 0,
+      "oom_killed": false,
+      "cold_startup_ms": 2430.8744,
+      "host_config": {
+        "nano_cpus": 500000000,
+        "memory": 134217728,
+        "memory_swap": 134217728
+      },
+      "probe": {
+        "os": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.41",
+        "machine": "x86_64",
+        "python_version": "3.12.16",
+        "uid": 100,
+        "threads": {
+          "intra_op_num_threads": 1,
+          "inter_op_num_threads": 1,
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "proc_threads": 2
+        },
+        "heavy_modules_loaded": [],
+        "checksums_verified": true,
+        "checksums": {
+          "onnx_model": {
+            "path": "models/v2/stage2/mlp_fp32.onnx",
+            "size_bytes": 8147,
+            "sha256": "f1fb735c760611cde713b291e61d3fd09ad0045aab7a90cf0b55e2c8307546fb",
+            "verified": true
+          },
+          "onnx_external_data": {
+            "path": "models/v2/stage2/mlp_fp32.onnx.data",
+            "size_bytes": 13056,
+            "sha256": "c384b12ff7d62da50e6df3ef63c7cd9e01966a9ec0245fffeeba1ec151b2c3df",
+            "verified": true
+          },
+          "edge_preprocessor": {
+            "path": "models/v2/stage3/edge_preprocessor.json",
+            "size_bytes": 4396,
+            "sha256": "d48bdcbbc7eba961d67fcdf5c12f648c061bf9d38986d693ca392a99b493f33c",
+            "verified": true
+          }
+        },
+        "init_ms": 7.259755,
+        "model_only_single_ms": {
+          "min_ms": 0.008806,
+          "p50_ms": 0.015123999999999999,
+          "p95_ms": 0.01897515,
+          "p99_ms": 0.0488589,
+          "mean_ms": 0.04936987
+        },
+        "model_only_single_throughput_sps": 20255.26905377713,
+        "end_to_end_single_ms": {
+          "min_ms": 0.030711,
+          "p50_ms": 0.0493325,
+          "p95_ms": 0.10998774999999997,
+          "p99_ms": 0.47590543999999924,
+          "mean_ms": 0.11618615099999999
+        },
+        "end_to_end_single_throughput_sps": 8606.877768074099,
+        "model_only_batch128_ms": {
+          "min_ms": 0.026988,
+          "p50_ms": 0.032416,
+          "p95_ms": 0.1755314499999997,
+          "p99_ms": 0.32685350999999996,
+          "mean_ms": 0.055724075
+        },
+        "model_only_batch128_throughput_sps": 2297032.2970816474,
+        "end_to_end_batch128_ms": {
+          "min_ms": 0.681471,
+          "p50_ms": 0.9691955,
+          "p95_ms": 1.7963481999999995,
+          "p99_ms": 51.06422968,
+          "mean_ms": 2.04109955
+        },
+        "end_to_end_batch128_throughput_sps": 62711.29695756387,
+        "proc_status": {
+          "baseline": {
+            "supported": true,
+            "threads": 2,
+            "uid_line": "100\t100\t100\t100",
+            "vm_rss_mib": 54.77734375,
+            "vm_hwm_mib": 54.77734375
+          },
+          "post_init": {
+            "supported": true,
+            "threads": 2,
+            "uid_line": "100\t100\t100\t100",
+            "vm_rss_mib": 63.02734375,
+            "vm_hwm_mib": 63.02734375
+          },
+          "steady": {
+            "supported": true,
+            "threads": 2,
+            "uid_line": "100\t100\t100\t100",
+            "vm_rss_mib": 63.52734375,
+            "vm_hwm_mib": 63.52734375
+          }
+        },
+        "cgroup_v2": {
+          "supported": true,
+          "cpu_max_raw": "50000 100000",
+          "effective_cpu_quota": 0.5,
+          "memory_max_raw": "134217728",
+          "cpu_stat": {
+            "usage_usec": 1144385,
+            "user_usec": 1051197,
+            "system_usec": 93188,
+            "nr_periods": 22,
+            "nr_throttled": 21,
+            "throttled_usec": 1029546,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_max_mib": 128.0,
+          "memory_current_mib": 28.24609375,
+          "memory_peak_mib": 28.25
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+model,test_engines,evaluation_protocol,MAE_cycles,RMSE_cycles
+Selected Stage 2 (onnx_fp32),100,Final observed cycle per official FD001 test engine,20.507143988609315,27.00951439530288
+Reference Stage 1 PyTorch MLP FP32,100,Final observed cycle per official FD001 test engine,20.507144713401793,27.00951525754703
+Reference Stage 1 LightGBM (80 train engines),100,Final observed cycle per official FD001 test engine,19.627588532571668,26.765023358017665

@@ -1,0 +1,30 @@
+{
+  "dataset": "FD001 official test set (final observed cycle per engine)",
+  "test_engines": 100,
+  "selected_runtime": "onnx_fp32",
+  "selected_onnx_sha256": "f1fb735c760611cde713b291e61d3fd09ad0045aab7a90cf0b55e2c8307546fb",
+  "onnx_vs_pytorch_test_max_abs_diff": 3.0517578125e-05,
+  "results": [
+    {
+      "model": "Selected Stage 2 (onnx_fp32)",
+      "test_engines": 100,
+      "evaluation_protocol": "Final observed cycle per official FD001 test engine",
+      "MAE_cycles": 20.507143988609315,
+      "RMSE_cycles": 27.00951439530288
+    },
+    {
+      "model": "Reference Stage 1 PyTorch MLP FP32",
+      "test_engines": 100,
+      "evaluation_protocol": "Final observed cycle per official FD001 test engine",
+      "MAE_cycles": 20.507144713401793,
+      "RMSE_cycles": 27.00951525754703
+    },
+    {
+      "model": "Reference Stage 1 LightGBM (80 train engines)",
+      "test_engines": 100,
+      "evaluation_protocol": "Final observed cycle per official FD001 test engine",
+      "MAE_cycles": 19.627588532571668,
+      "RMSE_cycles": 26.765023358017665
+    }
+  ]
+}

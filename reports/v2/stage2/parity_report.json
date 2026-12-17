@@ -1,0 +1,108 @@
+{
+  "exporter_used": "dynamo_export",
+  "onnx_path": "models/v2/stage2/mlp_fp32.onnx",
+  "onnx_size_bytes": 21203,
+  "opset_imports": [
+    {
+      "domain": "ai.onnx",
+      "version": 18
+    }
+  ],
+  "graph_ops": [
+    "Gemm",
+    "Relu",
+    "Gemm",
+    "Relu",
+    "Gemm"
+  ],
+  "execution_providers": [
+    "CPUExecutionProvider"
+  ],
+  "input_name": "input",
+  "input_shape": [
+    "batch_size",
+    18
+  ],
+  "input_type": "tensor(float)",
+  "output_name": "rul_pred",
+  "output_shape": [
+    "batch_size",
+    1
+  ],
+  "output_type": "tensor(float)",
+  "feature_count": 18,
+  "features": [
+    "setting_1",
+    "setting_2",
+    "sensor_2",
+    "sensor_3",
+    "sensor_4",
+    "sensor_6",
+    "sensor_7",
+    "sensor_8",
+    "sensor_9",
+    "sensor_11",
+    "sensor_12",
+    "sensor_13",
+    "sensor_14",
+    "sensor_15",
+    "sensor_17",
+    "sensor_20",
+    "sensor_21",
+    "cycle"
+  ],
+  "stage1_mlp_trainable_parameters": 3329,
+  "tolerances": {
+    "atol": 0.0001,
+    "rtol": 1e-05
+  },
+  "validation_rows_checked": 4070,
+  "raw_max_abs_diff": 4.57763671875e-05,
+  "raw_mean_abs_diff": 6.0594638853217475e-06,
+  "clipped_max_abs_diff": 4.57763671875e-05,
+  "clipped_mean_abs_diff": 6.0594638853217475e-06,
+  "dynamic_batch_checks": [
+    {
+      "batch_size": 1,
+      "output_shape": [
+        1,
+        1
+      ],
+      "raw_max_abs_diff": 3.0517578125e-05,
+      "passed": true
+    },
+    {
+      "batch_size": 16,
+      "output_shape": [
+        16,
+        1
+      ],
+      "raw_max_abs_diff": 3.0517578125e-05,
+      "passed": true
+    },
+    {
+      "batch_size": 128,
+      "output_shape": [
+        128,
+        1
+      ],
+      "raw_max_abs_diff": 3.0517578125e-05,
+      "passed": true
+    },
+    {
+      "batch_size": 1024,
+      "output_shape": [
+        1024,
+        1
+      ],
+      "raw_max_abs_diff": 4.57763671875e-05,
+      "passed": true
+    }
+  ],
+  "parity_passed": true,
+  "onnx_graph_bytes": 8147,
+  "onnx_external_data_files": [
+    "models/v2/stage2/mlp_fp32.onnx.data"
+  ],
+  "onnx_external_data_bytes": 13056
+}

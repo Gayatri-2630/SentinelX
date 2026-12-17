@@ -1,0 +1,98 @@
+[
+  {
+    "id": "engine-rul",
+    "title": "Engine remaining useful life",
+    "source": "reports/v2/stage2/STAGE2_REPORT.md",
+    "text": "Remaining useful life (RUL) estimates how many engine operating cycles remain before the benchmark end-of-life point. The FD001 dataset is simulated turbofan degradation. A lower RUL prediction indicates fewer estimated cycles, not a confirmed failure or a guaranteed maintenance deadline."
+  },
+  {
+    "id": "engine-anomaly",
+    "title": "Isolation Forest anomaly interpretation",
+    "source": "reports/v2/stage3/STAGE3_REPORT.md",
+    "text": "Isolation Forest flags unusual sensor readings relative to training data. There are no ground-truth anomaly labels in this experiment; a flag is not proof of a fault. Precision, recall, fault-detection accuracy and lead time cannot be claimed from this dataset."
+  },
+  {
+    "id": "engine-unknown",
+    "title": "UNKNOWN and unavailable engine evidence",
+    "source": "reports/v2/stage3/STATE_MACHINE_SPEC.md",
+    "text": "The engine diagnostic state becomes UNKNOWN on invalid or stale telemetry, RUL inference failure, or missing anomaly evidence when both models are required. An unavailable scorer, timeout or crash must not silently become NORMAL. Two valid complete-evidence observations are needed for UNKNOWN recovery."
+  },
+  {
+    "id": "engine-persistence",
+    "title": "Engine persistence and hysteresis",
+    "source": "reports/v2/stage3/STATE_MACHINE_SPEC.md",
+    "text": "The engine diagnostic state machine uses consecutive observation counts to avoid escalating on every transient reading. Hysteresis requires margin and three clean consecutive observations before stepping down one state. All configured thresholds are illustrative research thresholds, not certified safety limits."
+  },
+  {
+    "id": "engine-order",
+    "title": "Engine telemetry ordering and duplicates",
+    "source": "reports/v2/stage3/STATE_MACHINE_SPEC.md",
+    "text": "Duplicate, conflicting duplicate, out-of-order, non-monotonic timestamp and future-skewed events are rejected without advancing persistence counters. An excessive cycle gap resets streaks and rolling history. The buffer and state are evicted together."
+  },
+  {
+    "id": "engine-conflict",
+    "title": "Conflicting engine model outputs",
+    "source": "reports/v2/stage3/STATE_MACHINE_SPEC.md",
+    "text": "High predicted RUL does not cancel a persistent anomaly indication. Contradictory high-RUL and persistent anomaly evidence can escalate the experimental engine state to WARNING. Low RUL without an anomaly can still escalate by persistence."
+  },
+  {
+    "id": "battery-soh",
+    "title": "Battery state of health definition",
+    "source": "reports/v2/stage4b/STAGE4B_REPORT.md",
+    "text": "Battery SOH is the estimated per-discharge capacity divided by the nominal 1.1 Ah reference capacity, times 100. CALCE export capacity counters accumulate, so labels use the increment between the pre-discharge and final reading. SOH is not state of charge (SOC), battery RUL, or a direct fault diagnosis."
+  },
+  {
+    "id": "battery-window",
+    "title": "Early-discharge feature extraction",
+    "source": "reports/v2/stage4b/STAGE4B_REPORT.md",
+    "text": "The model uses voltage and current features from the first 600 seconds of discharge, with at least 570 seconds of sample coverage, plus cycle index. Full-cycle duration, future measurements and measured target capacity are excluded from the predictor inputs. Missing or malformed early-window telemetry must be rejected."
+  },
+  {
+    "id": "battery-model",
+    "title": "Battery evaluation and model selection",
+    "source": "reports/v2/stage4b/test_metrics.json",
+    "text": "CALCE cells CS2_35 and CS2_36 were used for training, CS2_37 for validation and CS2_38 for held-out testing (1,025 accepted observations). LightGBM was selected by validation MAE; the designated edge MLP reached 1.8028 percentage points MAE and 2.6855 percentage points RMSE on the held-out cell. The selected LightGBM reached 1.8316 pp MAE and 3.0625 pp RMSE. Selection was not changed after testing."
+  },
+  {
+    "id": "battery-states",
+    "title": "Battery state and advisory limits",
+    "source": "src/v2/battery/diagnostics.py",
+    "text": "Battery health categories use illustrative SOH boundaries of 90, 80 and 70 percent for NORMAL, WATCH, WARNING and CRITICAL candidates, with two-cycle persistence and a three percentage point recovery margin. Missing or implausible SOH becomes UNKNOWN. A rejected duplicate does not advance the state. These are demonstration health categories, not BMS safety or vehicle-control thresholds."
+  },
+  {
+    "id": "battery-limit",
+    "title": "Battery laboratory scope and limitations",
+    "source": "reports/v2/stage4b/STAGE4B_REPORT.md",
+    "text": "Four laboratory lithium-ion cells were studied under one discharge protocol, with a single held-out battery. Temperature was unavailable, and some short or incomplete cycles were excluded. Results do not establish generalization to EV packs, real vehicles, temperature variation, other current profiles or fault detection. Actual hardware validation remains pending."
+  },
+  {
+    "id": "battery-speed",
+    "title": "Battery ONNX inference benchmark",
+    "source": "reports/v2/stage4b/edge_benchmark.json",
+    "text": "The battery MLP ONNX and NumPy preprocessing bundle occupies 5,494 bytes. Windows CPU p95 feature-matrix scaling and inference latency was 0.0544 ms across 1,000 timed single-reading iterations. It excludes raw sensor collection and feature extraction, and does not demonstrate Linux, embedded hardware or hard real-time performance."
+  },
+  {
+    "id": "engine-quantization",
+    "title": "Engine quantization trade-off",
+    "source": "reports/v2/stage2/STAGE2_REPORT.md",
+    "text": "Dynamic and static INT8 quantization reduced serialized ONNX model size but ran slower than FP32 for the tiny engine MLP. FP32 was frozen for deployment after validation benchmarking. Quantization is a measured accuracy, footprint and latency trade-off rather than an automatic speedup."
+  },
+  {
+    "id": "engine-container",
+    "title": "Resource-constrained Linux inference",
+    "source": "reports/v2/stage4a/STAGE4A_REPORT.md",
+    "text": "The lightweight engine RUL container completed Linux Docker Desktop experiments with 0.5 CPU and 128 MiB memory limits. It ran offline as a non-root user with a read-only filesystem. These are x86 Linux container quotas, not a physical embedded ECU, NPU or real-time safety certification. The complete hybrid anomaly pipeline was not deployed in this container."
+  },
+  {
+    "id": "engine-edge-fallback",
+    "title": "Edge anomaly scorer fallback",
+    "source": "reports/v2/stage4a/STAGE4A_REPORT.md",
+    "text": "The lightweight engine edge image does not include the legacy Isolation Forest bridge. When asked for full diagnostics without anomaly evidence it reports UNKNOWN, with ANOMALY_MODEL_UNAVAILABLE_IN_EDGE_CONTAINER. The separate hybrid path uses a legacy subprocess and is slower and heavier."
+  },
+  {
+    "id": "battery-unknown",
+    "title": "Battery UNKNOWN, stale telemetry and persistence",
+    "source": "src/v2/app/service.py",
+    "text": "In the monitoring app, a battery observation with a stale or future timestamp becomes UNKNOWN when it passes ordering checks but fails the freshness check. Duplicate or out-of-order events do not advance persistence. Missing or invalid SOH evidence also yields UNKNOWN. Two consecutive valid observations supporting the same candidate state are required before recovery; a cycle gap resets the streak. UNKNOWN is insufficient evidence, not a confirmed battery fault."
+  }
+]

@@ -1,0 +1,248 @@
+{
+  "execution_provider": "CPUExecutionProvider",
+  "fp32_baseline": {
+    "path": "models/v2/stage2/mlp_fp32.onnx",
+    "graph_inspection": {
+      "graph_file_size_bytes": 8147,
+      "external_data_files": [
+        "models/v2/stage2/mlp_fp32.onnx.data"
+      ],
+      "external_data_bytes": 13056,
+      "file_size_bytes": 21203,
+      "node_count": 5,
+      "op_counts": {
+        "Gemm": 3,
+        "Relu": 2
+      },
+      "quantized_graph_ops": {},
+      "has_quantized_ops": false,
+      "initializer_dtypes": {
+        "FLOAT": 6
+      }
+    },
+    "runtime_profile": {
+      "cpu_execution_succeeded": true,
+      "executed_op_counts": {
+        "FusedGemm": 2,
+        "Gemm": 1
+      },
+      "providers_used": {
+        "CPUExecutionProvider": 3
+      },
+      "executed_nodes": [
+        {
+          "node_name": "fused node_linear_kernel_time",
+          "op_name": "FusedGemm",
+          "provider": "CPUExecutionProvider",
+          "dur_us": 83
+        },
+        {
+          "node_name": "fused node_linear_1_kernel_time",
+          "op_name": "FusedGemm",
+          "provider": "CPUExecutionProvider",
+          "dur_us": 28
+        },
+        {
+          "node_name": "node_linear_2_kernel_time",
+          "op_name": "Gemm",
+          "provider": "CPUExecutionProvider",
+          "dur_us": 24
+        }
+      ]
+    }
+  },
+  "dynamic_int8": {
+    "method": "quantize_dynamic",
+    "weight_type": "QuantType.QUInt8",
+    "op_types_to_quantize": [
+      "MatMul",
+      "Gemm"
+    ],
+    "supported": true,
+    "graph_inspection": {
+      "graph_file_size_bytes": 9691,
+      "external_data_files": [],
+      "external_data_bytes": 0,
+      "file_size_bytes": 9691,
+      "node_count": 20,
+      "op_counts": {
+        "DynamicQuantizeLinear": 3,
+        "Mul": 6,
+        "MatMulInteger": 3,
+        "Cast": 3,
+        "Add": 3,
+        "Relu": 2
+      },
+      "quantized_graph_ops": {
+        "DynamicQuantizeLinear": 3,
+        "MatMulInteger": 3
+      },
+      "has_quantized_ops": true,
+      "initializer_dtypes": {
+        "FLOAT": 6,
+        "UINT8": 6
+      }
+    },
+    "runtime_profile": {
+      "cpu_execution_succeeded": true,
+      "executed_op_counts": {
+        "DynamicQuantizeMatMul": 3,
+        "Relu": 2,
+        "Add": 1
+      },
+      "providers_used": {
+        "CPUExecutionProvider": 6
+      },
+      "executed_nodes": [
+        {
+          "node_name": "node_linear_MatMul_quant_kernel_time",
+          "op_name": "DynamicQuantizeMatMul",
+          "provider": "CPUExecutionProvider",
+          "dur_us": 237
+        },
+        {
+          "node_name": "node_relu_kernel_time",
+          "op_name": "Relu",
+          "provider": "CPUExecutionProvider",
+          "dur_us": 37
+        },
+        {
+          "node_name": "node_linear_1_MatMul_quant_kernel_time",
+          "op_name": "DynamicQuantizeMatMul",
+          "provider": "CPUExecutionProvider",
+          "dur_us": 42
+        },
+        {
+          "node_name": "node_relu_1_kernel_time",
+          "op_name": "Relu",
+          "provider": "CPUExecutionProvider",
+          "dur_us": 26
+        },
+        {
+          "node_name": "node_linear_2_MatMul_quant_kernel_time",
+          "op_name": "DynamicQuantizeMatMul",
+          "provider": "CPUExecutionProvider",
+          "dur_us": 42
+        },
+        {
+          "node_name": "node_linear_2_Add_kernel_time",
+          "op_name": "Add",
+          "provider": "CPUExecutionProvider",
+          "dur_us": 68
+        }
+      ]
+    }
+  },
+  "static_qdq_int8": {
+    "method": "quantize_static",
+    "quant_format": "QuantFormat.QDQ",
+    "calibrate_method": "CalibrationMethod.MinMax",
+    "activation_type": "QuantType.QUInt8",
+    "weight_type": "QuantType.QInt8",
+    "op_types_to_quantize": [
+      "MatMul",
+      "Gemm"
+    ],
+    "calibration": {
+      "source": "train_FD001 train_units only",
+      "train_engine_count": 80,
+      "sample_count": 512,
+      "batch_size": 64,
+      "seed": 42,
+      "official_test_used": false,
+      "validation_set_used": false
+    },
+    "supported": true,
+    "graph_inspection": {
+      "graph_file_size_bytes": 13712,
+      "external_data_files": [],
+      "external_data_bytes": 0,
+      "file_size_bytes": 13712,
+      "node_count": 23,
+      "op_counts": {
+        "QuantizeLinear": 6,
+        "DequantizeLinear": 12,
+        "Gemm": 3,
+        "Relu": 2
+      },
+      "quantized_graph_ops": {
+        "QuantizeLinear": 6,
+        "DequantizeLinear": 12
+      },
+      "has_quantized_ops": true,
+      "initializer_dtypes": {
+        "UINT8": 6,
+        "FLOAT": 12,
+        "INT8": 6,
+        "INT32": 6
+      }
+    },
+    "runtime_profile": {
+      "cpu_execution_succeeded": true,
+      "executed_op_counts": {
+        "QuantizeLinear": 3,
+        "QGemm": 3,
+        "DequantizeLinear": 3
+      },
+      "providers_used": {
+        "CPUExecutionProvider": 9
+      },
+      "executed_nodes": [
+        {
+          "node_name": "input_QuantizeLinear_kernel_time",
+          "op_name": "QuantizeLinear",
+          "provider": "CPUExecutionProvider",
+          "dur_us": 84
+        },
+        {
+          "node_name": "node_linear_kernel_time",
+          "op_name": "QGemm",
+          "provider": "CPUExecutionProvider",
+          "dur_us": 85
+        },
+        {
+          "node_name": "linear_DequantizeLinear_kernel_time",
+          "op_name": "DequantizeLinear",
+          "provider": "CPUExecutionProvider",
+          "dur_us": 45
+        },
+        {
+          "node_name": "relu_QuantizeLinear_kernel_time",
+          "op_name": "QuantizeLinear",
+          "provider": "CPUExecutionProvider",
+          "dur_us": 31
+        },
+        {
+          "node_name": "node_linear_1_kernel_time",
+          "op_name": "QGemm",
+          "provider": "CPUExecutionProvider",
+          "dur_us": 41
+        },
+        {
+          "node_name": "linear_1_DequantizeLinear_kernel_time",
+          "op_name": "DequantizeLinear",
+          "provider": "CPUExecutionProvider",
+          "dur_us": 30
+        },
+        {
+          "node_name": "relu_1_QuantizeLinear_kernel_time",
+          "op_name": "QuantizeLinear",
+          "provider": "CPUExecutionProvider",
+          "dur_us": 28
+        },
+        {
+          "node_name": "node_linear_2_kernel_time",
+          "op_name": "QGemm",
+          "provider": "CPUExecutionProvider",
+          "dur_us": 38
+        },
+        {
+          "node_name": "rul_pred_DequantizeLinear_kernel_time",
+          "op_name": "DequantizeLinear",
+          "provider": "CPUExecutionProvider",
+          "dur_us": 30
+        }
+      ]
+    }
+  }
+}

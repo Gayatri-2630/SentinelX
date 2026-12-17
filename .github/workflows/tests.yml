@@ -1,31 +1,62 @@
-name: SentinelX API Tests
+name: SentinelX checks
 
 on:
   push:
-    branches: [main]
+    branches: [main, 'feature/**']
   pull_request:
     branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
 
 jobs:
-  test:
+  legacy:
+    name: Legacy API and anomaly model
     runs-on: ubuntu-latest
-
+    timeout-minutes: 20
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-
-      - name: Set up Python
-        uses: actions/setup-python@v5
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
         with:
-          python-version: "3.12"
+          python-version: '3.12'
           cache: pip
           cache-dependency-path: requirements.txt
+      - name: Install legacy dependencies
+        run: python -m pip install -r requirements.txt scikit-learn==1.9.1 pytest httpx
+      - name: Legacy tests
+        run: python -m pytest tests/test_api.py tests/test_anomaly_detector.py -q
 
-      - name: Install dependencies
-        run: |
-          python -m pip install --upgrade pip
-          pip install -r requirements.txt
-          pip install pytest httpx
+  v2:
+    name: V2 CPU tests (no private datasets)
+    runs-on: windows-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: |
+            requirements-v2-stage2.txt
+            requirements-v2-stage4b.txt
+            requirements-v2-app.txt
+      - name: Install CPU dependencies
+        run: python -m pip install -r requirements-v2-stage2.txt -r requirements-v2-stage4b.txt -r requirements-v2-app.txt
+      - name: Dependency consistency
+        run: python -m pip check
+      - name: V2 tests
+        # Docker execution is exercised by the edge job. Raw FD001 integration
+        # tests already skip when the ignored dataset is absent.
+        run: python -m pytest tests/v2 -q -rs -k "not test_docker_container_non_root_offline_readonly_and_deps and not test_docker_container_predict_replay_parity_and_diagnose_unknown"
 
-      - name: Run API tests
-        run: python -m pytest tests/test_api.py -v
+  edge:
+    name: Linux edge image smoke
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build frozen inference image
+        run: docker build -f Dockerfile.edge -t sentinelx-edge:stage4a .
+      - name: Verify offline read-only constrained runtime
+        run: docker run --rm --read-only --network=none --cpus=0.5 --memory=128m --memory-swap=128m sentinelx-edge:stage4a verify

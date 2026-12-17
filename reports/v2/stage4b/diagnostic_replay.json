@@ -1,0 +1,6193 @@
+[
+  {
+    "cycle": 1,
+    "estimated_soh_pct": 103.3282699584961,
+    "state": "UNKNOWN",
+    "reason": "PERSISTENCE_PENDING",
+    "candidate": "NORMAL"
+  },
+  {
+    "cycle": 2,
+    "estimated_soh_pct": 95.783447265625,
+    "state": "NORMAL",
+    "reason": "PERSISTENCE_CONFIRMED"
+  },
+  {
+    "cycle": 3,
+    "estimated_soh_pct": 95.84373474121094,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 4,
+    "estimated_soh_pct": 95.80397033691406,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 5,
+    "estimated_soh_pct": 96.4080810546875,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 6,
+    "estimated_soh_pct": 97.28024291992188,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 7,
+    "estimated_soh_pct": 97.61380004882812,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 8,
+    "estimated_soh_pct": 95.64655303955078,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 9,
+    "estimated_soh_pct": 95.58977508544922,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 10,
+    "estimated_soh_pct": 95.60940551757812,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 11,
+    "estimated_soh_pct": 95.35720825195312,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 12,
+    "estimated_soh_pct": 96.59098052978516,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 13,
+    "estimated_soh_pct": 97.11630249023438,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 14,
+    "estimated_soh_pct": 97.4373779296875,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 15,
+    "estimated_soh_pct": 97.62014770507812,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 16,
+    "estimated_soh_pct": 97.78085327148438,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 17,
+    "estimated_soh_pct": 97.7891616821289,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 18,
+    "estimated_soh_pct": 97.79425048828125,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 19,
+    "estimated_soh_pct": 97.82447052001953,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 20,
+    "estimated_soh_pct": 97.86115264892578,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 21,
+    "estimated_soh_pct": 97.81791687011719,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 22,
+    "estimated_soh_pct": 97.84407043457031,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 23,
+    "estimated_soh_pct": 97.82386779785156,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 24,
+    "estimated_soh_pct": 97.87739562988281,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 25,
+    "estimated_soh_pct": 97.9344253540039,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 26,
+    "estimated_soh_pct": 97.80365753173828,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 27,
+    "estimated_soh_pct": 97.82160186767578,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 28,
+    "estimated_soh_pct": 96.66293334960938,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 29,
+    "estimated_soh_pct": 96.14278411865234,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 30,
+    "estimated_soh_pct": 95.94375610351562,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 31,
+    "estimated_soh_pct": 95.6858901977539,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 32,
+    "estimated_soh_pct": 95.41199493408203,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 33,
+    "estimated_soh_pct": 96.97080993652344,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 34,
+    "estimated_soh_pct": 97.2378158569336,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 35,
+    "estimated_soh_pct": 95.79304504394531,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 36,
+    "estimated_soh_pct": 95.44435119628906,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 37,
+    "estimated_soh_pct": 95.25772857666016,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 38,
+    "estimated_soh_pct": 95.26116943359375,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 39,
+    "estimated_soh_pct": 95.09410095214844,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 40,
+    "estimated_soh_pct": 96.49262237548828,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 41,
+    "estimated_soh_pct": 96.83710479736328,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 42,
+    "estimated_soh_pct": 95.3133773803711,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 43,
+    "estimated_soh_pct": 94.95512390136719,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 44,
+    "estimated_soh_pct": 94.22147369384766,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 45,
+    "estimated_soh_pct": 94.18384552001953,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 46,
+    "estimated_soh_pct": 94.24762725830078,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 47,
+    "estimated_soh_pct": 95.25009155273438,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 48,
+    "estimated_soh_pct": 95.21780395507812,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 49,
+    "estimated_soh_pct": 93.47766876220703,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 50,
+    "estimated_soh_pct": 92.65206909179688,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 51,
+    "estimated_soh_pct": 92.11983489990234,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 52,
+    "estimated_soh_pct": 91.57620239257812,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 53,
+    "estimated_soh_pct": 90.7182388305664,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 54,
+    "estimated_soh_pct": 94.37447357177734,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 55,
+    "estimated_soh_pct": 91.37257385253906,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 56,
+    "estimated_soh_pct": 92.22785186767578,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 57,
+    "estimated_soh_pct": 91.99150085449219,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 58,
+    "estimated_soh_pct": 90.26010131835938,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 59,
+    "estimated_soh_pct": 91.47818756103516,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 60,
+    "estimated_soh_pct": 90.813232421875,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 61,
+    "estimated_soh_pct": 90.128662109375,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 62,
+    "estimated_soh_pct": 88.85506439208984,
+    "state": "NORMAL",
+    "reason": "PERSISTENCE_PENDING",
+    "candidate": "WATCH"
+  },
+  {
+    "cycle": 63,
+    "estimated_soh_pct": 88.50016021728516,
+    "state": "WATCH",
+    "reason": "PERSISTENCE_CONFIRMED"
+  },
+  {
+    "cycle": 64,
+    "estimated_soh_pct": 89.08141326904297,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 65,
+    "estimated_soh_pct": 87.61239624023438,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 66,
+    "estimated_soh_pct": 88.27278137207031,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 67,
+    "estimated_soh_pct": 87.56228637695312,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 68,
+    "estimated_soh_pct": 90.06903076171875,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 69,
+    "estimated_soh_pct": 76.01670837402344,
+    "state": "WATCH",
+    "reason": "PERSISTENCE_PENDING",
+    "candidate": "WARNING"
+  },
+  {
+    "cycle": 70,
+    "estimated_soh_pct": 88.75455474853516,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 71,
+    "estimated_soh_pct": 86.95125579833984,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 72,
+    "estimated_soh_pct": 87.44064331054688,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 73,
+    "estimated_soh_pct": 86.96815490722656,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 74,
+    "estimated_soh_pct": 86.96563720703125,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 75,
+    "estimated_soh_pct": 87.36080169677734,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 76,
+    "estimated_soh_pct": 88.61341857910156,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 77,
+    "estimated_soh_pct": 88.99604797363281,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 78,
+    "estimated_soh_pct": 89.22962951660156,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 79,
+    "estimated_soh_pct": 88.70549011230469,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 80,
+    "estimated_soh_pct": 87.85765838623047,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 81,
+    "estimated_soh_pct": 88.55452728271484,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 82,
+    "estimated_soh_pct": 88.21377563476562,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 83,
+    "estimated_soh_pct": 88.87882232666016,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 84,
+    "estimated_soh_pct": 87.9625015258789,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 85,
+    "estimated_soh_pct": 89.01464080810547,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 86,
+    "estimated_soh_pct": 87.31002044677734,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 87,
+    "estimated_soh_pct": 88.42031860351562,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 88,
+    "estimated_soh_pct": 76.3810806274414,
+    "state": "WATCH",
+    "reason": "PERSISTENCE_PENDING",
+    "candidate": "WARNING"
+  },
+  {
+    "cycle": 89,
+    "estimated_soh_pct": 87.2822494506836,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 90,
+    "estimated_soh_pct": 88.35392761230469,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 91,
+    "estimated_soh_pct": 87.51288604736328,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 92,
+    "estimated_soh_pct": 87.43278503417969,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 93,
+    "estimated_soh_pct": 86.39718627929688,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 94,
+    "estimated_soh_pct": 85.58513641357422,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 95,
+    "estimated_soh_pct": 86.11348724365234,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 97,
+    "estimated_soh_pct": 87.78246307373047,
+    "state": "UNKNOWN",
+    "reason": "PERSISTENCE_PENDING",
+    "candidate": "WATCH"
+  },
+  {
+    "cycle": 98,
+    "estimated_soh_pct": 89.6924819946289,
+    "state": "WATCH",
+    "reason": "PERSISTENCE_CONFIRMED"
+  },
+  {
+    "cycle": 99,
+    "estimated_soh_pct": 89.3741455078125,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 100,
+    "estimated_soh_pct": 88.59429168701172,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 101,
+    "estimated_soh_pct": 88.23106384277344,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 102,
+    "estimated_soh_pct": 87.23929595947266,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 103,
+    "estimated_soh_pct": 85.74568176269531,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 104,
+    "estimated_soh_pct": 85.8477554321289,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 105,
+    "estimated_soh_pct": 88.10084533691406,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 106,
+    "estimated_soh_pct": 87.69905853271484,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 107,
+    "estimated_soh_pct": 87.54975128173828,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 108,
+    "estimated_soh_pct": 88.84034729003906,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 109,
+    "estimated_soh_pct": 88.0136947631836,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 110,
+    "estimated_soh_pct": 88.02833557128906,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 111,
+    "estimated_soh_pct": 88.05464172363281,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 112,
+    "estimated_soh_pct": 87.67778015136719,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 113,
+    "estimated_soh_pct": 86.84762573242188,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 114,
+    "estimated_soh_pct": 88.75442504882812,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 115,
+    "estimated_soh_pct": 88.32039642333984,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 116,
+    "estimated_soh_pct": 88.21168518066406,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 117,
+    "estimated_soh_pct": 88.2643051147461,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 118,
+    "estimated_soh_pct": 87.98770141601562,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 119,
+    "estimated_soh_pct": 88.28888702392578,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 120,
+    "estimated_soh_pct": 90.0911865234375,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 121,
+    "estimated_soh_pct": 76.88638305664062,
+    "state": "WATCH",
+    "reason": "PERSISTENCE_PENDING",
+    "candidate": "WARNING"
+  },
+  {
+    "cycle": 122,
+    "estimated_soh_pct": 90.1527328491211,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 123,
+    "estimated_soh_pct": 88.94930267333984,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 124,
+    "estimated_soh_pct": 89.04490661621094,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 125,
+    "estimated_soh_pct": 88.5499267578125,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 126,
+    "estimated_soh_pct": 88.73261260986328,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 127,
+    "estimated_soh_pct": 89.089599609375,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 128,
+    "estimated_soh_pct": 88.78050231933594,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 129,
+    "estimated_soh_pct": 89.1335220336914,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 130,
+    "estimated_soh_pct": 89.29118347167969,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 131,
+    "estimated_soh_pct": 88.23687744140625,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 132,
+    "estimated_soh_pct": 88.52197265625,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 133,
+    "estimated_soh_pct": 88.54423522949219,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 134,
+    "estimated_soh_pct": 88.86524200439453,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 135,
+    "estimated_soh_pct": 89.6909408569336,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 136,
+    "estimated_soh_pct": 88.49420928955078,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 137,
+    "estimated_soh_pct": 89.3655776977539,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 138,
+    "estimated_soh_pct": 87.36963653564453,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 139,
+    "estimated_soh_pct": 87.13768005371094,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 140,
+    "estimated_soh_pct": 86.24949645996094,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 141,
+    "estimated_soh_pct": 89.96980285644531,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 142,
+    "estimated_soh_pct": 87.51177215576172,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 143,
+    "estimated_soh_pct": 88.55602264404297,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 144,
+    "estimated_soh_pct": 88.56845092773438,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 145,
+    "estimated_soh_pct": 85.61235809326172,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 146,
+    "estimated_soh_pct": 84.43804931640625,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 147,
+    "estimated_soh_pct": 92.26810455322266,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 148,
+    "estimated_soh_pct": 91.71798706054688,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 149,
+    "estimated_soh_pct": 93.37042236328125,
+    "state": "WATCH",
+    "reason": "PERSISTENCE_PENDING",
+    "candidate": "NORMAL"
+  },
+  {
+    "cycle": 150,
+    "estimated_soh_pct": 93.47538757324219,
+    "state": "NORMAL",
+    "reason": "PERSISTENCE_CONFIRMED"
+  },
+  {
+    "cycle": 151,
+    "estimated_soh_pct": 91.13971710205078,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 152,
+    "estimated_soh_pct": 90.91262817382812,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 153,
+    "estimated_soh_pct": 91.07273864746094,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 154,
+    "estimated_soh_pct": 92.70352172851562,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 155,
+    "estimated_soh_pct": 92.05184173583984,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 156,
+    "estimated_soh_pct": 93.84014892578125,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 157,
+    "estimated_soh_pct": 94.09497833251953,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 158,
+    "estimated_soh_pct": 92.75105285644531,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 159,
+    "estimated_soh_pct": 92.52281188964844,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 160,
+    "estimated_soh_pct": 92.16060638427734,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 161,
+    "estimated_soh_pct": 92.58317565917969,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 162,
+    "estimated_soh_pct": 92.04375457763672,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 163,
+    "estimated_soh_pct": 93.22706604003906,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 164,
+    "estimated_soh_pct": 93.89772033691406,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 165,
+    "estimated_soh_pct": 94.00159454345703,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 166,
+    "estimated_soh_pct": 91.8399887084961,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 167,
+    "estimated_soh_pct": 92.32231140136719,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 168,
+    "estimated_soh_pct": 91.95093536376953,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 169,
+    "estimated_soh_pct": 92.21819305419922,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 170,
+    "estimated_soh_pct": 92.00003051757812,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 171,
+    "estimated_soh_pct": 93.60675048828125,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 172,
+    "estimated_soh_pct": 93.70404815673828,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 173,
+    "estimated_soh_pct": 93.96046447753906,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 174,
+    "estimated_soh_pct": 93.89408111572266,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 175,
+    "estimated_soh_pct": 93.93653869628906,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 176,
+    "estimated_soh_pct": 84.40104675292969,
+    "state": "NORMAL",
+    "reason": "PERSISTENCE_PENDING",
+    "candidate": "WATCH"
+  },
+  {
+    "cycle": 177,
+    "estimated_soh_pct": 93.97376251220703,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 178,
+    "estimated_soh_pct": 94.01010131835938,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 179,
+    "estimated_soh_pct": 94.03279876708984,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 180,
+    "estimated_soh_pct": 94.04544067382812,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 181,
+    "estimated_soh_pct": 94.01602172851562,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 182,
+    "estimated_soh_pct": 93.95732116699219,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 183,
+    "estimated_soh_pct": 94.02073669433594,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 184,
+    "estimated_soh_pct": 94.03211975097656,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 185,
+    "estimated_soh_pct": 94.04489135742188,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 186,
+    "estimated_soh_pct": 94.23799896240234,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 187,
+    "estimated_soh_pct": 94.21073150634766,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 188,
+    "estimated_soh_pct": 92.87738037109375,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 189,
+    "estimated_soh_pct": 92.69268798828125,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 190,
+    "estimated_soh_pct": 92.36131286621094,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 191,
+    "estimated_soh_pct": 92.27415466308594,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 192,
+    "estimated_soh_pct": 91.73068237304688,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 193,
+    "estimated_soh_pct": 93.3302230834961,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 194,
+    "estimated_soh_pct": 93.52570343017578,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 195,
+    "estimated_soh_pct": 92.86802673339844,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 196,
+    "estimated_soh_pct": 91.63018035888672,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 197,
+    "estimated_soh_pct": 91.57734680175781,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 198,
+    "estimated_soh_pct": 93.25663757324219,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 199,
+    "estimated_soh_pct": 93.39519500732422,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 200,
+    "estimated_soh_pct": 93.41290283203125,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 201,
+    "estimated_soh_pct": 91.77828979492188,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 202,
+    "estimated_soh_pct": 92.16140747070312,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 203,
+    "estimated_soh_pct": 92.38726043701172,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 204,
+    "estimated_soh_pct": 92.24278259277344,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 205,
+    "estimated_soh_pct": 92.70696258544922,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 206,
+    "estimated_soh_pct": 93.2477035522461,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 207,
+    "estimated_soh_pct": 93.38555145263672,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 208,
+    "estimated_soh_pct": 92.03469848632812,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 209,
+    "estimated_soh_pct": 91.9419937133789,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 210,
+    "estimated_soh_pct": 81.20284271240234,
+    "state": "NORMAL",
+    "reason": "PERSISTENCE_PENDING",
+    "candidate": "WATCH"
+  },
+  {
+    "cycle": 211,
+    "estimated_soh_pct": 92.06015014648438,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 212,
+    "estimated_soh_pct": 91.96232604980469,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 213,
+    "estimated_soh_pct": 93.22664642333984,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 214,
+    "estimated_soh_pct": 93.3605728149414,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 215,
+    "estimated_soh_pct": 93.04400634765625,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 216,
+    "estimated_soh_pct": 91.81104278564453,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 217,
+    "estimated_soh_pct": 92.38018798828125,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 218,
+    "estimated_soh_pct": 93.01565551757812,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 219,
+    "estimated_soh_pct": 93.41311645507812,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 220,
+    "estimated_soh_pct": 84.32821655273438,
+    "state": "NORMAL",
+    "reason": "PERSISTENCE_PENDING",
+    "candidate": "WATCH"
+  },
+  {
+    "cycle": 221,
+    "estimated_soh_pct": 93.57876586914062,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 222,
+    "estimated_soh_pct": 93.43018341064453,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 223,
+    "estimated_soh_pct": 93.47029876708984,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 224,
+    "estimated_soh_pct": 93.4576187133789,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 225,
+    "estimated_soh_pct": 93.47471618652344,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 226,
+    "estimated_soh_pct": 93.63130187988281,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 227,
+    "estimated_soh_pct": 93.5835189819336,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 228,
+    "estimated_soh_pct": 93.52413177490234,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 229,
+    "estimated_soh_pct": 85.4568099975586,
+    "state": "NORMAL",
+    "reason": "PERSISTENCE_PENDING",
+    "candidate": "WATCH"
+  },
+  {
+    "cycle": 230,
+    "estimated_soh_pct": 93.53323364257812,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 231,
+    "estimated_soh_pct": 93.50308227539062,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 232,
+    "estimated_soh_pct": 93.53014373779297,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 233,
+    "estimated_soh_pct": 93.56648254394531,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 234,
+    "estimated_soh_pct": 93.53531646728516,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 235,
+    "estimated_soh_pct": 93.57127380371094,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 236,
+    "estimated_soh_pct": 93.59001159667969,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 237,
+    "estimated_soh_pct": 93.57379913330078,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 238,
+    "estimated_soh_pct": 92.42697143554688,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 239,
+    "estimated_soh_pct": 92.35697937011719,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 240,
+    "estimated_soh_pct": 92.35810852050781,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 241,
+    "estimated_soh_pct": 92.17005920410156,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 242,
+    "estimated_soh_pct": 91.52582550048828,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 243,
+    "estimated_soh_pct": 92.75914001464844,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 244,
+    "estimated_soh_pct": 93.00880432128906,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 245,
+    "estimated_soh_pct": 92.44893646240234,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 246,
+    "estimated_soh_pct": 91.64781188964844,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 247,
+    "estimated_soh_pct": 91.98706817626953,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 248,
+    "estimated_soh_pct": 91.8940200805664,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 249,
+    "estimated_soh_pct": 91.40203857421875,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 250,
+    "estimated_soh_pct": 92.38773345947266,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 251,
+    "estimated_soh_pct": 92.69120025634766,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 252,
+    "estimated_soh_pct": 92.14500427246094,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 253,
+    "estimated_soh_pct": 91.06137084960938,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 254,
+    "estimated_soh_pct": 91.25390625,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 255,
+    "estimated_soh_pct": 91.46045684814453,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 256,
+    "estimated_soh_pct": 91.1669692993164,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 257,
+    "estimated_soh_pct": 91.54792785644531,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 258,
+    "estimated_soh_pct": 92.12906646728516,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 259,
+    "estimated_soh_pct": 92.29585266113281,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 260,
+    "estimated_soh_pct": 91.0859146118164,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 261,
+    "estimated_soh_pct": 91.0116195678711,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 262,
+    "estimated_soh_pct": 91.44725036621094,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 263,
+    "estimated_soh_pct": 91.177734375,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 264,
+    "estimated_soh_pct": 91.46019744873047,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 265,
+    "estimated_soh_pct": 92.24417114257812,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 266,
+    "estimated_soh_pct": 92.3050537109375,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 267,
+    "estimated_soh_pct": 91.31876373291016,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 268,
+    "estimated_soh_pct": 90.6822738647461,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 269,
+    "estimated_soh_pct": 90.9804916381836,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 270,
+    "estimated_soh_pct": 90.86409759521484,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 272,
+    "estimated_soh_pct": 90.72935485839844,
+    "state": "UNKNOWN",
+    "reason": "PERSISTENCE_PENDING",
+    "candidate": "NORMAL"
+  },
+  {
+    "cycle": 273,
+    "estimated_soh_pct": 90.67613220214844,
+    "state": "NORMAL",
+    "reason": "PERSISTENCE_CONFIRMED"
+  },
+  {
+    "cycle": 274,
+    "estimated_soh_pct": 80.87683868408203,
+    "state": "NORMAL",
+    "reason": "PERSISTENCE_PENDING",
+    "candidate": "WATCH"
+  },
+  {
+    "cycle": 275,
+    "estimated_soh_pct": 91.9952392578125,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 276,
+    "estimated_soh_pct": 92.01948547363281,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 277,
+    "estimated_soh_pct": 90.5176010131836,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 278,
+    "estimated_soh_pct": 90.68804931640625,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 279,
+    "estimated_soh_pct": 90.2824478149414,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 281,
+    "estimated_soh_pct": 90.83677673339844,
+    "state": "UNKNOWN",
+    "reason": "PERSISTENCE_PENDING",
+    "candidate": "NORMAL"
+  },
+  {
+    "cycle": 282,
+    "estimated_soh_pct": 89.98881530761719,
+    "state": "UNKNOWN",
+    "reason": "PERSISTENCE_PENDING",
+    "candidate": "WATCH"
+  },
+  {
+    "cycle": 283,
+    "estimated_soh_pct": 90.06495666503906,
+    "state": "UNKNOWN",
+    "reason": "PERSISTENCE_PENDING",
+    "candidate": "NORMAL"
+  },
+  {
+    "cycle": 284,
+    "estimated_soh_pct": 91.64655303955078,
+    "state": "NORMAL",
+    "reason": "PERSISTENCE_CONFIRMED"
+  },
+  {
+    "cycle": 285,
+    "estimated_soh_pct": 91.86283111572266,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 286,
+    "estimated_soh_pct": 92.0513916015625,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 287,
+    "estimated_soh_pct": 90.18125915527344,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 288,
+    "estimated_soh_pct": 90.24463653564453,
+    "state": "NORMAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 289,
+    "estimated_soh_pct": 89.8201675415039,
+    "state": "NORMAL",
+    "reason": "PERSISTENCE_PENDING",
+    "candidate": "WATCH"
+  },
+  {
+    "cycle": 290,
+    "estimated_soh_pct": 89.82056427001953,
+    "state": "WATCH",
+    "reason": "PERSISTENCE_CONFIRMED"
+  },
+  {
+    "cycle": 291,
+    "estimated_soh_pct": 89.80040740966797,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 292,
+    "estimated_soh_pct": 91.13113403320312,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 293,
+    "estimated_soh_pct": 91.27505493164062,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 294,
+    "estimated_soh_pct": 89.50289154052734,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 295,
+    "estimated_soh_pct": 89.60800170898438,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 296,
+    "estimated_soh_pct": 89.44774627685547,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 297,
+    "estimated_soh_pct": 89.2584457397461,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 298,
+    "estimated_soh_pct": 89.1882553100586,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 299,
+    "estimated_soh_pct": 90.59442138671875,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 300,
+    "estimated_soh_pct": 90.85944366455078,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 301,
+    "estimated_soh_pct": 91.0556411743164,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 302,
+    "estimated_soh_pct": 91.08435821533203,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 303,
+    "estimated_soh_pct": 91.21318817138672,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 304,
+    "estimated_soh_pct": 91.16804504394531,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 305,
+    "estimated_soh_pct": 91.34246063232422,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 306,
+    "estimated_soh_pct": 91.33181762695312,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 307,
+    "estimated_soh_pct": 91.28323364257812,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 308,
+    "estimated_soh_pct": 91.24847412109375,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 309,
+    "estimated_soh_pct": 91.30425262451172,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 310,
+    "estimated_soh_pct": 91.26676940917969,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 311,
+    "estimated_soh_pct": 91.24854278564453,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 312,
+    "estimated_soh_pct": 91.22728729248047,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 313,
+    "estimated_soh_pct": 91.329833984375,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 314,
+    "estimated_soh_pct": 91.37743377685547,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 315,
+    "estimated_soh_pct": 91.50560760498047,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 316,
+    "estimated_soh_pct": 90.33293914794922,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 317,
+    "estimated_soh_pct": 89.25891876220703,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 318,
+    "estimated_soh_pct": 90.00192260742188,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 319,
+    "estimated_soh_pct": 89.48042297363281,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 320,
+    "estimated_soh_pct": 89.52189636230469,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 321,
+    "estimated_soh_pct": 90.42963409423828,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 322,
+    "estimated_soh_pct": 90.67279052734375,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 323,
+    "estimated_soh_pct": 90.73473358154297,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 324,
+    "estimated_soh_pct": 89.23615264892578,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 325,
+    "estimated_soh_pct": 89.24203491210938,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 326,
+    "estimated_soh_pct": 89.36524200439453,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 327,
+    "estimated_soh_pct": 89.0340347290039,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 328,
+    "estimated_soh_pct": 88.47687530517578,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 329,
+    "estimated_soh_pct": 79.36186218261719,
+    "state": "WATCH",
+    "reason": "PERSISTENCE_PENDING",
+    "candidate": "WARNING"
+  },
+  {
+    "cycle": 330,
+    "estimated_soh_pct": 90.30985260009766,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 331,
+    "estimated_soh_pct": 89.63948822021484,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 332,
+    "estimated_soh_pct": 89.42781829833984,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 333,
+    "estimated_soh_pct": 89.56720733642578,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 334,
+    "estimated_soh_pct": 90.25906372070312,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 335,
+    "estimated_soh_pct": 90.31874084472656,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 336,
+    "estimated_soh_pct": 88.79470825195312,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 337,
+    "estimated_soh_pct": 88.7449722290039,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 338,
+    "estimated_soh_pct": 88.85943603515625,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 339,
+    "estimated_soh_pct": 88.82720184326172,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 340,
+    "estimated_soh_pct": 88.4595718383789,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 341,
+    "estimated_soh_pct": 89.74047088623047,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 342,
+    "estimated_soh_pct": 89.77962493896484,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 343,
+    "estimated_soh_pct": 89.87272644042969,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 344,
+    "estimated_soh_pct": 89.97874450683594,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 345,
+    "estimated_soh_pct": 90.19898986816406,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 346,
+    "estimated_soh_pct": 90.18498229980469,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 347,
+    "estimated_soh_pct": 90.20999145507812,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 348,
+    "estimated_soh_pct": 90.11610412597656,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 349,
+    "estimated_soh_pct": 90.13661193847656,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 350,
+    "estimated_soh_pct": 90.14779663085938,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 351,
+    "estimated_soh_pct": 90.09016418457031,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 352,
+    "estimated_soh_pct": 90.11848449707031,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 353,
+    "estimated_soh_pct": 90.11949157714844,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 354,
+    "estimated_soh_pct": 90.11836242675781,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 355,
+    "estimated_soh_pct": 90.12574768066406,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 356,
+    "estimated_soh_pct": 90.11219024658203,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 357,
+    "estimated_soh_pct": 90.04303741455078,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 358,
+    "estimated_soh_pct": 89.10160827636719,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 359,
+    "estimated_soh_pct": 89.39195251464844,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 360,
+    "estimated_soh_pct": 89.13422393798828,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 361,
+    "estimated_soh_pct": 88.95295715332031,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 362,
+    "estimated_soh_pct": 88.67778015136719,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 363,
+    "estimated_soh_pct": 89.24856567382812,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 364,
+    "estimated_soh_pct": 89.52963256835938,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 365,
+    "estimated_soh_pct": 89.4819564819336,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 366,
+    "estimated_soh_pct": 88.94881439208984,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 367,
+    "estimated_soh_pct": 89.04947662353516,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 368,
+    "estimated_soh_pct": 88.65131378173828,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 369,
+    "estimated_soh_pct": 88.5071792602539,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 370,
+    "estimated_soh_pct": 88.60513305664062,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 371,
+    "estimated_soh_pct": 89.19347381591797,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 372,
+    "estimated_soh_pct": 89.1500473022461,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 373,
+    "estimated_soh_pct": 88.63055419921875,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 374,
+    "estimated_soh_pct": 88.47864532470703,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 375,
+    "estimated_soh_pct": 88.60095977783203,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 376,
+    "estimated_soh_pct": 88.072021484375,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 377,
+    "estimated_soh_pct": 88.49031066894531,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 378,
+    "estimated_soh_pct": 89.05720520019531,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 379,
+    "estimated_soh_pct": 89.12826538085938,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 380,
+    "estimated_soh_pct": 89.1592788696289,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 381,
+    "estimated_soh_pct": 88.31105041503906,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 382,
+    "estimated_soh_pct": 88.47084045410156,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 383,
+    "estimated_soh_pct": 74.44161987304688,
+    "state": "WATCH",
+    "reason": "PERSISTENCE_PENDING",
+    "candidate": "WARNING"
+  },
+  {
+    "cycle": 384,
+    "estimated_soh_pct": 88.57162475585938,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 385,
+    "estimated_soh_pct": 88.81779479980469,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 386,
+    "estimated_soh_pct": 88.9251708984375,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 387,
+    "estimated_soh_pct": 87.88111877441406,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 388,
+    "estimated_soh_pct": 87.97030639648438,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 389,
+    "estimated_soh_pct": 88.02542877197266,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 390,
+    "estimated_soh_pct": 87.97628784179688,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 391,
+    "estimated_soh_pct": 87.97879028320312,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 392,
+    "estimated_soh_pct": 76.14701080322266,
+    "state": "WATCH",
+    "reason": "PERSISTENCE_PENDING",
+    "candidate": "WARNING"
+  },
+  {
+    "cycle": 393,
+    "estimated_soh_pct": 89.0826187133789,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 394,
+    "estimated_soh_pct": 89.1334457397461,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 395,
+    "estimated_soh_pct": 89.09815979003906,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 396,
+    "estimated_soh_pct": 88.99645233154297,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 397,
+    "estimated_soh_pct": 88.89339447021484,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 398,
+    "estimated_soh_pct": 88.8374252319336,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 399,
+    "estimated_soh_pct": 89.09712982177734,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 400,
+    "estimated_soh_pct": 88.879150390625,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 401,
+    "estimated_soh_pct": 89.12833404541016,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 402,
+    "estimated_soh_pct": 89.01725769042969,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 403,
+    "estimated_soh_pct": 89.01419067382812,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 404,
+    "estimated_soh_pct": 88.95179748535156,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 405,
+    "estimated_soh_pct": 89.19808959960938,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 406,
+    "estimated_soh_pct": 88.99398803710938,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 407,
+    "estimated_soh_pct": 89.18012237548828,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 408,
+    "estimated_soh_pct": 89.09776306152344,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 409,
+    "estimated_soh_pct": 89.07598876953125,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 410,
+    "estimated_soh_pct": 88.2417984008789,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 411,
+    "estimated_soh_pct": 88.1566162109375,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 412,
+    "estimated_soh_pct": 88.04438781738281,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 413,
+    "estimated_soh_pct": 88.10627746582031,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 414,
+    "estimated_soh_pct": 87.68907928466797,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 415,
+    "estimated_soh_pct": 88.82313537597656,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 416,
+    "estimated_soh_pct": 88.87753295898438,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 417,
+    "estimated_soh_pct": 88.22796630859375,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 418,
+    "estimated_soh_pct": 87.89887237548828,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 419,
+    "estimated_soh_pct": 88.02293395996094,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 420,
+    "estimated_soh_pct": 88.23069763183594,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 421,
+    "estimated_soh_pct": 87.9222183227539,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 422,
+    "estimated_soh_pct": 88.6675033569336,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 423,
+    "estimated_soh_pct": 88.70497131347656,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 424,
+    "estimated_soh_pct": 88.98112487792969,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 425,
+    "estimated_soh_pct": 87.97435760498047,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 426,
+    "estimated_soh_pct": 87.94632720947266,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 427,
+    "estimated_soh_pct": 88.02312469482422,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 428,
+    "estimated_soh_pct": 88.37359619140625,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 429,
+    "estimated_soh_pct": 87.92068481445312,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 430,
+    "estimated_soh_pct": 89.05905151367188,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 431,
+    "estimated_soh_pct": 88.23231506347656,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 432,
+    "estimated_soh_pct": 87.82940673828125,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 433,
+    "estimated_soh_pct": 88.06031799316406,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 434,
+    "estimated_soh_pct": 87.53067779541016,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 435,
+    "estimated_soh_pct": 87.23676300048828,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 436,
+    "estimated_soh_pct": 87.41935729980469,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 437,
+    "estimated_soh_pct": 87.34648895263672,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 438,
+    "estimated_soh_pct": 87.57965087890625,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 439,
+    "estimated_soh_pct": 87.20819091796875,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 440,
+    "estimated_soh_pct": 88.00269317626953,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 441,
+    "estimated_soh_pct": 88.57500457763672,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 442,
+    "estimated_soh_pct": 88.57241821289062,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 443,
+    "estimated_soh_pct": 88.48274993896484,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 444,
+    "estimated_soh_pct": 88.7887191772461,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 445,
+    "estimated_soh_pct": 88.81800842285156,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 446,
+    "estimated_soh_pct": 88.79434204101562,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 448,
+    "estimated_soh_pct": 89.19992065429688,
+    "state": "UNKNOWN",
+    "reason": "PERSISTENCE_PENDING",
+    "candidate": "WATCH"
+  },
+  {
+    "cycle": 449,
+    "estimated_soh_pct": 76.31717681884766,
+    "state": "UNKNOWN",
+    "reason": "PERSISTENCE_PENDING",
+    "candidate": "WARNING"
+  },
+  {
+    "cycle": 450,
+    "estimated_soh_pct": 89.05404663085938,
+    "state": "UNKNOWN",
+    "reason": "PERSISTENCE_PENDING",
+    "candidate": "WATCH"
+  },
+  {
+    "cycle": 451,
+    "estimated_soh_pct": 89.11824035644531,
+    "state": "WATCH",
+    "reason": "PERSISTENCE_CONFIRMED"
+  },
+  {
+    "cycle": 452,
+    "estimated_soh_pct": 89.22380828857422,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 453,
+    "estimated_soh_pct": 88.48237609863281,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 454,
+    "estimated_soh_pct": 88.38140869140625,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 455,
+    "estimated_soh_pct": 88.71282196044922,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 456,
+    "estimated_soh_pct": 88.63580322265625,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 457,
+    "estimated_soh_pct": 88.6557846069336,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 458,
+    "estimated_soh_pct": 89.20222473144531,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 459,
+    "estimated_soh_pct": 88.98126220703125,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 460,
+    "estimated_soh_pct": 88.73794555664062,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 461,
+    "estimated_soh_pct": 74.96614837646484,
+    "state": "WATCH",
+    "reason": "PERSISTENCE_PENDING",
+    "candidate": "WARNING"
+  },
+  {
+    "cycle": 462,
+    "estimated_soh_pct": 88.43682098388672,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 463,
+    "estimated_soh_pct": 88.53050994873047,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 464,
+    "estimated_soh_pct": 88.2799301147461,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 465,
+    "estimated_soh_pct": 88.50724029541016,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 466,
+    "estimated_soh_pct": 88.75869750976562,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 467,
+    "estimated_soh_pct": 88.97517395019531,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 468,
+    "estimated_soh_pct": 88.45111083984375,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 469,
+    "estimated_soh_pct": 88.09977722167969,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 470,
+    "estimated_soh_pct": 88.31282806396484,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 471,
+    "estimated_soh_pct": 88.12728118896484,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 472,
+    "estimated_soh_pct": 74.343994140625,
+    "state": "WATCH",
+    "reason": "PERSISTENCE_PENDING",
+    "candidate": "WARNING"
+  },
+  {
+    "cycle": 473,
+    "estimated_soh_pct": 87.98562622070312,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 474,
+    "estimated_soh_pct": 88.66707611083984,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 475,
+    "estimated_soh_pct": 88.58307647705078,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 476,
+    "estimated_soh_pct": 88.11344146728516,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 477,
+    "estimated_soh_pct": 87.95391845703125,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 478,
+    "estimated_soh_pct": 88.08460998535156,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 479,
+    "estimated_soh_pct": 88.04341125488281,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 480,
+    "estimated_soh_pct": 88.0774154663086,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 481,
+    "estimated_soh_pct": 88.26144409179688,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 482,
+    "estimated_soh_pct": 88.24009704589844,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 483,
+    "estimated_soh_pct": 88.38346099853516,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 484,
+    "estimated_soh_pct": 88.6754150390625,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 485,
+    "estimated_soh_pct": 88.69874572753906,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 486,
+    "estimated_soh_pct": 88.87042236328125,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 487,
+    "estimated_soh_pct": 88.88374328613281,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 488,
+    "estimated_soh_pct": 88.75028991699219,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 489,
+    "estimated_soh_pct": 88.61154174804688,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 490,
+    "estimated_soh_pct": 88.5843734741211,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 491,
+    "estimated_soh_pct": 88.5821533203125,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 492,
+    "estimated_soh_pct": 88.59733581542969,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 493,
+    "estimated_soh_pct": 88.76069641113281,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 494,
+    "estimated_soh_pct": 88.58817291259766,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 495,
+    "estimated_soh_pct": 88.62226867675781,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 496,
+    "estimated_soh_pct": 77.56006622314453,
+    "state": "WATCH",
+    "reason": "PERSISTENCE_PENDING",
+    "candidate": "WARNING"
+  },
+  {
+    "cycle": 497,
+    "estimated_soh_pct": 88.27630615234375,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 498,
+    "estimated_soh_pct": 88.2306137084961,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 499,
+    "estimated_soh_pct": 87.95216369628906,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 500,
+    "estimated_soh_pct": 88.05870056152344,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 501,
+    "estimated_soh_pct": 88.30668640136719,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 502,
+    "estimated_soh_pct": 88.41143798828125,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 503,
+    "estimated_soh_pct": 87.52259063720703,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 504,
+    "estimated_soh_pct": 87.42897033691406,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 505,
+    "estimated_soh_pct": 87.89742279052734,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 506,
+    "estimated_soh_pct": 87.58194732666016,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 507,
+    "estimated_soh_pct": 87.28880310058594,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 508,
+    "estimated_soh_pct": 87.83073425292969,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 509,
+    "estimated_soh_pct": 88.03935241699219,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 510,
+    "estimated_soh_pct": 88.05315399169922,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 511,
+    "estimated_soh_pct": 87.09253692626953,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 512,
+    "estimated_soh_pct": 87.36585235595703,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 513,
+    "estimated_soh_pct": 87.61016845703125,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 514,
+    "estimated_soh_pct": 87.2608413696289,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 515,
+    "estimated_soh_pct": 86.8957290649414,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 516,
+    "estimated_soh_pct": 87.48397827148438,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 517,
+    "estimated_soh_pct": 87.44544219970703,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 518,
+    "estimated_soh_pct": 86.90560150146484,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 519,
+    "estimated_soh_pct": 86.43294525146484,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 520,
+    "estimated_soh_pct": 87.1565933227539,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 521,
+    "estimated_soh_pct": 86.9962158203125,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 522,
+    "estimated_soh_pct": 87.04454803466797,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 523,
+    "estimated_soh_pct": 86.9555435180664,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 524,
+    "estimated_soh_pct": 87.29340362548828,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 525,
+    "estimated_soh_pct": 87.41134643554688,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 526,
+    "estimated_soh_pct": 86.75151062011719,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 527,
+    "estimated_soh_pct": 86.65131378173828,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 528,
+    "estimated_soh_pct": 86.62783813476562,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 529,
+    "estimated_soh_pct": 86.916015625,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 530,
+    "estimated_soh_pct": 86.37535095214844,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 531,
+    "estimated_soh_pct": 87.03048706054688,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 532,
+    "estimated_soh_pct": 87.33943176269531,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 533,
+    "estimated_soh_pct": 87.32614135742188,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 534,
+    "estimated_soh_pct": 87.3217544555664,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 535,
+    "estimated_soh_pct": 87.11712646484375,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 536,
+    "estimated_soh_pct": 87.53536224365234,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 537,
+    "estimated_soh_pct": 87.11209106445312,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 538,
+    "estimated_soh_pct": 87.0550308227539,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 539,
+    "estimated_soh_pct": 87.11238098144531,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 540,
+    "estimated_soh_pct": 87.1894760131836,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 541,
+    "estimated_soh_pct": 87.14330291748047,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 542,
+    "estimated_soh_pct": 87.20941162109375,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 543,
+    "estimated_soh_pct": 87.15361022949219,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 544,
+    "estimated_soh_pct": 86.894287109375,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 545,
+    "estimated_soh_pct": 87.04734802246094,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 546,
+    "estimated_soh_pct": 87.19916534423828,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 547,
+    "estimated_soh_pct": 86.9049301147461,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 548,
+    "estimated_soh_pct": 86.69222259521484,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 549,
+    "estimated_soh_pct": 86.42748260498047,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 550,
+    "estimated_soh_pct": 86.74517822265625,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 551,
+    "estimated_soh_pct": 86.9579086303711,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 552,
+    "estimated_soh_pct": 86.59596252441406,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 553,
+    "estimated_soh_pct": 86.11408996582031,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 554,
+    "estimated_soh_pct": 85.77757263183594,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 555,
+    "estimated_soh_pct": 85.71955108642578,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 556,
+    "estimated_soh_pct": 85.86843872070312,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 557,
+    "estimated_soh_pct": 85.72396087646484,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 558,
+    "estimated_soh_pct": 86.26634979248047,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 559,
+    "estimated_soh_pct": 86.39207458496094,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 560,
+    "estimated_soh_pct": 86.51178741455078,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 561,
+    "estimated_soh_pct": 85.70912170410156,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 562,
+    "estimated_soh_pct": 85.88607788085938,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 563,
+    "estimated_soh_pct": 85.85546875,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 564,
+    "estimated_soh_pct": 85.64506530761719,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 565,
+    "estimated_soh_pct": 85.36038970947266,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 566,
+    "estimated_soh_pct": 86.32206726074219,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 567,
+    "estimated_soh_pct": 86.3906021118164,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 568,
+    "estimated_soh_pct": 85.70136260986328,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 569,
+    "estimated_soh_pct": 85.15594482421875,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 570,
+    "estimated_soh_pct": 85.29789733886719,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 571,
+    "estimated_soh_pct": 85.43466186523438,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 572,
+    "estimated_soh_pct": 84.31967163085938,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 573,
+    "estimated_soh_pct": 83.316650390625,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 574,
+    "estimated_soh_pct": 85.52223205566406,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 575,
+    "estimated_soh_pct": 85.68336486816406,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 576,
+    "estimated_soh_pct": 83.86760711669922,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 577,
+    "estimated_soh_pct": 82.61483001708984,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 578,
+    "estimated_soh_pct": 83.17678833007812,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 579,
+    "estimated_soh_pct": 83.21908569335938,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 580,
+    "estimated_soh_pct": 82.73552703857422,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 581,
+    "estimated_soh_pct": 83.14056396484375,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 582,
+    "estimated_soh_pct": 84.69825744628906,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 583,
+    "estimated_soh_pct": 85.02754211425781,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 584,
+    "estimated_soh_pct": 84.59032440185547,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 585,
+    "estimated_soh_pct": 85.22415161132812,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 586,
+    "estimated_soh_pct": 72.62689208984375,
+    "state": "WATCH",
+    "reason": "PERSISTENCE_PENDING",
+    "candidate": "WARNING"
+  },
+  {
+    "cycle": 587,
+    "estimated_soh_pct": 85.17315673828125,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 588,
+    "estimated_soh_pct": 85.22557830810547,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 589,
+    "estimated_soh_pct": 85.03838348388672,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 590,
+    "estimated_soh_pct": 84.8810806274414,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 591,
+    "estimated_soh_pct": 84.63975524902344,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 592,
+    "estimated_soh_pct": 84.52901458740234,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 593,
+    "estimated_soh_pct": 84.63397979736328,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 594,
+    "estimated_soh_pct": 84.64674377441406,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 595,
+    "estimated_soh_pct": 84.67757415771484,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 596,
+    "estimated_soh_pct": 72.8919677734375,
+    "state": "WATCH",
+    "reason": "PERSISTENCE_PENDING",
+    "candidate": "WARNING"
+  },
+  {
+    "cycle": 597,
+    "estimated_soh_pct": 83.8259506225586,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 598,
+    "estimated_soh_pct": 83.41798400878906,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 599,
+    "estimated_soh_pct": 82.68573760986328,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 600,
+    "estimated_soh_pct": 84.3661117553711,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 601,
+    "estimated_soh_pct": 84.5519027709961,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 602,
+    "estimated_soh_pct": 84.51622772216797,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 603,
+    "estimated_soh_pct": 82.368408203125,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 604,
+    "estimated_soh_pct": 67.63607788085938,
+    "state": "WATCH",
+    "reason": "PERSISTENCE_PENDING",
+    "candidate": "CRITICAL"
+  },
+  {
+    "cycle": 605,
+    "estimated_soh_pct": 81.91354370117188,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 606,
+    "estimated_soh_pct": 81.48828887939453,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 607,
+    "estimated_soh_pct": 80.81888580322266,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 608,
+    "estimated_soh_pct": 82.32144165039062,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 609,
+    "estimated_soh_pct": 83.71336364746094,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 610,
+    "estimated_soh_pct": 83.5792236328125,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 611,
+    "estimated_soh_pct": 81.45795440673828,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 612,
+    "estimated_soh_pct": 80.2229232788086,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 613,
+    "estimated_soh_pct": 80.05220031738281,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 615,
+    "estimated_soh_pct": 81.48246765136719,
+    "state": "UNKNOWN",
+    "reason": "PERSISTENCE_PENDING",
+    "candidate": "WATCH"
+  },
+  {
+    "cycle": 616,
+    "estimated_soh_pct": 81.43102264404297,
+    "state": "WATCH",
+    "reason": "PERSISTENCE_CONFIRMED"
+  },
+  {
+    "cycle": 617,
+    "estimated_soh_pct": 80.8873062133789,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 618,
+    "estimated_soh_pct": 80.16790771484375,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 619,
+    "estimated_soh_pct": 82.46637725830078,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 620,
+    "estimated_soh_pct": 83.04185485839844,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 621,
+    "estimated_soh_pct": 81.36184692382812,
+    "state": "WATCH",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 622,
+    "estimated_soh_pct": 79.74557495117188,
+    "state": "WATCH",
+    "reason": "PERSISTENCE_PENDING",
+    "candidate": "WARNING"
+  },
+  {
+    "cycle": 623,
+    "estimated_soh_pct": 79.96813201904297,
+    "state": "WARNING",
+    "reason": "PERSISTENCE_CONFIRMED"
+  },
+  {
+    "cycle": 624,
+    "estimated_soh_pct": 79.23423767089844,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 625,
+    "estimated_soh_pct": 79.02686309814453,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 626,
+    "estimated_soh_pct": 78.57437133789062,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 627,
+    "estimated_soh_pct": 81.31952667236328,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 628,
+    "estimated_soh_pct": 81.90532684326172,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 629,
+    "estimated_soh_pct": 80.70333862304688,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 630,
+    "estimated_soh_pct": 79.1838150024414,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 631,
+    "estimated_soh_pct": 78.95092010498047,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 632,
+    "estimated_soh_pct": 78.00589752197266,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 633,
+    "estimated_soh_pct": 78.16780853271484,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 634,
+    "estimated_soh_pct": 77.32134246826172,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 635,
+    "estimated_soh_pct": 80.39546203613281,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 636,
+    "estimated_soh_pct": 81.09197235107422,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 637,
+    "estimated_soh_pct": 79.29490661621094,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 638,
+    "estimated_soh_pct": 78.8104248046875,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 639,
+    "estimated_soh_pct": 79.31253814697266,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 640,
+    "estimated_soh_pct": 79.29278564453125,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 641,
+    "estimated_soh_pct": 79.39611053466797,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 642,
+    "estimated_soh_pct": 78.67167663574219,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 643,
+    "estimated_soh_pct": 80.35587310791016,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 644,
+    "estimated_soh_pct": 81.09937286376953,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 645,
+    "estimated_soh_pct": 79.81278991699219,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 646,
+    "estimated_soh_pct": 78.89527130126953,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 647,
+    "estimated_soh_pct": 79.46066284179688,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 648,
+    "estimated_soh_pct": 79.21166229248047,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 649,
+    "estimated_soh_pct": 78.81550598144531,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 650,
+    "estimated_soh_pct": 79.0178451538086,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 651,
+    "estimated_soh_pct": 80.4507827758789,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 652,
+    "estimated_soh_pct": 80.65495300292969,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 653,
+    "estimated_soh_pct": 80.46388244628906,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 654,
+    "estimated_soh_pct": 80.75562286376953,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 655,
+    "estimated_soh_pct": 80.66719818115234,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 656,
+    "estimated_soh_pct": 81.04693603515625,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 657,
+    "estimated_soh_pct": 80.89685821533203,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 658,
+    "estimated_soh_pct": 81.15388488769531,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 659,
+    "estimated_soh_pct": 80.9465103149414,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 660,
+    "estimated_soh_pct": 81.16390991210938,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 661,
+    "estimated_soh_pct": 68.33289337158203,
+    "state": "WARNING",
+    "reason": "PERSISTENCE_PENDING",
+    "candidate": "CRITICAL"
+  },
+  {
+    "cycle": 662,
+    "estimated_soh_pct": 80.91059112548828,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 663,
+    "estimated_soh_pct": 81.38663482666016,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 664,
+    "estimated_soh_pct": 79.64553833007812,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 665,
+    "estimated_soh_pct": 79.8714828491211,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 666,
+    "estimated_soh_pct": 79.06617736816406,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 667,
+    "estimated_soh_pct": 78.6473388671875,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 668,
+    "estimated_soh_pct": 80.24304962158203,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 669,
+    "estimated_soh_pct": 80.434814453125,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 670,
+    "estimated_soh_pct": 78.50831604003906,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 671,
+    "estimated_soh_pct": 77.91192626953125,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 672,
+    "estimated_soh_pct": 77.67938995361328,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 673,
+    "estimated_soh_pct": 77.68161010742188,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 674,
+    "estimated_soh_pct": 77.68292999267578,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 675,
+    "estimated_soh_pct": 77.25357055664062,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 676,
+    "estimated_soh_pct": 79.66398620605469,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 677,
+    "estimated_soh_pct": 79.55875396728516,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 678,
+    "estimated_soh_pct": 77.69743347167969,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 679,
+    "estimated_soh_pct": 76.47496795654297,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 680,
+    "estimated_soh_pct": 77.39350128173828,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 681,
+    "estimated_soh_pct": 76.91998291015625,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 682,
+    "estimated_soh_pct": 76.8018569946289,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 683,
+    "estimated_soh_pct": 76.3868408203125,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 684,
+    "estimated_soh_pct": 77.8727035522461,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 685,
+    "estimated_soh_pct": 65.30799865722656,
+    "state": "WARNING",
+    "reason": "PERSISTENCE_PENDING",
+    "candidate": "CRITICAL"
+  },
+  {
+    "cycle": 686,
+    "estimated_soh_pct": 78.3121109008789,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 687,
+    "estimated_soh_pct": 76.53885650634766,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 688,
+    "estimated_soh_pct": 76.03408813476562,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 689,
+    "estimated_soh_pct": 76.43428039550781,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 690,
+    "estimated_soh_pct": 76.0569076538086,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 691,
+    "estimated_soh_pct": 75.2255630493164,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 692,
+    "estimated_soh_pct": 77.04837036132812,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 693,
+    "estimated_soh_pct": 77.60507202148438,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 694,
+    "estimated_soh_pct": 77.17155456542969,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 695,
+    "estimated_soh_pct": 62.40448760986328,
+    "state": "WARNING",
+    "reason": "PERSISTENCE_PENDING",
+    "candidate": "CRITICAL"
+  },
+  {
+    "cycle": 696,
+    "estimated_soh_pct": 75.09033966064453,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 697,
+    "estimated_soh_pct": 75.95201110839844,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 698,
+    "estimated_soh_pct": 75.72367095947266,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 699,
+    "estimated_soh_pct": 75.48736572265625,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 700,
+    "estimated_soh_pct": 75.71158599853516,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 701,
+    "estimated_soh_pct": 76.43526458740234,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 702,
+    "estimated_soh_pct": 76.90440368652344,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 703,
+    "estimated_soh_pct": 77.14619445800781,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 704,
+    "estimated_soh_pct": 76.81909942626953,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 705,
+    "estimated_soh_pct": 77.07296752929688,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 706,
+    "estimated_soh_pct": 76.9383544921875,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 707,
+    "estimated_soh_pct": 77.9151611328125,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 708,
+    "estimated_soh_pct": 77.76678466796875,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 709,
+    "estimated_soh_pct": 77.01864624023438,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 710,
+    "estimated_soh_pct": 76.85440063476562,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 711,
+    "estimated_soh_pct": 77.55915069580078,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 712,
+    "estimated_soh_pct": 77.20491790771484,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 713,
+    "estimated_soh_pct": 76.13195037841797,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 714,
+    "estimated_soh_pct": 75.67752075195312,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 715,
+    "estimated_soh_pct": 75.76839447021484,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 716,
+    "estimated_soh_pct": 74.1348648071289,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 717,
+    "estimated_soh_pct": 60.059261322021484,
+    "state": "WARNING",
+    "reason": "PERSISTENCE_PENDING",
+    "candidate": "CRITICAL"
+  },
+  {
+    "cycle": 718,
+    "estimated_soh_pct": 76.26302337646484,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 719,
+    "estimated_soh_pct": 76.85015106201172,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 720,
+    "estimated_soh_pct": 76.59833526611328,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 721,
+    "estimated_soh_pct": 73.65586853027344,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 722,
+    "estimated_soh_pct": 73.687744140625,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 723,
+    "estimated_soh_pct": 73.73014068603516,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 724,
+    "estimated_soh_pct": 74.27864074707031,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 725,
+    "estimated_soh_pct": 74.01593780517578,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 726,
+    "estimated_soh_pct": 75.06217956542969,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 727,
+    "estimated_soh_pct": 76.0781021118164,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 728,
+    "estimated_soh_pct": 75.45608520507812,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 729,
+    "estimated_soh_pct": 74.04360961914062,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 730,
+    "estimated_soh_pct": 73.98368835449219,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 731,
+    "estimated_soh_pct": 74.48180389404297,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 732,
+    "estimated_soh_pct": 74.41741180419922,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 733,
+    "estimated_soh_pct": 74.17424774169922,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 734,
+    "estimated_soh_pct": 74.64905548095703,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 735,
+    "estimated_soh_pct": 75.98792266845703,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 736,
+    "estimated_soh_pct": 75.5154037475586,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 737,
+    "estimated_soh_pct": 73.08551788330078,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 738,
+    "estimated_soh_pct": 72.86955261230469,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 739,
+    "estimated_soh_pct": 73.4791259765625,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 740,
+    "estimated_soh_pct": 72.79717254638672,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 741,
+    "estimated_soh_pct": 72.85879516601562,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 742,
+    "estimated_soh_pct": 72.95085906982422,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 743,
+    "estimated_soh_pct": 75.52439880371094,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 744,
+    "estimated_soh_pct": 74.81291198730469,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 745,
+    "estimated_soh_pct": 74.44862365722656,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 746,
+    "estimated_soh_pct": 73.71715545654297,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 747,
+    "estimated_soh_pct": 73.68545532226562,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 748,
+    "estimated_soh_pct": 74.53475952148438,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 749,
+    "estimated_soh_pct": 74.35011291503906,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 750,
+    "estimated_soh_pct": 74.13956451416016,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 751,
+    "estimated_soh_pct": 74.96650695800781,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 752,
+    "estimated_soh_pct": 75.42073059082031,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 753,
+    "estimated_soh_pct": 76.01808166503906,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 754,
+    "estimated_soh_pct": 76.29700469970703,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 755,
+    "estimated_soh_pct": 76.612548828125,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 756,
+    "estimated_soh_pct": 75.64987182617188,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 757,
+    "estimated_soh_pct": 75.4135513305664,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 758,
+    "estimated_soh_pct": 75.69508361816406,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 759,
+    "estimated_soh_pct": 76.26480102539062,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 760,
+    "estimated_soh_pct": 63.43167495727539,
+    "state": "WARNING",
+    "reason": "PERSISTENCE_PENDING",
+    "candidate": "CRITICAL"
+  },
+  {
+    "cycle": 761,
+    "estimated_soh_pct": 75.15457153320312,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 762,
+    "estimated_soh_pct": 62.88600158691406,
+    "state": "WARNING",
+    "reason": "PERSISTENCE_PENDING",
+    "candidate": "CRITICAL"
+  },
+  {
+    "cycle": 763,
+    "estimated_soh_pct": 73.86511993408203,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 764,
+    "estimated_soh_pct": 74.20698547363281,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 765,
+    "estimated_soh_pct": 76.47776794433594,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 766,
+    "estimated_soh_pct": 75.61903381347656,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 767,
+    "estimated_soh_pct": 75.21696472167969,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 768,
+    "estimated_soh_pct": 75.85662078857422,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 769,
+    "estimated_soh_pct": 75.86497497558594,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 770,
+    "estimated_soh_pct": 76.32044982910156,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 771,
+    "estimated_soh_pct": 74.78610229492188,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 772,
+    "estimated_soh_pct": 74.39472961425781,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 773,
+    "estimated_soh_pct": 75.15609741210938,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 774,
+    "estimated_soh_pct": 74.61263275146484,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 775,
+    "estimated_soh_pct": 74.28679656982422,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 776,
+    "estimated_soh_pct": 74.52484893798828,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 777,
+    "estimated_soh_pct": 75.66057586669922,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 778,
+    "estimated_soh_pct": 75.87329864501953,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 779,
+    "estimated_soh_pct": 74.4817123413086,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 780,
+    "estimated_soh_pct": 73.19652557373047,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 781,
+    "estimated_soh_pct": 73.61367797851562,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 782,
+    "estimated_soh_pct": 72.7349624633789,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 783,
+    "estimated_soh_pct": 72.77040100097656,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 784,
+    "estimated_soh_pct": 72.79243469238281,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 785,
+    "estimated_soh_pct": 61.692169189453125,
+    "state": "WARNING",
+    "reason": "PERSISTENCE_PENDING",
+    "candidate": "CRITICAL"
+  },
+  {
+    "cycle": 786,
+    "estimated_soh_pct": 74.41062927246094,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 787,
+    "estimated_soh_pct": 73.72062683105469,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 788,
+    "estimated_soh_pct": 72.77308654785156,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 789,
+    "estimated_soh_pct": 73.44775390625,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 791,
+    "estimated_soh_pct": 77.09286499023438,
+    "state": "UNKNOWN",
+    "reason": "PERSISTENCE_PENDING",
+    "candidate": "WARNING"
+  },
+  {
+    "cycle": 792,
+    "estimated_soh_pct": 76.47964477539062,
+    "state": "WARNING",
+    "reason": "PERSISTENCE_CONFIRMED"
+  },
+  {
+    "cycle": 793,
+    "estimated_soh_pct": 72.80255889892578,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 794,
+    "estimated_soh_pct": 70.33101654052734,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 795,
+    "estimated_soh_pct": 73.20187377929688,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 796,
+    "estimated_soh_pct": 73.48072052001953,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 797,
+    "estimated_soh_pct": 73.2207260131836,
+    "state": "WARNING",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 798,
+    "estimated_soh_pct": 69.60890197753906,
+    "state": "WARNING",
+    "reason": "PERSISTENCE_PENDING",
+    "candidate": "CRITICAL"
+  },
+  {
+    "cycle": 799,
+    "estimated_soh_pct": 67.74275970458984,
+    "state": "CRITICAL",
+    "reason": "PERSISTENCE_CONFIRMED"
+  },
+  {
+    "cycle": 800,
+    "estimated_soh_pct": 66.92526245117188,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 801,
+    "estimated_soh_pct": 65.93270111083984,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 802,
+    "estimated_soh_pct": 66.15552520751953,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 803,
+    "estimated_soh_pct": 64.34139251708984,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 804,
+    "estimated_soh_pct": 68.60557556152344,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 805,
+    "estimated_soh_pct": 55.368019104003906,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 806,
+    "estimated_soh_pct": 69.44889068603516,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 807,
+    "estimated_soh_pct": 65.89387512207031,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 808,
+    "estimated_soh_pct": 63.79064178466797,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 809,
+    "estimated_soh_pct": 64.70021057128906,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 810,
+    "estimated_soh_pct": 64.0389175415039,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 811,
+    "estimated_soh_pct": 63.9150390625,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 812,
+    "estimated_soh_pct": 62.42992401123047,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 813,
+    "estimated_soh_pct": 65.29023742675781,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 814,
+    "estimated_soh_pct": 66.83850860595703,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 815,
+    "estimated_soh_pct": 67.17366027832031,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 816,
+    "estimated_soh_pct": 63.70664596557617,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 817,
+    "estimated_soh_pct": 62.385536193847656,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 818,
+    "estimated_soh_pct": 62.49790954589844,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 819,
+    "estimated_soh_pct": 62.29237365722656,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 820,
+    "estimated_soh_pct": 62.10972595214844,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 821,
+    "estimated_soh_pct": 61.37398147583008,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 822,
+    "estimated_soh_pct": 60.58210754394531,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 823,
+    "estimated_soh_pct": 60.661991119384766,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 824,
+    "estimated_soh_pct": 59.745086669921875,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 825,
+    "estimated_soh_pct": 60.130672454833984,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 826,
+    "estimated_soh_pct": 59.677974700927734,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 827,
+    "estimated_soh_pct": 60.983055114746094,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 828,
+    "estimated_soh_pct": 62.606658935546875,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 829,
+    "estimated_soh_pct": 63.9208984375,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 830,
+    "estimated_soh_pct": 63.0233268737793,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 831,
+    "estimated_soh_pct": 63.34918975830078,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 832,
+    "estimated_soh_pct": 62.522369384765625,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 833,
+    "estimated_soh_pct": 63.44500732421875,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 834,
+    "estimated_soh_pct": 63.86039733886719,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 835,
+    "estimated_soh_pct": 49.493141174316406,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 836,
+    "estimated_soh_pct": 62.960025787353516,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 837,
+    "estimated_soh_pct": 62.982330322265625,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 838,
+    "estimated_soh_pct": 62.171852111816406,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 839,
+    "estimated_soh_pct": 62.2567138671875,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 840,
+    "estimated_soh_pct": 61.915550231933594,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 841,
+    "estimated_soh_pct": 68.7239990234375,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 842,
+    "estimated_soh_pct": 66.7555923461914,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 843,
+    "estimated_soh_pct": 66.0602798461914,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 844,
+    "estimated_soh_pct": 64.82233428955078,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 845,
+    "estimated_soh_pct": 63.67470932006836,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 846,
+    "estimated_soh_pct": 63.77398681640625,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 847,
+    "estimated_soh_pct": 63.30521774291992,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 848,
+    "estimated_soh_pct": 63.47929000854492,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 849,
+    "estimated_soh_pct": 64.435302734375,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 850,
+    "estimated_soh_pct": 64.27254486083984,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 851,
+    "estimated_soh_pct": 64.24862670898438,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 852,
+    "estimated_soh_pct": 63.55287170410156,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 853,
+    "estimated_soh_pct": 63.17476272583008,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 854,
+    "estimated_soh_pct": 63.07099914550781,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 855,
+    "estimated_soh_pct": 63.13307189941406,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 856,
+    "estimated_soh_pct": 62.76211166381836,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 857,
+    "estimated_soh_pct": 62.057273864746094,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 858,
+    "estimated_soh_pct": 61.97203826904297,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 859,
+    "estimated_soh_pct": 62.60432052612305,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 860,
+    "estimated_soh_pct": 63.718116760253906,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 861,
+    "estimated_soh_pct": 62.159549713134766,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 862,
+    "estimated_soh_pct": 60.253108978271484,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 863,
+    "estimated_soh_pct": 60.279632568359375,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 864,
+    "estimated_soh_pct": 59.91497039794922,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 865,
+    "estimated_soh_pct": 59.6378059387207,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 866,
+    "estimated_soh_pct": 59.070831298828125,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 867,
+    "estimated_soh_pct": 59.39710998535156,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 868,
+    "estimated_soh_pct": 59.827980041503906,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 869,
+    "estimated_soh_pct": 60.08393859863281,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 870,
+    "estimated_soh_pct": 59.94520568847656,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 871,
+    "estimated_soh_pct": 60.12213134765625,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 872,
+    "estimated_soh_pct": 58.907264709472656,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 873,
+    "estimated_soh_pct": 58.71595001220703,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 874,
+    "estimated_soh_pct": 57.74907684326172,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 875,
+    "estimated_soh_pct": 56.87638854980469,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 876,
+    "estimated_soh_pct": 56.61280822753906,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 877,
+    "estimated_soh_pct": 56.21735382080078,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 878,
+    "estimated_soh_pct": 56.93924331665039,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 879,
+    "estimated_soh_pct": 56.919647216796875,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 880,
+    "estimated_soh_pct": 56.84124755859375,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 881,
+    "estimated_soh_pct": 56.10786437988281,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 882,
+    "estimated_soh_pct": 56.10155487060547,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 883,
+    "estimated_soh_pct": 54.82469177246094,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 884,
+    "estimated_soh_pct": 54.106868743896484,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 885,
+    "estimated_soh_pct": 53.87263870239258,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 886,
+    "estimated_soh_pct": 53.21559143066406,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 887,
+    "estimated_soh_pct": 52.82072448730469,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 888,
+    "estimated_soh_pct": 52.65544891357422,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 889,
+    "estimated_soh_pct": 53.10576629638672,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 890,
+    "estimated_soh_pct": 53.00862503051758,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 891,
+    "estimated_soh_pct": 59.27374267578125,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 892,
+    "estimated_soh_pct": 56.66910171508789,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 893,
+    "estimated_soh_pct": 55.06835174560547,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 894,
+    "estimated_soh_pct": 41.88726043701172,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 895,
+    "estimated_soh_pct": 53.44586944580078,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 896,
+    "estimated_soh_pct": 53.20444869995117,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 897,
+    "estimated_soh_pct": 53.095680236816406,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 898,
+    "estimated_soh_pct": 52.41254425048828,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 899,
+    "estimated_soh_pct": 52.16151428222656,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 900,
+    "estimated_soh_pct": 53.27333068847656,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 901,
+    "estimated_soh_pct": 54.50859069824219,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 902,
+    "estimated_soh_pct": 53.18951416015625,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 903,
+    "estimated_soh_pct": 40.79867935180664,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 904,
+    "estimated_soh_pct": 51.39079284667969,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 905,
+    "estimated_soh_pct": 50.68907165527344,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 906,
+    "estimated_soh_pct": 50.106754302978516,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 907,
+    "estimated_soh_pct": 50.15098571777344,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 908,
+    "estimated_soh_pct": 49.590797424316406,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 909,
+    "estimated_soh_pct": 49.637142181396484,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 910,
+    "estimated_soh_pct": 49.65932846069336,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 911,
+    "estimated_soh_pct": 49.71070098876953,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 912,
+    "estimated_soh_pct": 49.79505920410156,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 913,
+    "estimated_soh_pct": 49.51120376586914,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 914,
+    "estimated_soh_pct": 49.95714569091797,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 915,
+    "estimated_soh_pct": 48.50102233886719,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 916,
+    "estimated_soh_pct": 48.477474212646484,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 917,
+    "estimated_soh_pct": 47.98847579956055,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 918,
+    "estimated_soh_pct": 48.113399505615234,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 919,
+    "estimated_soh_pct": 46.861900329589844,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 920,
+    "estimated_soh_pct": 46.9398193359375,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 921,
+    "estimated_soh_pct": 47.20743942260742,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 922,
+    "estimated_soh_pct": 47.7694091796875,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 923,
+    "estimated_soh_pct": 47.43904113769531,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 924,
+    "estimated_soh_pct": 47.76075744628906,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 925,
+    "estimated_soh_pct": 46.35090255737305,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 926,
+    "estimated_soh_pct": 46.05493927001953,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 927,
+    "estimated_soh_pct": 46.157440185546875,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 928,
+    "estimated_soh_pct": 45.513145446777344,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 929,
+    "estimated_soh_pct": 45.237388610839844,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 930,
+    "estimated_soh_pct": 45.45249557495117,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 931,
+    "estimated_soh_pct": 44.610496520996094,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 932,
+    "estimated_soh_pct": 44.35883331298828,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 933,
+    "estimated_soh_pct": 44.30665969848633,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 934,
+    "estimated_soh_pct": 43.10116958618164,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 935,
+    "estimated_soh_pct": 43.37074279785156,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 936,
+    "estimated_soh_pct": 45.641075134277344,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 937,
+    "estimated_soh_pct": 46.058555603027344,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 938,
+    "estimated_soh_pct": 46.442440032958984,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 939,
+    "estimated_soh_pct": 46.58635711669922,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 940,
+    "estimated_soh_pct": 46.843170166015625,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 941,
+    "estimated_soh_pct": 48.28053665161133,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 942,
+    "estimated_soh_pct": 46.89131546020508,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 943,
+    "estimated_soh_pct": 45.9943962097168,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 944,
+    "estimated_soh_pct": 44.52666091918945,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 945,
+    "estimated_soh_pct": 44.12335205078125,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 946,
+    "estimated_soh_pct": 43.454044342041016,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 947,
+    "estimated_soh_pct": 43.21990203857422,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 948,
+    "estimated_soh_pct": 42.55469512939453,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 949,
+    "estimated_soh_pct": 42.31028747558594,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 950,
+    "estimated_soh_pct": 42.2142219543457,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 951,
+    "estimated_soh_pct": 42.72187423706055,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 952,
+    "estimated_soh_pct": 42.83806228637695,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 953,
+    "estimated_soh_pct": 42.61273193359375,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 954,
+    "estimated_soh_pct": 42.65290451049805,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 955,
+    "estimated_soh_pct": 43.06626510620117,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 956,
+    "estimated_soh_pct": 42.030975341796875,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 957,
+    "estimated_soh_pct": 40.9810791015625,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 958,
+    "estimated_soh_pct": 40.202117919921875,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 959,
+    "estimated_soh_pct": 39.66218566894531,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 960,
+    "estimated_soh_pct": 40.622676849365234,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 961,
+    "estimated_soh_pct": 40.74000930786133,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 962,
+    "estimated_soh_pct": 40.99671936035156,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 963,
+    "estimated_soh_pct": 40.65288543701172,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 964,
+    "estimated_soh_pct": 41.28620529174805,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 965,
+    "estimated_soh_pct": 41.84081268310547,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 966,
+    "estimated_soh_pct": 41.08561325073242,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 967,
+    "estimated_soh_pct": 40.5775260925293,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 968,
+    "estimated_soh_pct": 40.264530181884766,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 969,
+    "estimated_soh_pct": 39.77579116821289,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 970,
+    "estimated_soh_pct": 39.447505950927734,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 971,
+    "estimated_soh_pct": 39.16318893432617,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 972,
+    "estimated_soh_pct": 37.664058685302734,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 973,
+    "estimated_soh_pct": 25.879077911376953,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 974,
+    "estimated_soh_pct": 36.9399528503418,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 975,
+    "estimated_soh_pct": 36.830204010009766,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 976,
+    "estimated_soh_pct": 36.471778869628906,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 977,
+    "estimated_soh_pct": 36.2259407043457,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 978,
+    "estimated_soh_pct": 35.576751708984375,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 979,
+    "estimated_soh_pct": 35.31645584106445,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 980,
+    "estimated_soh_pct": 34.56101608276367,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 981,
+    "estimated_soh_pct": 34.375831604003906,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 983,
+    "estimated_soh_pct": 36.70774841308594,
+    "state": "UNKNOWN",
+    "reason": "PERSISTENCE_PENDING",
+    "candidate": "CRITICAL"
+  },
+  {
+    "cycle": 984,
+    "estimated_soh_pct": 35.268287658691406,
+    "state": "CRITICAL",
+    "reason": "PERSISTENCE_CONFIRMED"
+  },
+  {
+    "cycle": 985,
+    "estimated_soh_pct": 34.67138671875,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 986,
+    "estimated_soh_pct": 33.76258087158203,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 987,
+    "estimated_soh_pct": 32.542213439941406,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 988,
+    "estimated_soh_pct": 31.46328353881836,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 989,
+    "estimated_soh_pct": 31.203296661376953,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 990,
+    "estimated_soh_pct": 30.653942108154297,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 991,
+    "estimated_soh_pct": 30.575157165527344,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 992,
+    "estimated_soh_pct": 29.66949462890625,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 993,
+    "estimated_soh_pct": 29.315738677978516,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 994,
+    "estimated_soh_pct": 29.20406723022461,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 995,
+    "estimated_soh_pct": 28.93524932861328,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 996,
+    "estimated_soh_pct": 30.04568862915039,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 997,
+    "estimated_soh_pct": 30.26451873779297,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 998,
+    "estimated_soh_pct": 30.175739288330078,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 999,
+    "estimated_soh_pct": 29.80057144165039,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 1000,
+    "estimated_soh_pct": 28.87002944946289,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 1001,
+    "estimated_soh_pct": 28.000133514404297,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 1002,
+    "estimated_soh_pct": 27.30905532836914,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 1003,
+    "estimated_soh_pct": 26.87915802001953,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 1004,
+    "estimated_soh_pct": 26.63287353515625,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 1005,
+    "estimated_soh_pct": 26.479694366455078,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 1006,
+    "estimated_soh_pct": 25.65827178955078,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 1007,
+    "estimated_soh_pct": 25.31264877319336,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 1008,
+    "estimated_soh_pct": 25.106624603271484,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 1009,
+    "estimated_soh_pct": 24.699417114257812,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 1010,
+    "estimated_soh_pct": 24.93132781982422,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 1011,
+    "estimated_soh_pct": 25.974876403808594,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 1012,
+    "estimated_soh_pct": 25.801368713378906,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 1013,
+    "estimated_soh_pct": 26.538318634033203,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 1014,
+    "estimated_soh_pct": 26.13072967529297,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 1015,
+    "estimated_soh_pct": 25.772323608398438,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 1016,
+    "estimated_soh_pct": 25.00916290283203,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 1017,
+    "estimated_soh_pct": 23.340389251708984,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 1018,
+    "estimated_soh_pct": 23.09874725341797,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 1019,
+    "estimated_soh_pct": 22.78264617919922,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 1020,
+    "estimated_soh_pct": 22.548717498779297,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 1021,
+    "estimated_soh_pct": 22.176170349121094,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 1022,
+    "estimated_soh_pct": 22.08022689819336,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 1023,
+    "estimated_soh_pct": 21.486392974853516,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 1024,
+    "estimated_soh_pct": 21.330188751220703,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 1025,
+    "estimated_soh_pct": 21.565387725830078,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 1026,
+    "estimated_soh_pct": 21.79761505126953,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 1027,
+    "estimated_soh_pct": 6.112785339355469,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 1028,
+    "estimated_soh_pct": 22.374263763427734,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 1029,
+    "estimated_soh_pct": 22.048564910888672,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 1030,
+    "estimated_soh_pct": 21.618995666503906,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 1031,
+    "estimated_soh_pct": 21.888797760009766,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  },
+  {
+    "cycle": 1032,
+    "estimated_soh_pct": 21.275577545166016,
+    "state": "CRITICAL",
+    "reason": "STATE_MAINTAINED"
+  }
+]

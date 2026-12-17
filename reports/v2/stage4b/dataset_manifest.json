@@ -1,0 +1,86 @@
+{
+  "source": "CALCE, University of Maryland",
+  "source_page": "https://web.calce.umd.edu/batteries/data/",
+  "citation_page": "https://calce.umd.edu/battery-data",
+  "reference_ah": 1.1,
+  "window_seconds": 600.0,
+  "minimum_coverage_seconds": 570.0,
+  "cells": [
+    {
+      "cell": "CS2_35",
+      "sha256": "84d88cb98a43c02049f16c78806a78ec19084776ea5df8a4b7c2f8f7ba4589e5",
+      "url": "https://web.calce.umd.edu/batteries/data/CS2_35.zip",
+      "workbooks": 25,
+      "accepted": 880,
+      "cycle_groups": 886,
+      "excluded": {
+        "duplicate_cycle": 50,
+        "no_discharge": 4,
+        "incomplete_discharge": 2
+      },
+      "capacity_baselines": {
+        "preceding_nondischarge": 880
+      },
+      "capacity_ah_min": 0.24621696734900134,
+      "capacity_ah_max": 1.138460076200415,
+      "temperature_available": false
+    },
+    {
+      "cell": "CS2_36",
+      "sha256": "2e674f58bb6dc005c73bef10e87edbbd97afd041dde77a1d461a3c4ecac1b027",
+      "url": "https://web.calce.umd.edu/batteries/data/CS2_36.zip",
+      "workbooks": 26,
+      "accepted": 948,
+      "cycle_groups": 976,
+      "excluded": {
+        "incomplete_discharge": 3,
+        "no_discharge": 3,
+        "multiple_discharge_segments": 1,
+        "insufficient_early_window": 21
+      },
+      "capacity_baselines": {
+        "preceding_nondischarge": 948
+      },
+      "capacity_ah_min": 0.1764867479545762,
+      "capacity_ah_max": 1.144814424904546,
+      "temperature_available": false
+    },
+    {
+      "cell": "CS2_37",
+      "sha256": "8ed8aecbcbea2bcb17f455923a974be01ea21d7389210e1912d177de5b6af4a5",
+      "url": "https://web.calce.umd.edu/batteries/data/CS2_37.zip",
+      "workbooks": 27,
+      "accepted": 1036,
+      "cycle_groups": 1043,
+      "excluded": {
+        "incomplete_discharge": 2,
+        "no_discharge": 5
+      },
+      "capacity_baselines": {
+        "preceding_nondischarge": 1036
+      },
+      "capacity_ah_min": 0.1819914914972518,
+      "capacity_ah_max": 1.134949299218925,
+      "temperature_available": false
+    },
+    {
+      "cell": "CS2_38",
+      "sha256": "98787427c10478425efd4f54d823805724daff1d2fcbd822b3a2d7006a1051d8",
+      "url": "https://web.calce.umd.edu/batteries/data/CS2_38.zip",
+      "workbooks": 28,
+      "accepted": 1025,
+      "cycle_groups": 1032,
+      "excluded": {
+        "duplicate_cycle": 50,
+        "incomplete_discharge": 3,
+        "no_discharge": 4
+      },
+      "capacity_baselines": {
+        "preceding_nondischarge": 1025
+      },
+      "capacity_ah_min": 0.20579160820267717,
+      "capacity_ah_max": 1.139523063863152,
+      "temperature_available": false
+    }
+  ]
+}
