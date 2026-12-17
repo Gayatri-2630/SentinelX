@@ -1,0 +1,5 @@
+# These frozen JSON artifacts are hashed byte-for-byte in model manifests.
+# Preserve their original CRLF bytes on every platform. Do not normalize them.
+/models/v2/stage1/split_manifest.json -text
+/models/v2/stage3/edge_preprocessor.json -text
+/models/v2/stage4b/battery_preprocessor.json -text
