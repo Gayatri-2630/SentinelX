@@ -1,316 +1,233 @@
-﻿# SentinelX — Predictive Maintenance for Aircraft Engines
+# SentinelX 2.0
 
-SentinelX is a machine learning project that estimates the **Remaining Useful Life (RUL)** of aircraft engines using sensor measurements from NASA's C-MAPSS FD001 turbofan engine degradation dataset.
+**Predictive maintenance research prototype for aircraft engines and lithium-ion batteries, with CPU edge inference and evidence-grounded diagnostics.**
 
-It combines a LightGBM regression model for RUL prediction, SHAP-based model explanations, sensor-range validation, an Isolation Forest anomaly detector, and a FastAPI REST API.
+SentinelX estimates engine remaining useful life (RUL) and battery capacity-based state of health (SOH) from historical sensor observations. It compares models on asset-level holdouts, deploys compact ONNX predictors, tracks sequential advisory health states and provides a local monitoring dashboard with persistent history and a cited diagnostic assistant.
 
-> **Important:** SentinelX is a research and portfolio project, not a certified aircraft safety or maintenance system. Anomaly flags indicate unusual sensor patterns and do not confirm mechanical faults.
+> Research and portfolio project, not a certified aircraft or vehicle safety system. No real-time control, confirmed fault diagnosis or guaranteed maintenance deadline is provided.
 
-## Live Demo
+## Results at a glance
 
-- **Live API:** https://sentinelx-o4im.onrender.com
-- **Interactive API documentation:** https://sentinelx-o4im.onrender.com/docs
-- **Health check:** https://sentinelx-o4im.onrender.com/health
-
-The hosted service may take around 50 seconds or more to respond after a period of inactivity. The deployed service's current availability and endpoint behavior should be verified before a demonstration.
-
-## Key Results
-
-### Remaining Useful Life prediction
-
-Evaluated on the official NASA C-MAPSS FD001 test set.
-
-| Metric | Result |
-|---|---:|
-| Root Mean Squared Error (RMSE) | 26.08 cycles |
-| Mean Absolute Error (MAE) | 18.95 cycles |
-
-These metrics describe the LightGBM RUL regression model's performance on FD001. They do not measure anomaly-detection performance and do not guarantee similar results on other engine configurations or real-world engines.
-
-### Actual vs. predicted RUL
-
-![Actual vs. predicted RUL](models/fd001_actual_vs_predicted.png)
-
-The plot compares predicted RUL with the official FD001 test-set labels.
-
-### Anomaly detector evaluation
-
-The Isolation Forest detector was evaluated on a reserved final-test partition of 20 engines, containing 4,010 readings. Its threshold was selected using validation data and kept fixed for final-test evaluation.
-
-| Measure | Observed result |
-|---|---:|
-| Final-test engines | 20 |
-| Final-test readings | 4,010 |
-| Flagged readings | 114 |
-| Overall flag rate | 2.84% |
-| Consecutive flagged runs | 55 |
-| Longest flagged run | 8 cycles |
-
-All 114 flagged readings occurred at RUL of 30 cycles or less in this final-test partition. This is an observed association in this dataset, not proof of fault prediction or demonstrated maintenance lead time.
-
-The evaluation dataset does not provide ground-truth anomaly labels for this analysis. Therefore, precision, recall, false-positive rate, and confirmed fault-detection accuracy cannot be claimed.
-
-## Features
-
-- **RUL prediction:** Estimates remaining useful life in operating cycles using LightGBM.
-- **SHAP explainability:** Reports feature contributions to individual RUL predictions.
-- **Sensor-range validation:** Checks readings against observed FD001 training-data ranges.
-- **Anomaly detection:** Uses a saved StandardScaler and Isolation Forest pipeline to flag unusual sensor patterns.
-- **REST API:** Exposes prediction, validation, explanation, and anomaly-detection endpoints through FastAPI.
-- **Evaluation and analysis:** Includes model evaluation, anomaly summaries, sensor comparisons, and flagged-run analysis.
-- **Docker support:** Packages the RUL API and its LightGBM model.
-- **Automated tests:** Tests API behavior and anomaly-detector functionality.
-
-## Tech Stack
-
-| Category | Technologies |
+| Experiment | Measured outcome |
 |---|---|
-| Language | Python |
-| Machine learning | LightGBM, scikit-learn, SHAP |
-| Data processing | pandas, NumPy |
-| API | FastAPI, Pydantic, Uvicorn |
-| Model persistence | Joblib |
-| Containerization | Docker |
-| Testing | pytest, FastAPI TestClient |
+| Engine RUL, official FD001 test | ONNX MLP: **20.51 cycles MAE / 27.01 cycles RMSE** (100 engines, final observed cycle) |
+| Battery SOH, held-out CALCE CS2_38 | ONNX MLP: **1.80 pp MAE / 2.69 pp RMSE** (1,025 accepted cycles, one laboratory cell) |
+| Engine edge optimization | **42.8× lower median latency** and **59.5% lower steady process RSS** than the Stage 2 ONNX path on the same Windows laptop |
+| Resource-limited Linux container | **0.0854 ms p95** single-reading preprocessing and RUL inference at 0.5 CPU / 128 MiB; 9/9 Linux runs across configurations completed without OOM |
+| Battery portable bundle | **5,494 bytes** (ONNX plus preprocessing); p95 scaling + inference **0.0544 ms**, excluding raw-window extraction |
+| Local regression verification | **87 tests passed** (14 legacy + 73 v2), Windows; existing dependency/export warnings recorded |
 
-## Project Structure
+The latency measurements describe specific inference paths and workloads, not dashboard, database, RAG, network or complete hybrid pipeline latency. Container limits simulate constrained x86 execution; no embedded ECU or physical EV hardware was tested.
 
-```text
-SentinelX/
-├── models/
-│   ├── sentinelx_lightgbm.joblib
-│   ├── sentinelx_anomaly_detector.joblib
-│   ├── fd001_actual_vs_predicted.png
-│   ├── fd001_test_predictions.csv
-│   └── feature_importance.png
-├── reports/
-│   ├── anomaly_test_summary.csv
-│   ├── anomaly_test_by_cycle_stage.csv
-│   ├── anomaly_test_by_engine.csv
-│   ├── anomaly_test_by_rul_stage.csv
-│   ├── anomaly_consecutive_runs.csv
-│   ├── anomaly_persistence_by_engine.csv
-│   ├── anomaly_reference_deviations.csv
-│   ├── anomaly_sensor_differences_by_rul.csv
-│   ├── flagged_sensor_comparison_by_rul.csv
-│   └── engine73_run_feature_comparison.csv
-├── src/
-│   ├── api.py
-│   ├── explainability.py
-│   ├── prepare_data.py
-│   ├── train_final_model.py
-│   ├── evaluate_official_test.py
-│   ├── train_anomaly_detector.py
-│   ├── evaluate_anomaly_detector.py
-│   ├── analyze_anomalies_by_rul.py
-│   ├── analyze_anomaly_persistence.py
-│   ├── analyze_anomaly_reference_deviations.py
-│   ├── analyze_flagged_sensors.py
-│   ├── investigate_flagged_run.py
-│   ├── validate_readings.py
-│   └── sensor_ranges.json
-├── tests/
-│   ├── test_api.py
-│   └── test_anomaly_detector.py
-├── Dockerfile
-├── requirements.txt
-├── PROJECT_STATUS.md
-└── README.md
+## Architecture
+
+```mermaid
+flowchart TB
+    subgraph Development["Offline development and evaluation"]
+        E["NASA C-MAPSS FD001"] --> T["Engine-level split, training and validation"]
+        B["CALCE CS2 laboratory cells"] --> U["Cell-level split, early-window features and training"]
+        T --> M["Frozen engine ONNX and NumPy metadata"]
+        U --> N["Frozen battery ONNX and NumPy metadata"]
+    end
+    subgraph Local["Local monitoring application (single worker)"]
+        X["Submitted telemetry / development replay"] --> A["FastAPI validation and orchestration"]
+        A --> R["Engine RUL + legacy Isolation Forest bridge"]
+        A --> S["Battery early-window features + SOH"]
+        M --> R
+        N --> S
+        R --> D["Engine deterministic diagnostic FSM"]
+        S --> F["Battery deterministic diagnostic FSM"]
+        D --> H["Event history: PostgreSQL or SQLite"]
+        F --> H
+        H --> V["Browser dashboard"]
+        H --> Q["Read-only event context"]
+        K["Curated project evidence"] --> G["TF-IDF retrieval / optional Gemini reranking and evidence selection"]
+        Q --> G
+        G --> V
+    end
+    M --> I["Separate minimal Linux RUL container"]
 ```
 
-The tree above highlights the main project files and reports; additional exploratory scripts and configuration files are present in the repository.
+The lightweight Linux image does **not** contain the hybrid anomaly bridge, battery predictor, database or web application. The hybrid monitoring application runs locally on Windows and uses a separate compatible legacy Python environment for the original Isolation Forest. Missing required evidence must not silently become NORMAL.
 
-## Getting Started
+## Model evaluation
 
-### Prerequisites
+### Aircraft engine remaining useful life
 
-- Python 3.12
-- Git
-- Docker Desktop (optional, for containerized execution)
+The 100 FD001 training engines are partitioned into 80 training and 20 validation engines. The official 100 test engines are held out until model and runtime selection. The target is uncapped linear RUL; constant-feature removal and scaling are fitted on training engines only. The CNN uses causal 30-cycle windows with engine boundary isolation.
 
-### 1. Clone the repository
+| Model | Validation MAE (cycles) | Validation RMSE (cycles) |
+|---|---:|---:|
+| LightGBM | 23.07 | 30.30 |
+| PyTorch MLP | **21.85** | **28.21** |
+| Causal 1D-CNN | 24.28 | 31.34 |
 
-```bash
+The MLP was chosen for ONNX export. Dynamic and static INT8 reduced model size but were slower than FP32 on this small network; FP32 was selected using validation results. The held-out LightGBM reference (80 training engines) achieved 19.63 MAE / 26.77 RMSE, slightly better than the frozen MLP on the official final-cycle test. The selection was not changed after testing.
+
+![Engine model and runtime comparison](reports/v2/stage2/accuracy_comparison.png)
+
+### Battery state of health
+
+The capacity increment during a complete discharge is divided by nominal 1.1 Ah capacity to obtain SOH. The predictor uses voltage/current features from the first 600 seconds of discharge (at least 570 s sample coverage) and cycle index; the full-cycle capacity target is not an input. Cumulative workbook exports are chronologically reconciled and duplicate cycles removed.
+
+| Split | Cells | Accepted cycles |
+|---|---|---:|
+| Train | CS2_35, CS2_36 | 1,828 |
+| Validation | CS2_37 | 1,036 |
+| Held-out test | CS2_38 | 1,025 |
+
+| Model | Validation MAE (pp) | Held-out MAE (pp) | Held-out RMSE (pp) |
+|---|---:|---:|---:|
+| Cycle-index linear | 8.80 | 9.14 | 10.67 |
+| LightGBM | **0.92** | 1.83 | 3.06 |
+| ONNX MLP | 1.25 | **1.80** | **2.69** |
+
+LightGBM remains the validation-selected accuracy model; the MLP is the predesignated portable candidate and achieved 80.3% lower held-out MAE than the cycle-index baseline. Only one laboratory cell was held out, so the result does not establish EV-pack generalization.
+
+![Held-out battery SOH estimates](reports/v2/stage4b/heldout_soh.png)
+
+### Edge inference and diagnostic overhead
+
+| Windows path | Median single-reading (ms) | p95 (ms) | Steady combined RSS (MiB, approximately) |
+|---|---:|---:|---:|
+| Stage 2 ONNX + pandas/sklearn preprocessing | 1.9392 | 3.5962 | 161.66 |
+| Stage 3 ONNX + NumPy preprocessing | **0.0453** | **0.0903** | **65.47** |
+| Full hybrid diagnostic path with anomaly subprocess | 25.0306 | 28.9159 | 232.38 |
+
+![Edge preprocessing comparison](reports/v2/stage3/edge_preprocessing_comparison.png)
+
+The engine ONNX graph, external weights and NumPy preprocessor total 25,599 bytes. The measured Linux image itself was about 365 MiB. The full hybrid path trades additional latency/memory for anomaly evidence, sequential validation and diagnostic state.
+
+### Evidence-grounded diagnostic assistant
+
+A curated corpus of project documentation supports local TF-IDF retrieval and extractive answers with citation IDs. Optional Gemini embeddings and LLM evidence selection augment retrieval; the LLM selects existing passages rather than freely generating maintenance instructions. Unavailable providers fall back to local retrieval, and unsupported questions can be declined. A selected event restricts retrieval to its domain and is read-only.
+
+Development smoke evaluation: 14/15 expected first-passage hits and 3/3 unrelated questions abstained. These author-created questions are not an independent accuracy or hallucination benchmark. One online Gemini evidence-selection query also succeeded; no broad external-model performance claim is made.
+
+## Quick start (Windows, Python 3.12, CPU)
+
+No retraining is needed for the dashboard. Saved artifacts are included. Keep the two environments separate to preserve the legacy pickled anomaly model.
+
+```powershell
 git clone https://github.com/Gayatri-2630/SentinelX.git
 cd SentinelX
+
+py -3.12 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt scikit-learn==1.9.1 pytest httpx
+
+py -3.12 -m venv .venv-v2
+.\.venv-v2\Scripts\python.exe -m pip install -r requirements-v2-stage2.txt -r requirements-v2-stage4b.txt -r requirements-v2-app.txt
 ```
 
-### 2. Create and activate a virtual environment
+The v2 scientific dependencies are pinned to the recorded training versions; application dependencies use bounded ranges. The legacy scikit-learn version is pinned in the command for pickle compatibility. Package availability and installation on other platforms may vary.
 
-Windows PowerShell:
+### 1. Launch the local dashboard (SQLite by default)
 
 ```powershell
-python -m venv .venv
-.\.venv\Scripts\Activate.ps1
+.\.venv-v2\Scripts\python.exe -m uvicorn src.v2.app.api:app --host 127.0.0.1 --port 8001 --workers 1
 ```
 
-### 3. Install dependencies
+- Dashboard: http://127.0.0.1:8001
+- Interactive API: http://127.0.0.1:8001/docs
+- Health: http://127.0.0.1:8001/api/health
+
+Use **Replay engine** to populate the dashboard from its bundled development fixture. For battery replay, obtain the original [CALCE CS2_35 training archive](https://web.calce.umd.edu/batteries/data/CS2_35.zip) from the [dataset provider](https://calce.umd.edu/battery-data) and place it at `data/calce_cs2/CS2_35.zip`. Before starting the server (or in a second terminal), run:
 
 ```powershell
-python -m pip install -r requirements.txt
+.\.venv-v2\Scripts\python.exe -m src.v2.app.battery_replay
 ```
 
-### 4. Start the API
+First preparation parses the archive and creates an ignored label-free cache; subsequent runs reuse it. **Replay battery** records a contiguous block of observed development cycles. A replay is not streaming vehicle telemetry.
 
-The repository includes the trained LightGBM model at `models/sentinelx_lightgbm.joblib`. You do not need the NASA dataset to start the RUL API.
+### 2. Optional PostgreSQL event store
+
+Docker Desktop must be running in Linux container mode. Stop the dashboard before restarting it with the PostgreSQL environment.
 
 ```powershell
-uvicorn src.api:app --host 127.0.0.1 --port 8000
+if (-not (Test-Path .env.stage6)) {
+    "SENTINELX_DB_PASSWORD=$([guid]::NewGuid().ToString('N'))" | Set-Content .env.stage6
+}
+$env:SENTINELX_DB_PASSWORD = (Get-Content .env.stage6 -Raw).Trim().Split('=',2)[1]
+docker compose --env-file .env.stage6 -f compose.monitoring.yml up -d --wait
+$env:SENTINELX_DATABASE_URL = "postgresql://sentinelx:$($env:SENTINELX_DB_PASSWORD)@127.0.0.1:55432/sentinelx"
+.\.venv-v2\Scripts\python.exe -m src.v2.app.smoke
+.\.venv-v2\Scripts\python.exe -m uvicorn src.v2.app.api:app --host 127.0.0.1 --port 8001 --workers 1
 ```
 
-Open the interactive API documentation at http://127.0.0.1:8000/docs.
+Reuse the ignored password file for the existing Docker volume. Do not commit credentials. Stop the database with `docker compose --env-file .env.stage6 -f compose.monitoring.yml stop` (retains its data). SQLite and PostgreSQL histories are separate.
 
-The raw NASA C-MAPSS dataset is needed to rerun data preparation, training, or official test-set evaluation. Ensure you have obtained the dataset and placed it where the project scripts expect it.
+### 3. Optional online assistant
 
-## API Reference
+Offline operation requires no API key. For online use, set `GEMINI_API_KEY` from your own secured environment, `SENTINELX_GEMINI_MODEL` to a model available to your account, and `SENTINELX_ALLOW_ONLINE=1` before launching the server. Enable the checkbox for individual questions. The server passes question text and knowledge passages to the provider, not raw telemetry or selected event context. Never put credentials in source code or screenshots.
 
-| Method | Endpoint | Description |
+### 4. Separate Linux engine edge image
+
+```powershell
+docker build -f Dockerfile.edge -t sentinelx-edge:stage4a .
+docker run --rm --read-only --network=none --cpus=0.5 --memory=128m --memory-swap=128m sentinelx-edge:stage4a verify
+```
+
+This is offline, non-root RUL inference only. See [Stage 4A](reports/v2/stage4a/STAGE4A_REPORT.md) for resource benchmarking and input examples.
+
+## API and state
+
+| Method | Endpoint | Purpose |
 |---|---|---|
-| GET | `/` | Returns service information |
-| GET | `/health` | Reports API health and whether the RUL model is loaded |
-| POST | `/predict` | Predicts remaining useful life |
-| POST | `/validate` | Checks readings against observed FD001 training ranges |
-| POST | `/explain` | Returns an RUL prediction with SHAP feature attributions |
-| POST | `/anomaly` | Scores a reading with the Isolation Forest detector |
+| GET | /api/health | Database and model readiness |
+| POST | /api/telemetry/engine | Engine reading and advisory diagnostic result |
+| POST | /api/telemetry/battery | Battery early-discharge window and advisory state |
+| POST | /api/demo/{domain} | Development replay (engine or battery) |
+| GET | /api/history | Filtered persistent result history |
+| POST | /api/assistant | Cited answer with optional selected-event context |
 
-Prediction, validation, explanation, and anomaly detection use the `EngineReading` input model, which includes the engine cycle, three operating settings, and 21 sensor readings.
+Each domain has a separate sequential state machine (NORMAL, WATCH, WARNING, CRITICAL, UNKNOWN). Persistence and hysteresis prevent transient readings from immediately escalating or recovering. State is bounded and process-local, resets on restart, and is not restored from event history. The app is intentionally bound to localhost and has no authentication or TLS; do not expose it publicly or use it with confidential production telemetry.
 
-Use `/docs` to inspect the current request schema and try each endpoint interactively.
+## Tests and reproducibility
 
-### RUL prediction — `/predict`
-
-Send a `POST` request to `/predict` with the required engine-cycle, operating-setting, and sensor fields. For example:
-
-```json
-{
-  "cycle": 100,
-  "setting_1": -0.0021,
-  "setting_2": -0.0003,
-  "setting_3": 100.0,
-  "sensor_1": 518.67,
-  "sensor_2": 642.22,
-  "sensor_3": 1589.63,
-  "sensor_4": 1411.35,
-  "sensor_5": 14.62,
-  "sensor_6": 21.61,
-  "sensor_7": 554.22,
-  "sensor_8": 2388.07,
-  "sensor_9": 9045.72,
-  "sensor_10": 1.3,
-  "sensor_11": 47.64,
-  "sensor_12": 521.55,
-  "sensor_13": 2388.08,
-  "sensor_14": 8132.49,
-  "sensor_15": 8.4241,
-  "sensor_16": 0.03,
-  "sensor_17": 392.0,
-  "sensor_18": 2388.0,
-  "sensor_19": 100.0,
-  "sensor_20": 38.93,
-  "sensor_21": 23.409
-}
-```
-
-Response structure:
-
-```json
-{
-  "predicted_rul_cycles": 109.83,
-  "unit": "cycles",
-  "model": "LightGBM"
-}
-```
-
-The numeric prediction above is an illustrative response example from the previous documentation, not a guarantee that the current model will return that value for this input. Predictions are estimates, not certified maintenance decisions.
-
-### Sensor validation — `/validate`
-
-Send the same input structure to `POST /validate`. The endpoint compares sensor readings with observed FD001 training-data ranges and returns the validation results.
-
-These are data-range checks, not certified physical safety limits. A reading within the observed range does not prove an engine is healthy, and a reading outside it does not by itself prove a fault.
-
-### SHAP explainability — `/explain`
-
-Send the same input structure to `POST /explain`.
-
-The response includes the RUL prediction, SHAP reference value, the top five feature contributions, the sum of all contributions, and the reconstruction error.
-
-Positive SHAP contributions increase the model output relative to the reference value; negative contributions decrease it. These contributions explain the model's behavior, not physical causation.
-
-### Anomaly detection — `/anomaly`
-
-Send the same input structure to `POST /anomaly`. The endpoint uses the saved Isolation Forest pipeline and its configured threshold to decide whether the sensor reading is flagged.
-
-The response includes:
-
-- `anomaly_score`: the detector's decision score.
-- `threshold`: the configured anomaly threshold.
-- `is_anomaly`: whether the score meets the flagging rule.
-- `status`: `unusual_reading` or `normal_looking_reading`.
-- `interpretation`: a brief description of the detector result.
-- `warning`: a reminder that the flag is not a confirmed fault.
-
-A reading is flagged when its score is less than or equal to the configured threshold. Lower scores indicate more unusual readings under this detector.
-
-The anomaly detector has not been validated against ground-truth anomaly labels. Its output should be interpreted as an unusual-pattern indicator, not a diagnosis or confirmed failure prediction.
-
-## Run with Docker
-
-The Docker image includes both the LightGBM RUL model and the Isolation Forest anomaly detector. The container was built and tested locally, and all four POST endpoints returned successful HTTP 200 responses during smoke testing.
-
-### 1. Build the image
+On the development laptop, prepare FD001 files under `data/6. Turbofan Engine Degradation Simulation Data Set/`, CALCE archives under `data/calce_cs2/`, and build the Linux edge image before running all integration tests. Raw datasets and replay caches are excluded from Git. Obtain datasets directly from the original providers: [NASA PCoE data repository](https://www.nasa.gov/intelligent-systems-division/discovery-and-systems-health/pcoe/pcoe-data-set-repository/) and [CALCE battery data](https://calce.umd.edu/battery-data).
 
 ```powershell
-docker build -t sentinelx:local .
+.\.venv\Scripts\python.exe -m pytest tests/test_api.py tests/test_anomaly_detector.py -q
+.\.venv-v2\Scripts\python.exe -m pytest tests/v2 -q
 ```
 
-### 2. Start the container
+The [GitHub Actions workflow](.github/workflows/tests.yml) checks the legacy suite, the v2 CPU suite without private datasets (dataset-dependent tests skip; two live Docker integration tests are excluded), and a separate constrained Linux image verification. It is not a substitute for the full local dataset, PostgreSQL and Windows bridge integration tests. Hosted workflow status should be checked in the Actions tab.
 
-```powershell
-docker run -d --name sentinelx-test -p 10000:10000 sentinelx:local
+| Stage | Source of measurements and exact reproduction commands |
+|---|---|
+| 1 — Training | [Training report](reports/v2/stage1/STAGE1_REPORT.md) |
+| 2 — ONNX & quantization | [Runtime benchmark and locked test](reports/v2/stage2/STAGE2_REPORT.md) |
+| 3 — Edge and FSM | [Edge benchmark](reports/v2/stage3/STAGE3_REPORT.md), [state machine specification](reports/v2/stage3/STATE_MACHINE_SPEC.md) |
+| 4A — Linux container | [Container report](reports/v2/stage4a/STAGE4A_REPORT.md) |
+| 4B — Battery SOH | [Battery report](reports/v2/stage4b/STAGE4B_REPORT.md) |
+| 5 — Diagnostic RAG | [RAG report](reports/v2/stage5/STAGE5_REPORT.md) |
+| 6 — Application | [App integration report](reports/v2/stage6/STAGE6_REPORT.md) |
+
+## Repository structure
+
+```text
+src/
+  api.py                  Original API, preserved
+  v2/                     Training, ONNX, edge runtime, engine FSM
+    battery/              CALCE ingestion, SOH models and diagnostics
+    rag/                  Curated corpus, retrieval, optional Gemini
+    app/                  Local API, database layer, dashboard, replay
+models/v2/                Frozen artifacts and manifests
+reports/v2/               Benchmarks, plots, technical reports
+tests/v2/                 Contract, regression and integration tests
+Dockerfile.edge           Minimal Linux RUL inference image
+compose.monitoring.yml    Local PostgreSQL service
 ```
 
-### 3. Check the service health
+## Limitations and future work
 
-```powershell
-Invoke-RestMethod http://localhost:10000/health
-```
+- FD001 represents simulated engines, not a deployed aircraft fleet.
+- Isolation Forest flags unusual readings without ground-truth anomaly labels; fault detection precision, recall, lead time and safety performance are not established.
+- Battery evaluation covers four related lab cells, one held-out cell and one discharge protocol; temperature and real EV-pack data are unavailable.
+- CPU benchmarks exclude sensor acquisition and are specific to the measured hardware; physical embedded targets require separate evaluation.
+- RAG evidence is a small curated corpus and author-created evaluation; it needs broader independent assessment.
+- Local application has no production authentication, TLS, multi-worker coordination, streaming broker or cloud deployment. PostgreSQL is local persistence, not a deployed fleet service.
 
-### 4. Open API documentation
+## Original SentinelX
 
-Visit http://localhost:10000/docs.
-
-### 5. Stop and remove the container
-
-```powershell
-docker stop sentinelx-test
-docker rm sentinelx-test
-```
-
-## Run Tests
-
-Activate the virtual environment and run:
-
-```powershell
-python -m pytest -q
-```
-
-The latest recorded test run completed with **14 passed** and one Starlette deprecation warning. Rerun the suite to verify the current repository state.
-
-## Limitations
-
-- The RUL model targets the FD001 subset of NASA C-MAPSS.
-- RUL predictions are estimates and should not be used as standalone maintenance or airworthiness decisions.
-- Sensor validation uses observed training-data ranges, not certified operating limits.
-- SHAP explains model behavior and does not establish physical causation.
-- The anomaly evaluation has no ground-truth anomaly labels; fault-detection accuracy metrics cannot be claimed.
-- The observed concentration of flags at RUL ≤ 30 is specific to the evaluated final-test partition and does not establish predictive lead time.
-- Performance on other engine configurations, fault modes, and real-world engines requires separate evaluation.
-- The API requires all three operating settings and all 21 sensor values for each reading.
-
-## Author
-
-**R. Gayatri**
-
-- GitHub: https://github.com/Gayatri-2630
-- Project repository: https://github.com/Gayatri-2630/SentinelX
+The v1 LightGBM/SHAP API, Dockerfile and original artifacts are preserved. See [v1 documentation](README-v1.md) for its separate results, original API and previously published hosted endpoint (current availability not verified). The v2 dashboard is a local application, not the original hosted API.

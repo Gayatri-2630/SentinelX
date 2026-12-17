@@ -155,3 +155,16 @@ Verification of the follow-up: 35 passing unit/contract tests and one
 skipped ONNX roundtrip (missing training runtime in patch environment),
 plus JS syntax checking. Real multi-cycle replay and the full Windows suite
 remain pending. No new model performance claims.
+
+### Final owner verification (following replay refinement)
+
+The Windows replay preparation produced 880 accepted label-free windows
+from CS2_35; the latest contiguous 12-cycle demo was 875–886. The full
+legacy suite passed 14 tests (1 warning, 8.44 s) and the v2 suite passed
+73 tests (9 warnings, 5 subtests, 58.86 s). The dashboard screenshots
+showed PostgreSQL ready, engine RUL 52.07 cycles with WATCH, battery SOH
+28.39% with CRITICAL, and battery-specific offline citation
+`battery-unknown`. The selected-context caption appeared stale even
+though the answer identified the correct event; a versioned script URL
+is added during release preparation. These are development observations;
+they do not constitute independent fault detection or accuracy evaluation.
