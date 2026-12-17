@@ -6,7 +6,7 @@ import numpy as np
 import pandas as pd
 import pytest
 
-from src.v2.config import EXPECTED_COLUMNS
+from src.v2.config import DATA_DIR, EXPECTED_COLUMNS
 from src.v2.data import (
     load_fd001_training,
     split_train_validation_engines,
@@ -42,8 +42,7 @@ def _make_synthetic_df(units=(1, 2, 3, 4, 5), cycles_per_unit=12) -> pd.DataFram
     return df
 
 
-def test_engine_level_split_isolation():
-    df = load_fd001_training()
+def _assert_engine_split(df):
     train_df, val_df, manifest = split_train_validation_engines(
         df, val_size=0.2, random_state=42
     )
@@ -58,6 +57,31 @@ def test_engine_level_split_isolation():
     assert sorted(val_units) == manifest["val_units"]
     assert len(train_df) + len(val_df) == len(df)
     assert manifest["official_test_accessed"] is False
+    # Every original (engine, cycle) appears in exactly one partition.
+    pd.testing.assert_frame_equal(
+        pd.concat([train_df, val_df]).sort_values(["unit", "cycle"]).reset_index(drop=True),
+        df.sort_values(["unit", "cycle"]).reset_index(drop=True),
+    )
+
+
+def test_engine_level_split_isolation(tmp_path):
+    # Exercise the real loader and group split with a temporary synthetic file.
+    # The fixture is not a substitute for FD001 evaluation.
+    synthetic = _make_synthetic_df(units=range(1, 101), cycles_per_unit=4)
+    synthetic[EXPECTED_COLUMNS].to_csv(
+        tmp_path / "train_FD001.txt", sep=" ", header=False, index=False
+    )
+    df = load_fd001_training(data_dir=tmp_path)
+    np.testing.assert_array_equal(df["RUL"].to_numpy(), synthetic["RUL"].to_numpy())
+    _assert_engine_split(df)
+
+
+@pytest.mark.skipif(
+    not (DATA_DIR / "train_FD001.txt").is_file(),
+    reason="FD001 training dataset required for real engine split integration test.",
+)
+def test_real_fd001_engine_level_split_isolation():
+    _assert_engine_split(load_fd001_training())
 
 
 def test_constant_feature_handling_derives_active_features_dynamically():
@@ -75,7 +99,17 @@ def test_constant_feature_handling_derives_active_features_dynamically():
     assert "cycle" in filt.active_features_
     assert set(filt.active_features_).isdisjoint(set(filt.dropped_features_))
 
-    # Check on real FD001 training split that active features are derived dynamically.
+    # Transform validation without re-fitting, despite its corrupted constant.
+    assert "sensor_5" not in filt.transform(val_df).columns
+    assert list(filt.transform(val_df).columns) == filt.active_features_
+
+
+@pytest.mark.skipif(
+    not (DATA_DIR / "train_FD001.txt").is_file(),
+    reason="FD001 training dataset required for real constant-feature integration test.",
+)
+def test_real_fd001_constant_feature_handling():
+    # Retain all original real-data checks when the local file is present.
     real_df = load_fd001_training()
     real_train, _, _ = split_train_validation_engines(real_df, val_size=0.2, random_state=42)
     preproc = Stage1Preprocessor().fit(real_train)
